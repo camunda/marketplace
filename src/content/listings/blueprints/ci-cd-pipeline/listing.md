@@ -9,7 +9,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Technology"
-apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

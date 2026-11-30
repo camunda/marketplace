@@ -11,7 +11,6 @@ creatorUrl: "https://form.io/"
 categories: 
   - "Agentic Solutions"
   - "Solution Accelerators"
-apiSolutionCategory: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

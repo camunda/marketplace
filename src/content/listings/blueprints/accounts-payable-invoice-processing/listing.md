@@ -6,7 +6,6 @@ creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com/us/en"
 categories: 
   - "Solution Accelerators"
-apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

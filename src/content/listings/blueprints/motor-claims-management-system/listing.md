@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Insurance"
-apiSolutionCategory: true
 resourceTypes: 
   - "BPMN"
   - "DMN"

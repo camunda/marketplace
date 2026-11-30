@@ -9,7 +9,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Public Sector"
-apiSolutionCategory: true
 useCases: 
   - "Simplified case management"
 resourceTypes: 

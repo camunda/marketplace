@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Media and Entertainment"
-apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

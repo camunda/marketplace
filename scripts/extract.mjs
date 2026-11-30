@@ -358,10 +358,6 @@ function toListing(product, canonicalVendor, usedSlugs) {
     creatorUrl: attrs.creatorUrl ?? null,
     categories: categoryValues,
     industries: normalizeIndustries(tagChildren(product, 'Industry')),
-    apiSolutionCategory:
-      categoryTags.some((tag) =>
-        tag.name === 'Blueprints' && (tag.children ?? []).some((child) => child.name === 'Solution Accelerators'),
-      ) || undefined,
     useCases: tagChildren(product, 'Use Case'),
     resourceTypes: tagChildren(product, 'Resource Types Included'),
     bpmnTypes: tagChildren(product, 'Supported BPMN Types'),

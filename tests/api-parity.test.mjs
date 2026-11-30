@@ -22,7 +22,11 @@ test('blueprint feed exposes API facet values without changing public entries', 
 
   assert.ok(byId('449343').facets.categories.includes('solutions'));
   assert.ok(byId('719979').facets.categories.includes('solutions'));
-  assert.ok(!byId('519046').facets.categories.includes('solutions'));
+  // Accepted deviation from the live API: 519046 is tagged Solution
+  // Accelerators under "Partner Solutions" instead of "Blueprints", so the
+  // Java service does not match it against the "solutions" filter. It is a
+  // solution accelerator and a blueprint, so the display category wins.
+  assert.ok(byId('519046').facets.categories.includes('solutions'));
   assert.ok(byId('450289').facets.industries.includes('supply chain and logistics'));
   assert.ok(byId('587865').facets.industries.includes('any'));
   assert.ok(!byId('449343').facets.industries.includes('any'));
@@ -103,10 +107,11 @@ test('extraction retains curated blueprint types and normalizes industries', (t)
     execFileSync(process.execPath, [join(dir, 'scripts/extract.mjs'), '--skip-images']);
     assert.deepEqual(listing('curated-solution').type, ['solution', 'blueprint']);
     assert.deepEqual(listing('curated-solution').industries, ['Insurance']);
-    assert.equal(listing('curated-solution').apiSolutionCategory, undefined);
     assert.equal(listing('other-solution').type, undefined);
     assert.deepEqual(listing('other-solution').industries, ['Insurance']);
-    assert.equal(listing('tagged-blueprint').apiSolutionCategory, true);
+    // Blueprints > Solution Accelerators is a display category; the API
+    // filter value "solutions" is derived from it in blueprintFacets.
+    assert.ok(listing('tagged-blueprint').categories.includes('Solution Accelerators'));
     // Empty arrays are omitted from frontmatter; the schema default is [].
     assert.deepEqual(listing('everywhere-solution').industries ?? [], []);
     assert.deepEqual(listing('untagged-solution').industries ?? [], []);

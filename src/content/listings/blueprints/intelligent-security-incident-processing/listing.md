@@ -6,7 +6,6 @@ creatorName: "ilume informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "Solution Accelerators"
-apiSolutionCategory: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

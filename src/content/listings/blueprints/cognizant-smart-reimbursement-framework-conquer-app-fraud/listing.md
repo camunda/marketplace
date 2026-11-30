@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
-apiSolutionCategory: true
 useCases: 
   - "Simplified case management"
 compatibleVersions: 

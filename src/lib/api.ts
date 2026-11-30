@@ -65,7 +65,11 @@ export function blueprintFacets(l: Listing) {
     useCases: l.useCases.map((u) =>
       u.toLowerCase() === 'microservices orchestration' ? 'microservice orchestration' : u,
     ),
-    categories: [...l.categories, ...(l.apiSolutionCategory ? ['solutions'] : [])],
+    // The API filter calls the "Solution Accelerators" category "solutions".
+    categories: [
+      ...l.categories,
+      ...(l.categories.includes('Solution Accelerators') ? ['solutions'] : []),
+    ],
     industries: [
       ...l.industries.map((i) =>
         i.toLowerCase() === 'supply chain & logistics' ? 'supply chain and logistics' : i,

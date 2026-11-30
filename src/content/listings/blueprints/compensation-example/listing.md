@@ -6,7 +6,6 @@ creatorName: "Niall Deehan"
 creatorUrl: "https://github.com/NPDeehan"
 categories: 
   - "Solution Accelerators"
-apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

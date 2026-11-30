@@ -7,7 +7,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
-apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

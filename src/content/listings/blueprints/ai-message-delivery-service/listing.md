@@ -6,7 +6,6 @@ creatorName: "Niall Deehan"
 creatorUrl: "http://www.camunda.com"
 categories: 
   - "Solution Accelerators"
-apiSolutionCategory: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

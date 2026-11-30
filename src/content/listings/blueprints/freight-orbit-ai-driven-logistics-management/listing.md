@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Supply Chain & Logistics"
-apiSolutionCategory: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

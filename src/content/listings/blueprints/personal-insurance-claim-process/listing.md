@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Insurance"
-apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

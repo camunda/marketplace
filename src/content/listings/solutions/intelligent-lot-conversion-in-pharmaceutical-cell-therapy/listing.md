@@ -11,7 +11,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Healthcare"
-apiSolutionCategory: true
 useCases: 
   - "Simplified case management"
   - "Agentic AI orchestration"

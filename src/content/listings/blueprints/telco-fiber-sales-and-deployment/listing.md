@@ -9,7 +9,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Telecommunications"
-apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

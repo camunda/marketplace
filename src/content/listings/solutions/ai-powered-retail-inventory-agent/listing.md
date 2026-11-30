@@ -14,7 +14,6 @@ industries:
   - "Manufacturing"
   - "Retail"
   - "Supply Chain & Logistics"
-apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
   - "Simplified case management"

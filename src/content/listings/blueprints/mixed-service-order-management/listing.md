@@ -10,7 +10,6 @@ industries:
   - "Media and Entertainment"
   - "Technology"
   - "Supply Chain & Logistics"
-apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

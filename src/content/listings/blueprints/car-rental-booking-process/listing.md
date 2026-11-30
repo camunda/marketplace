@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Supply Chain & Logistics"
-apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

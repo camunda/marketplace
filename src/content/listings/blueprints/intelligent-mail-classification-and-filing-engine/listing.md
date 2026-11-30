@@ -8,7 +8,6 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Technology"
-apiSolutionCategory: true
 compatibleVersions: 
   - "8.9"
 availability: "listing-only"
