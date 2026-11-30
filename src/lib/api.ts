@@ -40,7 +40,11 @@ export function blueprintListEntry(l: Listing) {
     creatorName: l.creatorName ?? null,
     documentationUrl: siteUrl(`/listings/${l.slug}/`),
     iconUrl: assetUrl(l, l.icon) ? siteUrl(assetUrl(l, l.icon)!) : null,
-    overviewImageUrl: l.gallery[0] ? siteUrl(assetUrl(l, l.gallery[0])!) : null,
+    // Fall back to the icon when the listing has no gallery image.
+    overviewImageUrl: (() => {
+      const path = assetUrl(l, l.gallery[0]) ?? assetUrl(l, l.icon);
+      return path ? siteUrl(path) : null;
+    })(),
     ...(version ? { requiredCamundaVersion: version } : {}),
     cta: saasTemplateUrls(l).length ? { text: 'Use in Web Modeler', iconRef: 'web-modeler' } : null,
   };
