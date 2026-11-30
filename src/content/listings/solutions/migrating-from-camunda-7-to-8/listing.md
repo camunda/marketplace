@@ -9,7 +9,6 @@ creatorName: "envite"
 creatorUrl: "https://envite.de"
 categories: 
   - "Migration Solutions"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

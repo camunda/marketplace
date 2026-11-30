@@ -6,7 +6,6 @@ creatorName: "Camunda / Kaveri Govindasamy"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Technical Protocols"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

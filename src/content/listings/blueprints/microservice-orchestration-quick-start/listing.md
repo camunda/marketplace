@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/solutions/microservices-orchestration/"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

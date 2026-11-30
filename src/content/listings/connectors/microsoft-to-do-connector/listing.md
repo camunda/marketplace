@@ -6,7 +6,6 @@ creatorName: "BBHT Beratungsgesellschaft mbH & Co. KG"
 creatorUrl: "https://www.bbht.de/"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

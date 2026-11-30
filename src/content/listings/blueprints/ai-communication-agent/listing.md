@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Patterns"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

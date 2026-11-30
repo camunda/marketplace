@@ -6,7 +6,6 @@ creatorName: "envite consulting GmbH"
 creatorUrl: "https://envite.de/"
 categories: 
   - "External Data Services"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

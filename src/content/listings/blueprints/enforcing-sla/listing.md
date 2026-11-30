@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Solution Accelerators"
-apiAnyIndustry: true
 apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"

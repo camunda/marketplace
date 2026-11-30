@@ -6,7 +6,6 @@ creatorName: "Taktile"
 creatorUrl: "https://taktile.com/"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

@@ -6,7 +6,6 @@ creatorName: "Unqork"
 creatorUrl: "https://www.unqork.com"
 categories: 
   - "Enterprise Applications"
-apiAnyIndustry: true
 runtimes: 
   - "self-hosted"
 connectorTypes: 

@@ -6,7 +6,6 @@ creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://acheron-tech.com/"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

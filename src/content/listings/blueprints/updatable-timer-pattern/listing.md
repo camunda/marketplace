@@ -6,7 +6,6 @@ creatorName: "brix IT solutions"
 creatorUrl: "https://www.brix.ch/en/"
 categories: 
   - "Patterns"
-apiAnyIndustry: true
 compatibleVersions: 
   - "8.2"
   - "8.3"

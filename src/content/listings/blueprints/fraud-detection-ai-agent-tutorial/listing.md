@@ -10,7 +10,6 @@ industries:
   - "Financial Services"
   - "Insurance"
   - "Telecommunications"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

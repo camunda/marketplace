@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 bpmnTypes: 

@@ -6,7 +6,6 @@ creatorName: "Joe Pappas"
 creatorUrl: "https://github.com/superbeagle"
 categories: 
   - "Data & Analytics"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:IntermediateCatchEvent"
   - "bpmn:StartEvent"

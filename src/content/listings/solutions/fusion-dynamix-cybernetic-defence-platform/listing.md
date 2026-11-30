@@ -10,7 +10,6 @@ creatorName: "Blue Nebula"
 creatorUrl: "https://bluenebula.io"
 categories: 
   - "Solution Accelerators"
-apiAnyIndustry: true
 resourceTypes: 
   - "BPMN"
 compatibleVersions: 

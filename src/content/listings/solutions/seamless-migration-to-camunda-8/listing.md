@@ -9,7 +9,6 @@ creatorName: "Nterra"
 creatorUrl: "https://www.nterra.com/?utm_source=camundamarketplace&utm_medium=link"
 categories: 
   - "Migration Solutions"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

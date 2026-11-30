@@ -9,7 +9,6 @@ creatorName: "Integrity Vision"
 creatorUrl: "https://integrity-vision.com/"
 categories: 
   - "Migration Solutions"
-apiAnyIndustry: true
 compatibleVersions: 
   - "8.2"
   - "8.3"

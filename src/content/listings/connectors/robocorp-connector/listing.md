@@ -6,7 +6,6 @@ creatorName: "Incentro"
 creatorUrl: "https://www.incentro.com/en"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 useCases: 
   - "RPA bot orchestration"
 bpmnTypes: 

@@ -6,7 +6,6 @@ creatorName: "Zishan Ali Khan"
 creatorUrl: "https://www.linkedin.com/in/zishanalikhan/"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

@@ -6,7 +6,6 @@ creatorName: "Camunda / William Marcq"
 creatorUrl: "https://github.com/marcqw/camunda-connector-docuseal"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

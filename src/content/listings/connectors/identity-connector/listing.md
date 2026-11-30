@@ -4,7 +4,6 @@ name: "Identity Connector"
 creatorType: "community"
 creatorName: "Camunda / Pierre-Yves Monnet"
 creatorUrl: "http://www.camunda.com"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

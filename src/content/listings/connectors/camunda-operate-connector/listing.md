@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

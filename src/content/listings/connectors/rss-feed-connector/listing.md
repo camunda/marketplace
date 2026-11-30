@@ -6,7 +6,6 @@ creatorName: "Camunda / Aleksander Dytko"
 creatorUrl: "https://github.com/aleksander-dytko"
 categories: 
   - "External Data Services"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

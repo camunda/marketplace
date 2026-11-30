@@ -9,18 +9,6 @@ creatorName: "Capital BPM"
 creatorUrl: "https://capbpm.com/exodus"
 categories: 
   - "Migration Solutions"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

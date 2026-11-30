@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/agentic-orchestration/"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

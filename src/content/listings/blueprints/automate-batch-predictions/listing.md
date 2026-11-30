@@ -6,18 +6,6 @@ creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://acheron-tech.com/"
 categories: 
   - "Quick Start"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

@@ -9,7 +9,6 @@ creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://www.acheron-tech.com/"
 categories: 
   - "Agentic Solutions"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

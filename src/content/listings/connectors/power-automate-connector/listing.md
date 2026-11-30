@@ -6,7 +6,6 @@ creatorName: "Almato"
 creatorUrl: "https://www.almato.com/en/"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

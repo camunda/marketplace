@@ -10,7 +10,6 @@ creatorName: "EY"
 creatorUrl: "https://www.ey.com/"
 categories: 
   - "Migration Solutions"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

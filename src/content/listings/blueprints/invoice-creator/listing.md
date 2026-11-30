@@ -6,7 +6,6 @@ creatorName: "Camunda Community Hub"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Patterns"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

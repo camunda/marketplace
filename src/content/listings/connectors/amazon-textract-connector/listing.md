@@ -5,7 +5,6 @@ creatorType: "camunda"
 creatorName: "Camunda"
 categories: 
   - "Cloud Computing Services"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

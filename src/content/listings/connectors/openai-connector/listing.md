@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

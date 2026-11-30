@@ -6,18 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Patterns"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
-apiAnyIndustry: true
 useCases: 
   - "RPA bot orchestration"
 compatibleVersions: 

@@ -6,7 +6,6 @@ creatorName: "BP3 Global"
 creatorUrl: "https://www.bp-3.com/camunda"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 useCases: 
   - "RPA bot orchestration"
 bpmnTypes: 

@@ -6,7 +6,6 @@ creatorName: "Camunda / Leon Deng"
 creatorUrl: "https://github.com/deng-leon/"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

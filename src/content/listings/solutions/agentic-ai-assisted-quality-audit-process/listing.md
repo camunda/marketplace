@@ -10,18 +10,6 @@ creatorUrl: "https://www.cognizant.com"
 categories: 
   - "Agentic Solutions"
   - "Solution Accelerators"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

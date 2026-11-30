@@ -6,18 +6,6 @@ creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com/us/en"
 categories: 
   - "Solution Accelerators"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
-apiAnyIndustry: true
 apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"

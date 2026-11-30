@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://github.com/HanselIdes"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Data & Analytics"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

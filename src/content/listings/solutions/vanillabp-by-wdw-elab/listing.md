@@ -6,18 +6,6 @@ creatorName: "WDW eLab GmbH"
 creatorUrl: "https://wdw-consulting.com/leistungen/development/"
 categories: 
   - "Migration Solutions"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

@@ -6,7 +6,6 @@ creatorName: "Philipp Ossler"
 creatorUrl: "https://github.com/saig0"
 categories: 
   - "External Data Services"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

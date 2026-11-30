@@ -6,7 +6,6 @@ creatorName: "Camunda / Peter Bojtos"
 creatorUrl: "https://github.com/bojtospeter"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

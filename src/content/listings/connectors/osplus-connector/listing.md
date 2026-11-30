@@ -6,7 +6,6 @@ creatorName: "PPI AG"
 creatorUrl: "https://www.ppi-group.eu/"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 runtimes: 
   - "self-hosted"
 connectorTypes: 

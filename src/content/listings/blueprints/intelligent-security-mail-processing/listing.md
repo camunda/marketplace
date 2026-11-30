@@ -6,7 +6,6 @@ creatorName: "ilume informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 compatibleVersions: 
   - "8.9"
 availability: "listing-only"

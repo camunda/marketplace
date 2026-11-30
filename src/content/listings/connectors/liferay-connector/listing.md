@@ -5,7 +5,6 @@ creatorType: "partner"
 creatorName: "Liferay"
 categories: 
   - "Enterprise Applications"
-apiAnyIndustry: true
 resourceTypes: 
   - "BPMN"
   - "Connector Template"

@@ -5,7 +5,6 @@ creatorType: "camunda"
 creatorName: "Camunda"
 categories: 
   - "Automation Services"
-apiAnyIndustry: true
 useCases: 
   - "RPA bot orchestration"
 resourceTypes: 

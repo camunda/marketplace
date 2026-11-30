@@ -5,7 +5,6 @@ creatorType: "community"
 creatorName: "Niall Deehan"
 categories: 
   - "Patterns"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

@@ -6,7 +6,6 @@ creatorName: "Satya Lakshmi Charitha Rayapudi"
 creatorUrl: "https://www.linkedin.com/in/charitha-r-a9a882330/"
 categories: 
   - "Technical Protocols"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

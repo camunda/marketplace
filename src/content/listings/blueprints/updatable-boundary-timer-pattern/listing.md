@@ -6,7 +6,6 @@ creatorName: "brix IT solutions"
 creatorUrl: "https://www.brix.ch/en/"
 categories: 
   - "Patterns"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

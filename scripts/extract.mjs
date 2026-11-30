@@ -91,6 +91,29 @@ function tagChildren(product, groupName) {
     .flatMap((t) => (t.children ?? []).map((c) => c.name));
 }
 
+// Industry rule: an empty industries list means "any industry". AppDirect
+// also models this as an "Any" tag, sometimes combined with real industries:
+// - "Any" + every industry is redundant -> empty list.
+// - "Any" + a subset is contradictory -> the explicit industries win.
+// - No Industry tags at all -> empty list (source data gap, treated as any).
+const ALL_INDUSTRIES = [
+  'Financial Services',
+  'Healthcare',
+  'Insurance',
+  'Manufacturing',
+  'Media and Entertainment',
+  'Public Sector',
+  'Retail',
+  'Supply Chain & Logistics',
+  'Technology',
+  'Telecommunications',
+];
+
+function normalizeIndustries(children) {
+  const real = children.filter((i) => i !== 'Any');
+  return ALL_INDUSTRIES.every((i) => real.includes(i)) ? [] : real;
+}
+
 /** Tags of AppDirect kind CATEGORY: carry the listing type and its subcategories. */
 function categoryTags(product) {
   return (product.tags ?? []).filter((t) => t.type === 'CATEGORY');
@@ -334,8 +357,7 @@ function toListing(product, canonicalVendor, usedSlugs) {
     creatorName: product.provider?.name ? canonicalVendor(product.provider.name) : null,
     creatorUrl: attrs.creatorUrl ?? null,
     categories: categoryValues,
-    industries: tagChildren(product, 'Industry').filter((i) => i !== 'Any'),
-    apiAnyIndustry: tagChildren(product, 'Industry').includes('Any') || undefined,
+    industries: normalizeIndustries(tagChildren(product, 'Industry')),
     apiSolutionCategory:
       categoryTags.some((tag) =>
         tag.name === 'Blueprints' && (tag.children ?? []).some((child) => child.name === 'Solution Accelerators'),

@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com"
 categories: 
   - "Cloud Computing Services"
-apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 bpmnTypes: 

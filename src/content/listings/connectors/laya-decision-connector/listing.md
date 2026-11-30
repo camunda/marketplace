@@ -6,7 +6,6 @@ creatorName: "BPM For Business"
 creatorUrl: "https://www.bpmforbusiness.com"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

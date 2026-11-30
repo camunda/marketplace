@@ -10,7 +10,6 @@ creatorName: "mpmX GmbH"
 creatorUrl: "https://mpmx.ai/"
 categories: 
   - "Agentic Solutions"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

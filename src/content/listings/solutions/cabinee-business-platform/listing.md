@@ -9,7 +9,6 @@ creatorName: "Reunico LLP"
 creatorUrl: "https://cabinee.com"
 categories: 
   - "Solution Accelerators"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

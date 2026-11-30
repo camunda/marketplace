@@ -6,7 +6,6 @@ creatorName: "Consid Gmbh / Stefan Schultz"
 creatorUrl: "https://www.consid.com"
 categories: 
   - "Technical Protocols"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

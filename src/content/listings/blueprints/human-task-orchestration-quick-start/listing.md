@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/solutions/human-workflow/"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

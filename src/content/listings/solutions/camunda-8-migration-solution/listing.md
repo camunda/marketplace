@@ -9,7 +9,6 @@ creatorName: "cimt AG"
 creatorUrl: "https://www.cimt-ag.de/"
 categories: 
   - "Migration Solutions"
-apiAnyIndustry: true
 compatibleVersions: 
   - "8.6"
   - "8.7"

@@ -6,7 +6,6 @@ creatorName: "Charan Teja Choppavarapu"
 creatorUrl: "https://www.linkedin.com/in/charanteja-choppavarapu/"
 categories: 
   - "Enterprise Applications"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

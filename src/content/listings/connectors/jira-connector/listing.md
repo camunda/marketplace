@@ -6,7 +6,6 @@ creatorName: "Infosys"
 creatorUrl: "https://www.infosys.com/"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

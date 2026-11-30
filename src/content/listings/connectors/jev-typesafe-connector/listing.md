@@ -5,7 +5,6 @@ creatorType: "community"
 creatorName: "Mathias Geat"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

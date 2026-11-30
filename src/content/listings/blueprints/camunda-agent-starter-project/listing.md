@@ -6,7 +6,6 @@ creatorName: "Camunda / Niall Deehan"
 creatorUrl: "http://www.camunda.com"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

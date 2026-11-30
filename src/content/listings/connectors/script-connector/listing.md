@@ -6,7 +6,6 @@ creatorName: "Camunda / Jonathan Lukas"
 creatorUrl: "https://github.com/jonathanlukas"
 categories: 
   - "Technical Protocols"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

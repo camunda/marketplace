@@ -6,7 +6,6 @@ creatorName: "Acheron"
 creatorUrl: "https://acheron-tech.com/"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 bpmnTypes: 

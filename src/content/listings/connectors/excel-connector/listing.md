@@ -6,7 +6,6 @@ creatorName: "Camunda / Jelte Jansons"
 creatorUrl: "https://github.com/jeltechnologies"
 categories: 
   - "Enterprise Applications"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

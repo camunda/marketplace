@@ -7,7 +7,6 @@ creatorName: "Camunda / Pierre-Yves Monnet"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Technical Protocols"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 runtimes: 

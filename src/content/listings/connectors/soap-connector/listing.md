@@ -5,7 +5,6 @@ creatorType: "camunda"
 creatorName: "Camunda"
 categories: 
   - "Technical Protocols"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

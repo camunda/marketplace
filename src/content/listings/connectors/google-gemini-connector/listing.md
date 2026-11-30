@@ -5,7 +5,6 @@ creatorType: "camunda"
 creatorName: "Camunda"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

@@ -6,7 +6,6 @@ creatorName: "Holisticon"
 creatorUrl: "https://www.holisticon.de"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 bpmnTypes: 

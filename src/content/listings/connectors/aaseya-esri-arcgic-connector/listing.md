@@ -6,7 +6,6 @@ creatorName: "Aaseya IT Services"
 creatorUrl: "https://aaseya.com/"
 categories: 
   - "External Data Services"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

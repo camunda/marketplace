@@ -6,7 +6,6 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Quick Start"
-apiAnyIndustry: true
 resourceTypes: 
   - "BPMN"
 compatibleVersions: 

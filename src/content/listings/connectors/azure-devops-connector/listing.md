@@ -6,7 +6,6 @@ creatorName: "BP3 Global"
 creatorUrl: "https://www.bp-3.com/camunda"
 categories: 
   - "Collaboration Tools"
-apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

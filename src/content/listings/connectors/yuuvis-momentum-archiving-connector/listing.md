@@ -6,7 +6,6 @@ creatorName: "OPTIMAL SYSTEMS GmbH"
 creatorUrl: "https://www.optimal-systems.de/"
 categories: 
   - "Cloud Computing Services"
-apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

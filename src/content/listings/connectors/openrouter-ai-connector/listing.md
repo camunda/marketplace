@@ -6,7 +6,6 @@ creatorName: "Charan Teja Choppavarapu"
 creatorUrl: "https://www.linkedin.com/in/charanteja-choppavarapu/"
 categories: 
   - "AI Services"
-apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 
