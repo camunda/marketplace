@@ -49,10 +49,11 @@ const ctaButtons = ctas.filter(([, href]) => {
   return true;
 }) as [string, string][];
 
+// l.links.preview (BPMN process preview) stays in the frontmatter but is not
+// rendered yet; the pre-rendered gallery-bpmn-*.png leads the carousel.
 const links: [string, string | undefined][] = [
   ['GitHub repository', l.links.github],
   ['Documentation', l.links.docs],
-  ['Process preview', l.links.preview],
   ['Request demo', l.links.demo],
   ['Support', l.links.support],
   ['Website', l.links.website],
