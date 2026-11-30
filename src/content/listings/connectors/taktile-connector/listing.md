@@ -6,6 +6,7 @@ creatorName: "Taktile"
 creatorUrl: "https://taktile.com/"
 categories: 
   - "Automation Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 
@@ -33,7 +34,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2025-10-06"
 ---
-
 
 Taktile's AI Decision Platform enables financial institutions to design, test, and deploy automated risk strategies with unmatched speed and usability. Non-technical teams can iterate on decision-making strategies and connect to third-party integrations in real time, continuously improving outcomes across underwriting, onboarding, fraud, collections, and more.
 

@@ -6,6 +6,7 @@ creatorName: "William Marcq"
 creatorUrl: "https://github.com/marcqw"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

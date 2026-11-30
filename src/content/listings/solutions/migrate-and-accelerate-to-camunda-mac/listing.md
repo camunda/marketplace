@@ -1,6 +1,5 @@
 ---
 id: 797186
-apiAnyIndustry: true
 name: "Migrate & Accelerate to Camunda (MAC)"
 legacySlug: "migrate-accelerate-to-camunda-mac"
 type: 
@@ -11,6 +10,7 @@ creatorName: "EY"
 creatorUrl: "https://www.ey.com/"
 categories: 
   - "Migration Solutions"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Automation Services"
+apiAnyIndustry: true
 useCases: 
   - "RPA bot orchestration"
 bpmnTypes: 

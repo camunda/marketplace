@@ -6,6 +6,7 @@ creatorName: "IBA Group"
 creatorUrl: "https://ibagroupit.com/services/custom-enterprise-solutions/camunda-bpm/"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

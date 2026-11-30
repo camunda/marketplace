@@ -5,6 +5,7 @@ creatorType: "community"
 creatorName: "Camunda / Pierre-Yves Monnet"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

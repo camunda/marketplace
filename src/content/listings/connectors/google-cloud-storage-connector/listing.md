@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

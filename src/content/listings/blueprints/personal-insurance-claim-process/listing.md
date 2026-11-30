@@ -1,6 +1,5 @@
 ---
 id: 450145
-apiSolutionCategory: true
 name: "Personal Insurance Claim Process"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Insurance"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

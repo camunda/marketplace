@@ -1,6 +1,5 @@
 ---
 id: 778691
-apiSolutionCategory: true
 name: "Hospital Integration Blueprint"
 type: 
   - "solution"
@@ -13,6 +12,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Healthcare"
+apiSolutionCategory: true
 useCases: 
   - "Simplified case management"
   - "Agentic AI orchestration"

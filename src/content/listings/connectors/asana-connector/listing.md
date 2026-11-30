@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Collaboration Tools"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

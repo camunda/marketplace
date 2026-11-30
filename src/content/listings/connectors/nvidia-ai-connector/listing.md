@@ -6,6 +6,7 @@ creatorName: "Aakash Chaudhari"
 creatorUrl: "https://www.linkedin.com/in/aakash-chaudhari-/"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

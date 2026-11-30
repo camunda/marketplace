@@ -1,6 +1,5 @@
 ---
 id: 836160
-apiAnyIndustry: true
 name: "Camunda STACKIT Reference Deployment"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "envite consulting GmbH"
 creatorUrl: "https://envite.de/green-bpm"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
 compatibleVersions: 
   - "8.8"
   - "8.9"

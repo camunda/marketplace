@@ -1,7 +1,5 @@
 ---
 id: 439170
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "CI/CD Pipeline"
 legacySlug: "cicd-pipeline"
 creatorType: "camunda"
@@ -11,6 +9,8 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Technology"
+apiAnyIndustry: true
+apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

@@ -1,13 +1,13 @@
 ---
 id: 830621
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "Intelligent Security Incident Processing"
 creatorType: "partner"
 creatorName: "ilume informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
+apiSolutionCategory: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

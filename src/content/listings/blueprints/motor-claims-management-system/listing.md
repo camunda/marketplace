@@ -1,6 +1,5 @@
 ---
 id: 453216
-apiSolutionCategory: true
 name: "Motor Claims Management System"
 creatorType: "partner"
 creatorName: "Acheron Software Consultancy Private Limited"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Insurance"
+apiSolutionCategory: true
 resourceTypes: 
   - "BPMN"
   - "DMN"

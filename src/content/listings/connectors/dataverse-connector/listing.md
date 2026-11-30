@@ -6,6 +6,7 @@ creatorName: "ilume informatik AG"
 creatorUrl: "https://ilume.de/"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

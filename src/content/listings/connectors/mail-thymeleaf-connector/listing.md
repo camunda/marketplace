@@ -6,6 +6,7 @@ creatorName: "brix IT solutions"
 creatorUrl: "https://www.brix.ch/"
 categories: 
   - "Collaboration Tools"
+apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 bpmnTypes: 

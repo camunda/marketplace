@@ -6,6 +6,7 @@ creatorName: "Camunda / Pierre-Yves Monnet"
 creatorUrl: "http://camunda.com"
 categories: 
   - "Automation Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

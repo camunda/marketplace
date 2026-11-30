@@ -6,6 +6,7 @@ creatorName: "Aakash Chaudhari"
 creatorUrl: "https://www.linkedin.com/in/aakash-chaudhari-/"
 categories: 
   - "Automation Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

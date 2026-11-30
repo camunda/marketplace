@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Technical Protocols"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

@@ -7,6 +7,7 @@ creatorName: "Camunda / Calvin Robbins"
 creatorUrl: "https://www.linkedin.com/in/calvinrobbins/"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

@@ -6,6 +6,7 @@ creatorName: "Incentro"
 creatorUrl: "https://www.incentro.com/en"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

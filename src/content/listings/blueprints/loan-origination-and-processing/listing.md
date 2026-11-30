@@ -1,6 +1,5 @@
 ---
 id: 450143
-apiSolutionCategory: true
 name: "Loan Origination and Processing"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

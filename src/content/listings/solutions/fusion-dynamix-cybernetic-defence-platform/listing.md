@@ -1,6 +1,5 @@
 ---
 id: 773510
-apiAnyIndustry: true
 name: "Fusion Dynamix - Cybernetic Defence Platform"
 legacySlug: "fusion-dynamix---cybernetic-defence-platform"
 type: 
@@ -11,6 +10,7 @@ creatorName: "Blue Nebula"
 creatorUrl: "https://bluenebula.io"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
 resourceTypes: 
   - "BPMN"
 compatibleVersions: 

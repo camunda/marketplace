@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "https://camunda.com"
 categories: 
   - "Collaboration Tools"
+apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 
@@ -19,6 +20,7 @@ compatibleVersions:
   - "8.10"
 availability: "open-source"
 description: "Teams and Slack process notifications"
+seoDescription: "Send messages, Adaptive Cards, Block Kit payloads, and Camunda forms to Microsoft Teams and Slack from your BPMN processes. Create channels and run chat-driven, human-in-the-loop processes, with no bot tokens or app credentials to manage in your process models."
 templates: 
   - url: "https://raw.githubusercontent.com/camunda/connectors/main/connectors/app-integrations/element-templates/app-integrations-connector.json"
     name: "App Integrations Connector Outbound Template"
@@ -28,8 +30,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-28"
 ---
-
-*Bring your processes into Microsoft Teams and Slack*
 
 Send messages, Adaptive Cards, Block Kit payloads, and Camunda forms to Microsoft Teams and Slack from your BPMN processes. Create channels and run chat-driven, human-in-the-loop processes, with no bot tokens or app credentials to manage in your process models.
 

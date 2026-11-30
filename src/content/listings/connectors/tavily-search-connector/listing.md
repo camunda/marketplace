@@ -6,6 +6,7 @@ creatorName: "Mathieu Stennier"
 creatorUrl: "https://github.com/mathieu-stennier"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

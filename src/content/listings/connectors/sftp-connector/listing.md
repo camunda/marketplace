@@ -6,6 +6,7 @@ creatorName: "Infosys"
 creatorUrl: "https://www.infosys.com/"
 categories: 
   - "Technical Protocols"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

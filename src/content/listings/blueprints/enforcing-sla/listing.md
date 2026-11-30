@@ -1,13 +1,13 @@
 ---
 id: 437161
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "Enforcing SLA"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
+apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "camunda.com"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

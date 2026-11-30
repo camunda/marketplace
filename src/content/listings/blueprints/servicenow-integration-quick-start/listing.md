@@ -1,12 +1,12 @@
 ---
 id: 632605
-apiAnyIndustry: true
 name: "ServiceNow Integration Quick Start"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Quick Start"
+apiAnyIndustry: true
 resourceTypes: 
   - "BPMN"
 compatibleVersions: 

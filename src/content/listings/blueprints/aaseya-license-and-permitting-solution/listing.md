@@ -1,6 +1,5 @@
 ---
 id: 475968
-apiSolutionCategory: true
 name: "Aaseya License & Permitting Solution"
 legacySlug: "aaseya-license-permitting-solution"
 creatorType: "partner"
@@ -10,6 +9,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Public Sector"
+apiSolutionCategory: true
 useCases: 
   - "Simplified case management"
 resourceTypes: 

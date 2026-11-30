@@ -5,6 +5,7 @@ creatorType: "community"
 creatorName: "Camunda / Pierre-Yves Monnet"
 categories: 
   - "Technical Protocols"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

@@ -6,6 +6,7 @@ creatorName: "Camunda / Mathieu Stennier"
 creatorUrl: "https://www.camunda.com"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

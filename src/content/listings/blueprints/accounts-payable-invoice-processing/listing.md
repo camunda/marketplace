@@ -1,7 +1,5 @@
 ---
 id: 461194
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "Accounts Payable Invoice Processing"
 creatorType: "partner"
 creatorName: "Cognizant"
@@ -19,6 +17,8 @@ industries:
   - "Supply Chain & Logistics"
   - "Public Sector"
   - "Telecommunications"
+apiAnyIndustry: true
+apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

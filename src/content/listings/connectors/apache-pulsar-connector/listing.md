@@ -6,6 +6,7 @@ creatorName: "Charan Teja Choppavarapu"
 creatorUrl: "https://www.linkedin.com/in/charanteja-choppavarapu/"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

@@ -1,6 +1,5 @@
 ---
 id: 450144
-apiSolutionCategory: true
 name: "Mixed Service Order Management"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -11,6 +10,7 @@ industries:
   - "Media and Entertainment"
   - "Technology"
   - "Supply Chain & Logistics"
+apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

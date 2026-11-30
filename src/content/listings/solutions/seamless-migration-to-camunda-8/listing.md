@@ -1,6 +1,5 @@
 ---
 id: 622811
-apiAnyIndustry: true
 name: "Seamless Migration to Camunda 8"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "Nterra"
 creatorUrl: "https://www.nterra.com/?utm_source=camundamarketplace&utm_medium=link"
 categories: 
   - "Migration Solutions"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

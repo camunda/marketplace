@@ -1,6 +1,5 @@
 ---
 id: 784361
-apiAnyIndustry: true
 name: "AI Process Analysis & Optimization Agent"
 legacySlug: "ai-process-analysis-optimization-agent"
 type: 
@@ -11,6 +10,7 @@ creatorName: "mpmX GmbH"
 creatorUrl: "https://mpmx.ai/"
 categories: 
   - "Agentic Solutions"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

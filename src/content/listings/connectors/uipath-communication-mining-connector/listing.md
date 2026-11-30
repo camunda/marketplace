@@ -6,6 +6,7 @@ creatorName: "BP3 Global"
 creatorUrl: "https://www.bp-3.com/camunda"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 bpmnTypes: 

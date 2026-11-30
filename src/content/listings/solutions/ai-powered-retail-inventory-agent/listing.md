@@ -1,6 +1,5 @@
 ---
 id: 778695
-apiSolutionCategory: true
 name: "AI-Powered Retail Inventory Agent"
 type: 
   - "solution"
@@ -15,6 +14,7 @@ industries:
   - "Manufacturing"
   - "Retail"
   - "Supply Chain & Logistics"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
   - "Simplified case management"

@@ -1,6 +1,5 @@
 ---
 id: 475970
-apiSolutionCategory: true
 name: "Customer Data Centralization in TELCO"
 creatorType: "partner"
 creatorName: "NTConsult"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Telecommunications"
+apiSolutionCategory: true
 useCases: 
   - "Simplified case management"
 compatibleVersions: 

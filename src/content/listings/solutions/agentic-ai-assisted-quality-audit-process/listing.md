@@ -1,6 +1,5 @@
 ---
 id: 519046
-apiAnyIndustry: true
 name: "Agentic AI Assisted Quality Audit Process"
 type: 
   - "solution"
@@ -22,6 +21,7 @@ industries:
   - "Supply Chain & Logistics"
   - "Public Sector"
   - "Telecommunications"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

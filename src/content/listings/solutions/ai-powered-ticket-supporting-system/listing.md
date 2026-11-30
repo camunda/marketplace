@@ -1,6 +1,5 @@
 ---
 id: 613092
-apiAnyIndustry: true
 name: "AI-Powered Ticket Supporting System"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://acheron-tech.com/"
 categories: 
   - "Agentic Solutions"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

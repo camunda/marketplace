@@ -1,12 +1,12 @@
 ---
 id: 829718
-apiAnyIndustry: true
 name: "Camunda Agent Starter Project"
 creatorType: "community"
 creatorName: "Camunda / Niall Deehan"
 creatorUrl: "http://www.camunda.com"
 categories: 
   - "Quick Start"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

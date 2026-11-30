@@ -15,6 +15,7 @@ compatibleVersions:
   - "8.9"
   - "8.10"
 description: "Execute Nextcloud operations from Camunda"
+seoDescription: "The Nextcloud File connector runs file and folder operations in Nextcloud directly from Camunda BPMN processes. Create and list folders, and upload, download, copy, move, and delete files, without additional service implementation or custom backend logic."
 smTemplate: "https://github.com/ilume-Informatik-AG/nextcloud-connector/tree/master/nextcloud-connector-outbound"
 links: 
   github: "https://github.com/ilume-Informatik-AG/nextcloud-connector/tree/master/nextcloud-connector-outbound"
@@ -22,8 +23,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-28"
 ---
-
-*Execute file and folder operations in Nextcloud from Camunda*
 
 The Nextcloud File connector runs file and folder operations in Nextcloud directly from Camunda BPMN processes. Create and list folders, and upload, download, copy, move, and delete files, without additional service implementation or custom backend logic.
 

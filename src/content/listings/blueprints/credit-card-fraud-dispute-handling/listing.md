@@ -1,6 +1,5 @@
 ---
 id: 449510
-apiSolutionCategory: true
 name: "Credit Card Fraud Dispute Handling"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

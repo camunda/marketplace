@@ -1,12 +1,12 @@
 ---
 id: 808028
-apiAnyIndustry: true
 name: "AI Firewall Agent"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Patterns"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

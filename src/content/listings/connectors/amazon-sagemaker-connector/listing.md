@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "www.camunda.com"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 bpmnTypes: 

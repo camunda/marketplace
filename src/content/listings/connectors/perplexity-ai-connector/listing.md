@@ -6,6 +6,7 @@ creatorName: "Nagarro"
 creatorUrl: "https://www.nagarro.com/en/"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

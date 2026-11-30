@@ -6,6 +6,7 @@ creatorName: "Nodero"
 creatorUrl: "https://nodero.com/"
 categories: 
   - "Cloud Computing Services"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

@@ -6,6 +6,7 @@ creatorName: "envite consulting GmbH"
 creatorUrl: "https://envite.de/"
 categories: 
   - "Cloud Computing Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

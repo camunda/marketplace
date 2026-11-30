@@ -6,6 +6,7 @@ creatorName: "Ganesh Kumar"
 creatorUrl: "https://www.linkedin.com/in/ganesh-kumar-g-01a047325/"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

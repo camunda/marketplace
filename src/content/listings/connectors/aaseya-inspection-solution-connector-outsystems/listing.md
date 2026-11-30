@@ -6,6 +6,7 @@ creatorName: "Aaseya IT Services Pvt. Ltd."
 creatorUrl: "https://aaseya.com/"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 runtimes: 
   - "self-hosted"
 connectorTypes: 

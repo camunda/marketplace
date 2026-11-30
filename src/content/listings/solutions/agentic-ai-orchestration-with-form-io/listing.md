@@ -1,7 +1,5 @@
 ---
 id: 719979
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "Agentic AI Orchestration with Form.io"
 legacySlug: "agentic-ai-orchestration-with-formio"
 type: 
@@ -13,6 +11,8 @@ creatorUrl: "https://form.io/"
 categories: 
   - "Agentic Solutions"
   - "Solution Accelerators"
+apiAnyIndustry: true
+apiSolutionCategory: true
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

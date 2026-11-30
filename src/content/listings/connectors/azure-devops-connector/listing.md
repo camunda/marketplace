@@ -6,6 +6,7 @@ creatorName: "BP3 Global"
 creatorUrl: "https://www.bp-3.com/camunda"
 categories: 
   - "Collaboration Tools"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 
@@ -27,7 +28,6 @@ links:
   support: "https://support.bp-3.com/"
 lastModified: "2024-04-08"
 ---
-
 
 Use the Azure DevOps Connector to access Azure's comprehensive DevOps tools. Managing issues can be automated and orchestrated from within Camunda.
 

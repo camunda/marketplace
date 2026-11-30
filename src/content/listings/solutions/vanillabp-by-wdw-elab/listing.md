@@ -17,6 +17,7 @@ industries:
   - "Supply Chain & Logistics"
   - "Public Sector"
   - "Telecommunications"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 
@@ -42,7 +43,7 @@ Migrate from Camunda 7 to 8 with VanillaBP: seamless, flexible, and low-risk. Ru
 
 ### Run Camunda 7 and 8 with the same business code
 
-VanillaBP enables Camunda 7 and 8 to use the same business code base. 
+VanillaBP enables Camunda 7 and 8 to use the same business code base.
 Once lifted to VanillaBP, migrating from Camunda 7 to 8 is just a matter of configuration.
 
 ### Operate both platforms in parallel

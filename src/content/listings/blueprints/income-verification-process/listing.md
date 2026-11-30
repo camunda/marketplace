@@ -1,6 +1,5 @@
 ---
 id: 451492
-apiSolutionCategory: true
 name: "Income Verification Process"
 creatorType: "partner"
 creatorName: "Capital BPM"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

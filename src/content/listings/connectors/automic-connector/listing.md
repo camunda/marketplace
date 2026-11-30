@@ -6,6 +6,7 @@ creatorName: "best-blu consulting with energy GmbH"
 creatorUrl: "https://best-blu.de"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

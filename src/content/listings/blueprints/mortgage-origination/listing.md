@@ -1,6 +1,5 @@
 ---
 id: 449339
-apiSolutionCategory: true
 name: "Mortgage Origination"
 creatorType: "partner"
 creatorName: "Capital BPM"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

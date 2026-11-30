@@ -6,6 +6,7 @@ creatorName: "HCLTech"
 creatorUrl: "https://hcltech.com"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 runtimes: 
   - "self-hosted"
 connectorTypes: 

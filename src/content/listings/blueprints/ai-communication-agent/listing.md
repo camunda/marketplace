@@ -1,12 +1,12 @@
 ---
 id: 808027
-apiAnyIndustry: true
 name: "AI Communication Agent"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Patterns"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

@@ -6,6 +6,7 @@ creatorName: "BP3 Global"
 creatorUrl: "https://bp-3.com/camunda"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 
@@ -28,7 +29,6 @@ links:
   support: "https://support.bp-3.com/"
 lastModified: "2024-04-08"
 ---
-
 
 ## Features
 

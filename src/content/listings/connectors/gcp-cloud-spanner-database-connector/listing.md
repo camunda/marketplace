@@ -6,6 +6,7 @@ creatorName: "Acheron"
 creatorUrl: "https://acheron-tech.com/"
 categories: 
   - "Data & Analytics"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

@@ -1,6 +1,5 @@
 ---
 id: 844739
-apiAnyIndustry: true
 name: "Camunda 8 Self-Managed on STACKIT"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "Consid GmbH"
 creatorUrl: "https://www.consid.com"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

@@ -6,6 +6,7 @@ creatorName: "Bastian Körber"
 creatorUrl: "https://github.com/bastiankoerber"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

@@ -1,6 +1,5 @@
 ---
 id: 808029
-apiAnyIndustry: true
 name: "KADAI Enterprise Task Management"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "envite consulting GmbH"
 creatorUrl: "https://envite.de/green-bpm"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
 compatibleVersions: 
   - "8.8"
   - "8.9"

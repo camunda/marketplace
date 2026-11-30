@@ -1,6 +1,5 @@
 ---
 id: 786674
-apiAnyIndustry: true
 name: "Camunda 8 Migration Solution"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "cimt AG"
 creatorUrl: "https://www.cimt-ag.de/"
 categories: 
   - "Migration Solutions"
+apiAnyIndustry: true
 compatibleVersions: 
   - "8.6"
   - "8.7"

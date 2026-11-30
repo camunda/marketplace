@@ -6,6 +6,7 @@ creatorName: "Camunda / Enrico Curiotto"
 creatorUrl: "https://github.com/ecuriotto"
 categories: 
   - "Collaboration Tools"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

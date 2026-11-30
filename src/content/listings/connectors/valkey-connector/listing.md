@@ -6,6 +6,7 @@ creatorName: "Aakash Chaudhari"
 creatorUrl: "https://www.linkedin.com/in/aakash-chaudhari-/"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

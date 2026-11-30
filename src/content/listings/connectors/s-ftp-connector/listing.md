@@ -7,6 +7,7 @@ creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com/"
 categories: 
   - "Technical Protocols"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

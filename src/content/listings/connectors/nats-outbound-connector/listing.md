@@ -6,6 +6,7 @@ creatorName: "Joe Pappas"
 creatorUrl: "https://github.com/superbeagle"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

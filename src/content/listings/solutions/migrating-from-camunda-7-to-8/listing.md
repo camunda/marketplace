@@ -1,6 +1,5 @@
 ---
 id: 775500
-apiAnyIndustry: true
 name: "Migrating from Camunda 7 to 8"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "envite"
 creatorUrl: "https://envite.de"
 categories: 
   - "Migration Solutions"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

@@ -6,6 +6,7 @@ creatorName: "ABBYY"
 creatorUrl: "https://www.abbyy.com/"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

@@ -6,6 +6,7 @@ creatorName: "Infosys"
 creatorUrl: "https://www.infosys.com/"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

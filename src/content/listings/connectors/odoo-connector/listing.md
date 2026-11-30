@@ -6,6 +6,7 @@ creatorName: "Tehuti Projects"
 creatorUrl: "https://www.tehutiprojects.com"
 categories: 
   - "Enterprise Applications"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

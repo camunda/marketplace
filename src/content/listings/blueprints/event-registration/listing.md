@@ -1,6 +1,5 @@
 ---
 id: 437163
-apiSolutionCategory: true
 name: "Event Registration"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Media and Entertainment"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

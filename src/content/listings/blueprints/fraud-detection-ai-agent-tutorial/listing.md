@@ -1,6 +1,5 @@
 ---
 id: 490021
-apiAnyIndustry: true
 name: "Fraud Detection AI Agent Tutorial"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -11,6 +10,7 @@ industries:
   - "Financial Services"
   - "Insurance"
   - "Telecommunications"
+apiAnyIndustry: true
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

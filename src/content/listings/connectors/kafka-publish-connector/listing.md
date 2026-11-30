@@ -6,6 +6,7 @@ creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com/"
 categories: 
   - "Cloud Computing Services"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 bpmnTypes: 

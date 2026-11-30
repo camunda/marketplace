@@ -1,6 +1,5 @@
 ---
 id: 519694
-apiAnyIndustry: true
 name: "Migration of Camunda 7 to 8"
 type: 
   - "solution"
@@ -21,6 +20,7 @@ industries:
   - "Supply Chain & Logistics"
   - "Public Sector"
   - "Telecommunications"
+apiAnyIndustry: true
 compatibleVersions: 
   - "8.2"
   - "8.3"

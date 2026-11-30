@@ -6,6 +6,7 @@ creatorName: "viadee Unternehmensberatung AG"
 creatorUrl: "https://www.viadee.de/"
 categories: 
   - "Cloud Computing Services"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

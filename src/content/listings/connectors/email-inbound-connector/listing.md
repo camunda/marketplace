@@ -6,6 +6,7 @@ creatorName: "Joe Pappas"
 creatorUrl: "https://github.com/superbeagle"
 categories: 
   - "Collaboration Tools"
+apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 bpmnTypes: 

@@ -1,6 +1,5 @@
 ---
 id: 873327
-apiSolutionCategory: true
 name: "Intelligent Mail Classification and Filing Engine"
 creatorType: "partner"
 creatorName: "ilume informatik AG"
@@ -9,6 +8,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Technology"
+apiSolutionCategory: true
 compatibleVersions: 
   - "8.9"
 availability: "listing-only"

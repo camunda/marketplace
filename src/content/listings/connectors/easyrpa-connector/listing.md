@@ -6,6 +6,7 @@ creatorName: "IBA Group"
 creatorUrl: "https://ibagroupit.com/services/custom-enterprise-solutions/camunda-bpm/"
 categories: 
   - "Automation Services"
+apiAnyIndustry: true
 useCases: 
   - "RPA bot orchestration"
 bpmnTypes: 

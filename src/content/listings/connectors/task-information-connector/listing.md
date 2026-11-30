@@ -6,6 +6,7 @@ creatorName: "Domingos Dias"
 creatorUrl: "https://selenium.ao/"
 categories: 
   - "Technical Protocols"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

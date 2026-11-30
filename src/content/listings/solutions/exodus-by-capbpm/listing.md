@@ -1,6 +1,5 @@
 ---
 id: 480548
-apiAnyIndustry: true
 name: "Exodus by CapBPM"
 type: 
   - "solution"
@@ -21,6 +20,7 @@ industries:
   - "Supply Chain & Logistics"
   - "Public Sector"
   - "Telecommunications"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

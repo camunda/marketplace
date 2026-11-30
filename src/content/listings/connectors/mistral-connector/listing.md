@@ -6,6 +6,7 @@ creatorName: "William Marcq"
 creatorUrl: "https://www.linkedin.com/in/william-marcq/"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 

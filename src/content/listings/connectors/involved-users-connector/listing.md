@@ -9,6 +9,7 @@ runtimes:
 connectorTypes: 
   - "outbound"
 description: "Get the users involved in active user tasks"
+seoDescription: "Find everyone involved in a process instance's active user tasks, from assignees to candidate users and candidate group members, so you can notify the right people. Add or exclude specific users and groups as needed, and keep working on OIDC-secured clusters."
 templates: 
   - url: "https://raw.githubusercontent.com/camunda-community-hub/camunda-8-connector-involvedusers/28f52916bf50087c72142605c0aaeec453cb10d4/element-templates/involveduser-function.json"
     name: "Involved users Outbound Template"
@@ -18,8 +19,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-28"
 ---
-
-*Find the right people for every user task*
 
 Find everyone involved in a process instance's active user tasks, from assignees to candidate users and candidate group members, so you can notify the right people. Add or exclude specific users and groups as needed, and keep working on OIDC-secured clusters.
 

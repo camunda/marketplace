@@ -6,6 +6,7 @@ creatorName: "Camunda / Pierre-Yves Monnet"
 creatorUrl: "http://www.camunda.com"
 categories: 
   - "External Data Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 
@@ -29,7 +30,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-15"
 ---
-
 
 Work with CSV files in business processes by reading and updating data.
 

@@ -6,6 +6,7 @@ creatorName: "Camunda"
 creatorUrl: "http://camunda.com"
 categories: 
   - "Automation Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 

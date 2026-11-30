@@ -1,6 +1,5 @@
 ---
 id: 449343
-apiSolutionCategory: true
 name: "Trade Exception Remediation Processing"
 creatorType: "camunda"
 creatorName: "Camunda"
@@ -8,6 +7,7 @@ categories:
   - "Solution Accelerators"
 industries: 
   - "Financial Services"
+apiSolutionCategory: true
 useCases: 
   - "Human Task orchestration"
 resourceTypes: 

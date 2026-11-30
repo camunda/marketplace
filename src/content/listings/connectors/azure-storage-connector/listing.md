@@ -6,6 +6,7 @@ creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com/"
 categories: 
   - "Data & Analytics"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 

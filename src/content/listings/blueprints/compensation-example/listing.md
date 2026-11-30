@@ -1,13 +1,13 @@
 ---
 id: 437443
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "Compensation Example"
 creatorType: "community"
 creatorName: "Niall Deehan"
 creatorUrl: "https://github.com/NPDeehan"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
+apiSolutionCategory: true
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

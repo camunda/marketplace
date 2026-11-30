@@ -5,6 +5,7 @@ creatorType: "community"
 creatorName: "Mathias Geat"
 categories: 
   - "AI Services"
+apiAnyIndustry: true
 resourceTypes: 
   - "Connector Template"
 bpmnTypes: 
@@ -29,7 +30,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-09-23"
 ---
-
 
 Use TypeSafe's Jev model to classify, score, or judge any piece of text or structured data, and get back reliable, structured answers your process can act on directly.
 

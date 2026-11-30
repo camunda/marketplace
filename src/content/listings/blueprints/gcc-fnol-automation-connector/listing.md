@@ -1,13 +1,13 @@
 ---
 id: 676862
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "GCC FNOL Automation Connector"
 creatorType: "community"
 creatorName: "Ganesh Kumar"
 creatorUrl: "https://www.linkedin.com/in/ganesh-kumar-g-01a047325/"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
+apiSolutionCategory: true
 resourceTypes: 
   - "BPMN"
   - "DMN"

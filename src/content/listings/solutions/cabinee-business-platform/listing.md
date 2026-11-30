@@ -1,6 +1,5 @@
 ---
 id: 862177
-apiAnyIndustry: true
 name: "Cabinee Business Platform"
 type: 
   - "solution"
@@ -10,6 +9,7 @@ creatorName: "Reunico LLP"
 creatorUrl: "https://cabinee.com"
 categories: 
   - "Solution Accelerators"
+apiAnyIndustry: true
 useCases: 
   - "Human Task orchestration"
 compatibleVersions: 

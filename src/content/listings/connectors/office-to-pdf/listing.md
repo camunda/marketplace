@@ -6,6 +6,7 @@ creatorName: "Camunda / Pierre-Yves Monnet"
 creatorUrl: "https://github.com/pierre-yves-monnet"
 categories: 
   - "Data & Analytics"
+apiAnyIndustry: true
 bpmnTypes: 
   - "bpmn:Task"
 runtimes: 
