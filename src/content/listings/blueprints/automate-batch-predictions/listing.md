@@ -1,23 +1,11 @@
 ---
 id: 451491
-apiAnyIndustry: true
 name: "Automate Batch Predictions"
 creatorType: "partner"
 creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://acheron-tech.com/"
 categories: 
   - "Quick Start"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

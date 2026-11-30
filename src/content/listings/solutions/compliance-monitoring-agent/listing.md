@@ -31,7 +31,6 @@ links:
 lastModified: "2025-06-30"
 ---
 
-
 The Compliance Monitoring Agent ensures consistent oversight and better audit readiness for events in highly regulated industries by automating risk detection and safeguards without human intervention.
 
 ## Features

@@ -21,6 +21,7 @@ compatibleVersions:
   - "8.10"
 availability: "open-source"
 description: "Open source System-1 decisions, mapped into processes"
+seoDescription: "Replace an LLM-in-the-loop decision with a fast, typed decision from the open source Laya engine. Select a pre-approved decision pack and write choice/score/yes-no answers straight to process variables. No model key is needed. The connector talks to a self-hosted Laya server."
 templates: 
   - url: "https://raw.githubusercontent.com/bpmforbusiness/camunda-laya-connector/refs/heads/main/connector/element-templates/laya-decision.json"
     name: "Laya Decision (System 1) Outbound Template"
@@ -30,8 +31,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-16"
 ---
-
-*Get typed AI decisions from Laya in Camunda*
 
 Replace an LLM-in-the-loop decision with a fast, typed decision from the open source Laya engine. Select a pre-approved decision pack and write choice/score/yes-no answers straight to process variables. No model key is needed. The connector talks to a self-hosted Laya server.
 

@@ -13,6 +13,7 @@ connectorTypes:
 compatibleVersions: 
   - "8.9"
 description: "Search, create, delete, and move LDAP entries"
+seoDescription: "Manage LDAP directory entries from your Camunda processes. Search for entries, create new ones, and delete or move existing ones, for example to automate the synchronization between your directory and Camunda users together with the Identity connector."
 templates: 
   - url: "https://raw.githubusercontent.com/camunda-community-hub/camunda-8-connector-ldap/main/element-templates/ldap-function.json"
     name: "Lpad operation Outbound Template"
@@ -22,8 +23,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-28"
 ---
-
-*Manage your LDAP directory from your processes*
 
 Manage LDAP directory entries from your Camunda processes. Search for entries, create new ones, and delete or move existing ones, for example to automate the synchronization between your directory and Camunda users together with the Identity connector.
 

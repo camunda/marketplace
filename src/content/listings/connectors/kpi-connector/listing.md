@@ -19,6 +19,7 @@ compatibleVersions:
   - "8.10"
 availability: "open-source"
 description: "Create and store KPI records"
+seoDescription: "Collect KPI data from your process instances and save it in a business database. More than 20 functions cover tasks such as finding users who complete tasks, measuring the duration between two tasks, and counting the number of errors thrown during execution."
 templates: 
   - url: "https://raw.githubusercontent.com/camunda-community-hub/camunda-8-connector-KPI/refs/heads/main/element-templates/kpi-function.json"
     name: "KPI Outbound Template"
@@ -28,8 +29,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-15"
 ---
-
-*Turn process instance data into KPI records*
 
 Collect KPI data from your process instances and save it in a business database. More than 20 functions cover tasks such as finding users who complete tasks, measuring the duration between two tasks, and counting the number of errors thrown during execution.
 

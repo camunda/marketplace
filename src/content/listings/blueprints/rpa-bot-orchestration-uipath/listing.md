@@ -1,23 +1,11 @@
 ---
 id: 441351
-apiAnyIndustry: true
 name: "RPA Bot Orchestration (UiPath)"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Patterns"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 useCases: 
   - "RPA bot orchestration"
 compatibleVersions: 

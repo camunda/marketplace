@@ -1,6 +1,5 @@
 ---
 id: 786674
-apiAnyIndustry: true
 name: "Camunda 8 Migration Solution"
 type: 
   - "solution"

@@ -11,7 +11,8 @@
  * Usage: node scripts/extract.mjs [--skip-images]
  */
 
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
@@ -89,6 +90,29 @@ function tagChildren(product, groupName) {
   return (product.tags ?? [])
     .filter((t) => t.name === groupName)
     .flatMap((t) => (t.children ?? []).map((c) => c.name));
+}
+
+// Industry rule: an empty industries list means "any industry". AppDirect
+// also models this as an "Any" tag, sometimes combined with real industries:
+// - "Any" + every industry is redundant -> empty list.
+// - "Any" + a subset is contradictory -> the explicit industries win.
+// - No Industry tags at all -> empty list (source data gap, treated as any).
+const ALL_INDUSTRIES = [
+  'Financial Services',
+  'Healthcare',
+  'Insurance',
+  'Manufacturing',
+  'Media and Entertainment',
+  'Public Sector',
+  'Retail',
+  'Supply Chain & Logistics',
+  'Technology',
+  'Telecommunications',
+];
+
+function normalizeIndustries(children) {
+  const real = children.filter((i) => i !== 'Any');
+  return ALL_INDUSTRIES.every((i) => real.includes(i)) ? [] : real;
 }
 
 /** Tags of AppDirect kind CATEGORY: carry the listing type and its subcategories. */
@@ -223,6 +247,46 @@ function queueImage(url, dir, baseName) {
   return name;
 }
 
+// ---------------------------------------------------------------------------
+// BPMN process previews. Some listings link a .bpmn file instead of a static
+// image; pre-render the diagram to gallery-bpmn-1.svg (PNG screenshots from
+// the headless viewer duplicate the diagram) so the site and the API feeds
+// serve a normal image. Re-rendering overwrites the same file name.
+// ---------------------------------------------------------------------------
+
+const previewJobs = []; // { dir, url }
+
+async function renderPreviews() {
+  const { convert } = await import('bpmn-to-image');
+  let ok = 0;
+  let failed = 0;
+  const failures = [];
+  const queue = [...previewJobs];
+  async function worker() {
+    while (queue.length) {
+      const { dir, url } = queue.shift();
+      const tmp = mkdtempSync(join(tmpdir(), 'marketplace-bpmn-'));
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const bpmn = join(tmp, 'preview.bpmn');
+        writeFileSync(bpmn, Buffer.from(await res.arrayBuffer()));
+        const target = join(CONTENT_DIR, dir, 'gallery-bpmn-1.svg');
+        mkdirSync(dirname(target), { recursive: true });
+        await convert(bpmn, target);
+        ok++;
+      } catch (err) {
+        failed++;
+        failures.push(`${url} -> ${err.message}`);
+      } finally {
+        rmSync(tmp, { recursive: true, force: true });
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 2 }, worker));
+  return { ok, failed, failures };
+}
+
 async function downloadImages() {
   if (SKIP_IMAGES) return { ok: 0, failed: 0, failures: [] };
   const jobs = [...imageJobs.entries()];
@@ -299,6 +363,7 @@ function toListing(product, canonicalVendor, usedSlugs) {
     ...(product.screenshots ?? []).map((s) => s.imageUrlSrcset?.['2x'] ?? s.imageUrl),
   ];
   gallerySources.filter(Boolean).forEach((url, i) => queueImage(url, dir, `gallery-${i + 1}`));
+  if (attrs.preview) previewJobs.push({ dir, url: attrs.preview });
 
   const links = {
     github: attrs.github,
@@ -334,12 +399,7 @@ function toListing(product, canonicalVendor, usedSlugs) {
     creatorName: product.provider?.name ? canonicalVendor(product.provider.name) : null,
     creatorUrl: attrs.creatorUrl ?? null,
     categories: categoryValues,
-    industries: tagChildren(product, 'Industry').filter((i) => i !== 'Any'),
-    apiAnyIndustry: tagChildren(product, 'Industry').includes('Any') || undefined,
-    apiSolutionCategory:
-      categoryTags.some((tag) =>
-        tag.name === 'Blueprints' && (tag.children ?? []).some((child) => child.name === 'Solution Accelerators'),
-      ) || undefined,
+    industries: normalizeIndustries(tagChildren(product, 'Industry')),
     useCases: tagChildren(product, 'Use Case'),
     resourceTypes: tagChildren(product, 'Resource Types Included'),
     bpmnTypes: tagChildren(product, 'Supported BPMN Types'),
@@ -450,9 +510,12 @@ for (const { dir, record, body } of listings) {
 }
 
 const { ok, failed, failures } = await downloadImages();
+const previews = await renderPreviews();
 
 const byDir = (d) => listings.filter((l) => l.dir.startsWith(d)).length;
 console.log(`extracted ${listings.length} listings -> ${CONTENT_DIR}`);
 console.log(`  connectors: ${byDir('connectors')}, blueprints: ${byDir('blueprints')}, solutions: ${byDir('solutions')}, misc: ${byDir('misc')}`);
 console.log(`images: ${ok} downloaded, ${failed} failed${SKIP_IMAGES ? ' (skipped)' : ''}`);
 for (const f of failures) console.log(`  FAILED ${f}`);
+console.log(`bpmn previews: ${previews.ok} rendered, ${previews.failed} failed`);
+for (const f of previews.failures) console.log(`  FAILED ${f}`);

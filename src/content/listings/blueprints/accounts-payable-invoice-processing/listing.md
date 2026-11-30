@@ -1,24 +1,11 @@
 ---
 id: 461194
-apiSolutionCategory: true
-apiAnyIndustry: true
 name: "Accounts Payable Invoice Processing"
 creatorType: "partner"
 creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com/us/en"
 categories: 
   - "Solution Accelerators"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

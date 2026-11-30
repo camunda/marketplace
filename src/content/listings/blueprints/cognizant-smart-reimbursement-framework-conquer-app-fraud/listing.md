@@ -1,6 +1,5 @@
 ---
 id: 483754
-apiSolutionCategory: true
 name: "Cognizant Smart Reimbursement Framework: Conquer APP Fraud"
 creatorType: "partner"
 creatorName: "Cognizant"
@@ -27,7 +26,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2025-06-02"
 ---
-
 
 Cognizant's Smart APP-Fraud Reimbursement Framework, powered by the Camunda platform, offers a comprehensive solution, addressing the limitations of Reimbursement Claims Management System (RCMS) and empowering Payment Systems Regulators (PSRs) to effectively combat Authorized Push Payment (APP) fraud.
 

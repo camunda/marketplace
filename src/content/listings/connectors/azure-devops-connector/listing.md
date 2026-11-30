@@ -28,7 +28,6 @@ links:
 lastModified: "2024-04-08"
 ---
 
-
 Use the Azure DevOps Connector to access Azure's comprehensive DevOps tools. Managing issues can be automated and orchestrated from within Camunda.
 
 ## Features

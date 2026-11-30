@@ -1,6 +1,5 @@
 ---
 id: 519046
-apiAnyIndustry: true
 name: "Agentic AI Assisted Quality Audit Process"
 type: 
   - "solution"
@@ -11,17 +10,6 @@ creatorUrl: "https://www.cognizant.com"
 categories: 
   - "Agentic Solutions"
   - "Solution Accelerators"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

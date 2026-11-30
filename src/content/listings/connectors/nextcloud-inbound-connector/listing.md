@@ -16,6 +16,7 @@ compatibleVersions:
   - "8.8"
 availability: "open-source"
 description: "Respond to external Nextcloud requests"
+seoDescription: "The Nextcloud Inbound connector responds to external requests from Nextcloud and passes their metadata directly to Camunda BPMN processes. Start new process instances or trigger actions in running ones when files and folders are created, updated, or deleted."
 smTemplate: "https://github.com/ilume-Informatik-AG/nextcloud-connector/tree/master/nextcloud-connector-inbound"
 links: 
   github: "https://github.com/ilume-Informatik-AG/nextcloud-connector/tree/master/nextcloud-connector-inbound"
@@ -23,8 +24,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-28"
 ---
-
-*Respond to external requests from Nextcloud*
 
 The Nextcloud Inbound connector responds to external requests from Nextcloud and passes their metadata directly to Camunda BPMN processes. Start new process instances or trigger actions in running ones when files and folders are created, updated, or deleted.
 

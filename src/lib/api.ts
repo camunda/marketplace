@@ -65,12 +65,20 @@ export function blueprintFacets(l: Listing) {
     useCases: l.useCases.map((u) =>
       u.toLowerCase() === 'microservices orchestration' ? 'microservice orchestration' : u,
     ),
-    categories: [...l.categories, ...(l.apiSolutionCategory ? ['solutions'] : [])],
+    // The API filter calls the "Solution Accelerators" category "solutions".
+    categories: [
+      ...l.categories,
+      ...(l.categories.includes('Solution Accelerators') ? ['solutions'] : []),
+    ],
     industries: [
       ...l.industries.map((i) =>
         i.toLowerCase() === 'supply chain & logistics' ? 'supply chain and logistics' : i,
       ),
-      ...(l.apiAnyIndustry ? ['any'] : []),
+      // Rule: an empty industries list means "any industry" (see extract.mjs).
+      // Accepted deviation from the live API: the Java service only matches
+      // "Any" against the explicit AppDirect tag, so untagged products match
+      // no industry filter there.
+      ...(l.industries.length === 0 ? ['any'] : []),
     ],
     creatorType: l.creatorType ?? null,
     compatibleVersions: l.compatibleVersions,

@@ -1,6 +1,5 @@
 ---
 id: 519685
-apiAnyIndustry: true
 name: "AI Customer Service Agent"
 type: 
   - "solution"
@@ -10,17 +9,6 @@ creatorName: "Incentro"
 creatorUrl: "https://www.incentro.com/"
 categories: 
   - "Agentic Solutions"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 useCases: 
   - "Agentic AI orchestration"
 compatibleVersions: 

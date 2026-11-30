@@ -97,6 +97,10 @@ Only `id`, `name` and `description` are required; every other field is omitted w
 A listing that belongs to more than one type adds an explicit `type: [...]` field.
 The schema in `src/content.config.ts` validates every field at build time.
 
+An empty `industries` list means "any industry": the listing matches the "Any" filter
+in the blueprint API. `npm run extract` normalizes AppDirect tags to this rule
+(`normalizeIndustries` in `scripts/extract.mjs`).
+
 ## Deployment
 
 Two GitHub Actions workflows deploy the site:

@@ -1,6 +1,5 @@
 ---
 id: 519694
-apiAnyIndustry: true
 name: "Migration of Camunda 7 to 8"
 type: 
   - "solution"
@@ -10,17 +9,6 @@ creatorName: "\"J-IT\" IT-Dienstleistungs GesmbH"
 creatorUrl: "https://jit.at/"
 categories: 
   - "Migration Solutions"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 compatibleVersions: 
   - "8.2"
   - "8.3"

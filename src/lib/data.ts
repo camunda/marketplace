@@ -31,9 +31,15 @@ function toListing(entry: ListingEntry): Listing {
   const dir = join(CONTENT_DIR, typeDir, slug);
   const files = existsSync(dir) ? readdirSync(dir) : [];
   const icon = files.find((f) => /^icon\.(png|jpe?g|gif|svg|webp)$/i.test(f)) ?? null;
+  // gallery-bpmn-* are pre-rendered process previews (scripts/extract.mjs)
+  // and lead the carousel; the numbered AppDirect screenshots follow.
   const gallery = files
-    .filter((f) => /^gallery-\d+\.(png|jpe?g|gif|svg|webp)$/i.test(f))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+    .filter((f) => /^gallery-(?:\d+|bpmn-\d+)\.(png|jpe?g|gif|svg|webp)$/i.test(f))
+    .sort((a, b) => {
+      const aBpmn = a.startsWith('gallery-bpmn-') ? 0 : 1;
+      const bBpmn = b.startsWith('gallery-bpmn-') ? 0 : 1;
+      return aBpmn - bBpmn || a.localeCompare(b, undefined, { numeric: true });
+    });
   return {
     ...entry.data,
     slug,

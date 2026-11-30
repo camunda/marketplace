@@ -30,7 +30,6 @@ links:
 lastModified: "2026-10-15"
 ---
 
-
 Work with CSV files in business processes by reading and updating data.
 
 ## Features

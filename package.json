@@ -24,7 +24,8 @@
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react-oxc": "^0.4.3"
+    "@vitejs/plugin-react-oxc": "^0.4.3",
+    "bpmn-to-image": "^0.10.0"
   },
   "overrides": {
     "vite": "^6.4.0",

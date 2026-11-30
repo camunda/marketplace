@@ -19,6 +19,7 @@ compatibleVersions:
   - "8.10"
 availability: "open-source"
 description: "Automate Camunda Identity operations"
+seoDescription: "Use more than 20 functions to create, search, and delete users, roles, and groups, and to create and delete clients. You can also create authorizations and manage items, such as adding users to groups, so all identity operations are automated as part of a process."
 templates: 
   - url: "https://raw.githubusercontent.com/camunda-community-hub/camunda-8-connector-identity/refs/heads/main/element-templates/identity-function.json"
     name: "Identity connector Outbound Template"
@@ -28,8 +29,6 @@ links:
   support: "https://forum.camunda.io/"
 lastModified: "2026-10-16"
 ---
-
-*Manage users, roles, groups, and clients from a process*
 
 Use more than 20 functions to create, search, and delete users, roles, and groups, and to create and delete clients. You can also create authorizations and manage items, such as adding users to groups, so all identity operations are automated as part of a process.
 

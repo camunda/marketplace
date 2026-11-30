@@ -1,23 +1,11 @@
 ---
 id: 522492
-apiAnyIndustry: true
 name: "AI Email Support Agent"
 creatorType: "camunda"
 creatorName: "Camunda / Bastian Körber"
 creatorUrl: "https://camunda.com/"
 categories: 
   - "Quick Start"
-industries: 
-  - "Financial Services"
-  - "Insurance"
-  - "Media and Entertainment"
-  - "Technology"
-  - "Healthcare"
-  - "Manufacturing"
-  - "Retail"
-  - "Supply Chain & Logistics"
-  - "Public Sector"
-  - "Telecommunications"
 useCases: 
   - "Agentic AI orchestration"
 resourceTypes: 

@@ -31,7 +31,6 @@ links:
 lastModified: "2025-07-30"
 ---
 
-
 One Application, Endless Possibilities: Your Mortgage Made Simple
 
 ## Features
@@ -43,7 +42,7 @@ eliminating the need to apply at multiple banks individually
 
 ### Streamlined Digital Application
 
-A streamlined digital application process to understand unique needs to find tailored loan products 
+A streamlined digital application process to understand unique needs to find tailored loan products
 and enable rapid approval and funding (1-2 business days for personal loans).
 
 ### One application for multiple offers
