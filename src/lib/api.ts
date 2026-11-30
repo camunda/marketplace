@@ -70,7 +70,11 @@ export function blueprintFacets(l: Listing) {
       ...l.industries.map((i) =>
         i.toLowerCase() === 'supply chain & logistics' ? 'supply chain and logistics' : i,
       ),
-      ...(l.apiAnyIndustry ? ['any'] : []),
+      // Accepted deviation from the live API: listings with no Industry tags
+      // at all also match the "Any" filter. AppDirect has 13 such products;
+      // the live service matches none of them, which hides e.g. the
+      // "AI Agent Chat with MCP Tools" blueprint from every industry filter.
+      ...(l.apiAnyIndustry || l.industries.length === 0 ? ['any'] : []),
     ],
     creatorType: l.creatorType ?? null,
     compatibleVersions: l.compatibleVersions,

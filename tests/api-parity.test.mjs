@@ -26,6 +26,11 @@ test('blueprint feed exposes API facet values without changing public entries', 
   assert.ok(byId('450289').facets.industries.includes('supply chain and logistics'));
   assert.ok(byId('587865').facets.industries.includes('any'));
   assert.ok(!byId('449343').facets.industries.includes('any'));
+  // Accepted deviation from the live API: listings without any Industry tag
+  // match the "Any" filter. 682919 ("AI Agent Chat with MCP Tools") has no
+  // Industry tags in AppDirect; the live service excludes it from every
+  // industry filter, which we treat as source-data bug, not intended behavior.
+  assert.ok(byId('682919').facets.industries.includes('any'));
   assert.equal(byId('519046').facets.hasSourceFiles, false);
   assert.deepEqual(
     full.filter((item) => item.facets.hasSourceFiles).map(({ facets, ...item }) => item),
