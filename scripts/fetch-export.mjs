@@ -30,11 +30,11 @@ function writeJson(path, data) {
   writeFileSync(path, JSON.stringify(data, null, 2) + '\n');
 }
 
+mkdirSync(join(EXPORT_DIR, 'products'), { recursive: true });
+
 const listing = await fetchJson(`${API_BASE}/listing`);
 writeJson(join(EXPORT_DIR, 'listing.json'), listing);
 console.log(`listing.json: ${listing.length} entries`);
-
-mkdirSync(join(EXPORT_DIR, 'products'), { recursive: true });
 
 let done = 0;
 let failed = 0;
