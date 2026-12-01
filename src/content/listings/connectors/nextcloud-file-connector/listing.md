@@ -2,7 +2,7 @@
 id: 873772
 name: "Nextcloud File Connector"
 creatorType: "partner"
-creatorName: "ilume informatik AG"
+creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "External Data Services"

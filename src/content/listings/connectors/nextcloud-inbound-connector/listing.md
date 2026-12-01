@@ -2,7 +2,7 @@
 id: 873771
 name: "Nextcloud Inbound Connector"
 creatorType: "partner"
-creatorName: "ilume informatik AG"
+creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "External Data Services"

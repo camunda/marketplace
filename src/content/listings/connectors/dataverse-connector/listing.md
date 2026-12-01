@@ -2,7 +2,7 @@
 id: 457162
 name: "Dataverse Connector"
 creatorType: "partner"
-creatorName: "ilume informatik AG"
+creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/"
 categories: 
   - "External Data Services"
