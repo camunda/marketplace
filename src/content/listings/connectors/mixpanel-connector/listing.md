@@ -12,6 +12,8 @@ runtimes:
   - "bundle"
 connectorTypes: 
   - "outbound"
+compatibleVersions:
+  - "8.11"
 availability: "open-source"
 description: "Process milestones in Mixpanel analytics"
 seoDescription: "Record process milestones as Mixpanel events next to your product analytics, and read saved Mixpanel reports from your Camunda processes."
@@ -28,7 +30,7 @@ lastModified: "2026-12-01"
 
 Show process milestones (signed up, onboarded, order shipped, case closed) in Mixpanel next to your product analytics, and use saved reports to drive decisions in a process.
 
-**Requires Camunda 8.11 or later.** The connector is an element template on the Camunda REST Connector, so there is no custom code or extra worker to run.
+The connector is an element template on the Camunda REST Connector, so there is no custom code or extra worker to run.
 
 **Operations**
 
