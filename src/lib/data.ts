@@ -31,7 +31,7 @@ function toListing(entry: ListingEntry): Listing {
   const dir = join(CONTENT_DIR, typeDir, slug);
   const files = existsSync(dir) ? readdirSync(dir) : [];
   const icon = files.find((f) => /^icon\.(png|jpe?g|gif|svg|webp)$/i.test(f)) ?? null;
-  // gallery-bpmn-* are pre-rendered process previews (scripts/extract.mjs)
+  // gallery-bpmn-* are pre-rendered process previews
   // and lead the carousel; the numbered AppDirect screenshots follow.
   const gallery = files
     .filter((f) => /^gallery-(?:\d+|bpmn-\d+)\.(png|jpe?g|gif|svg|webp)$/i.test(f))

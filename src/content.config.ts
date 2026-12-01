@@ -26,7 +26,7 @@ const listings = defineCollection({
 
     // Filter facets
     categories: z.array(z.string()).default([]),
-    // Empty means "any industry" (see normalizeIndustries in extract.mjs).
+    // Empty means "any industry".
     industries: z.array(z.string()).default([]),
     useCases: z.array(z.string()).default([]),
     resourceTypes: z.array(z.string()).default([]),
