@@ -25,6 +25,8 @@ templates:
     name: "prepare-chicken.form"
   - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/quick-start/human-task-orchestration/prepare-salad.form"
     name: "prepare-salad.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/quick-start/human-task-orchestration/Quick%20Start_%20Human%20Tasks.integration.test.json"
+    name: "Quick Start_ Human Tasks.integration.test.json"
 smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/quick-start/human-task-orchestration"
 links: 
   preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/quick-start/human-task-orchestration/Quick%20Start_%20Human%20Tasks.bpmn"
@@ -33,7 +35,7 @@ resources:
   - type: "VIDEO"
     title: "Getting Started"
     url: "https://vimeo.com/762699004/e9a54ba396"
-lastModified: "2026-06-15"
+lastModified: "2026-12-01"
 ---
 
 Incorporate human work within automated business processes using BPMN and Camunda.

@@ -19,6 +19,8 @@ seoDescription: "Orchestrate microservices within BPMN-based processes using Cam
 templates: 
   - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/4c515a8b94c385cadf669ddca59b7024a7fbc3e1/quick-start/microservice-orchestration/Quick%20Start_%20Microservices.bpmn"
     name: "Microservice Orchestration Quick Start Blueprint"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/quick-start/microservice-orchestration/Quick%20Start_%20Microservices.integration.test.json"
+    name: "Quick Start_ Microservices.integration.test.json"
 smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/quick-start/microservice%20orchestration"
 links: 
   preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/quick-start/microservice%20orchestration/Quick%20Start_%20Microservices.bpmn"
@@ -27,7 +29,7 @@ resources:
   - type: "VIDEO"
     title: "Getting Started"
     url: "https://vimeo.com/762694985/07220e785a"
-lastModified: "2025-08-25"
+lastModified: "2026-12-01"
 ---
 
 Orchestrate microservices within BPMN-based processes using Camunda.
