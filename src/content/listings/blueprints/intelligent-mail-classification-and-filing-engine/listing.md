@@ -2,7 +2,7 @@
 id: 873327
 name: "Intelligent Mail Classification and Filing Engine"
 creatorType: "partner"
-creatorName: "ilume informatik AG"
+creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "Solution Accelerators"

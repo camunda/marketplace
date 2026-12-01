@@ -3,7 +3,7 @@ id: 874110
 name: "AI BPMN Diagram Analysis & Validation Engine"
 legacySlug: "ai-bpmn-diagram-analysis-validation-engine"
 creatorType: "partner"
-creatorName: "ilume informatik AG"
+creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "Patterns"

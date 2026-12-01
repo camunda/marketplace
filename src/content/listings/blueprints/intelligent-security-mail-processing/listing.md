@@ -2,7 +2,7 @@
 id: 872565
 name: "Intelligent Security Mail Processing"
 creatorType: "partner"
-creatorName: "ilume informatik AG"
+creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/camunda"
 categories: 
   - "Quick Start"
