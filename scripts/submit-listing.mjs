@@ -142,7 +142,7 @@ function parseResources(text) {
 }
 
 // ---------------------------------------------------------------------------
-// Listing helpers (kept in sync with scripts/extract.mjs)
+// Listing helpers
 // ---------------------------------------------------------------------------
 
 function slugify(name) {

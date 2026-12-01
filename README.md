@@ -6,8 +6,6 @@ Statically generated replacement for the AppDirect-based marketplace. GitHub is 
 
 | Path | Purpose |
 |---|---|
-| `appdirect-export/` | Raw snapshot of the AppDirect API (seed for the migration). |
-| `scripts/extract.mjs` | Converts the AppDirect export into content files and downloads the images. |
 | `src/content/listings/<type>s/<slug>/` | One directory per listing: `listing.md` plus its images. This is the source of truth. |
 | `src/pages/` | Site pages (home, browse, listing detail). |
 | `src/pages/api/v1/` | Static JSON endpoints. They keep the `camunda/marketplace-api` contract so Camunda Hub and Web Modeler work without changes. |
@@ -16,8 +14,6 @@ Statically generated replacement for the AppDirect-based marketplace. GitHub is 
 
 ```sh
 npm install
-npm run fetch-export  # pull a fresh AppDirect snapshot -> appdirect-export/
-npm run extract   # re-import AppDirect data -> src/content/listings + images
 npm run dev       # local development server
 npm run build     # static site -> dist/
 npm run preview   # serve the built site locally
@@ -98,8 +94,7 @@ A listing that belongs to more than one type adds an explicit `type: [...]` fiel
 The schema in `src/content.config.ts` validates every field at build time.
 
 An empty `industries` list means "any industry": the listing matches the "Any" filter
-in the blueprint API. `npm run extract` normalizes AppDirect tags to this rule
-(`normalizeIndustries` in `scripts/extract.mjs`).
+in the blueprint API.
 
 ## Deployment
 

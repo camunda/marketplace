@@ -78,7 +78,7 @@ export function blueprintFacets(l: Listing) {
       ...l.industries.map((i) =>
         i.toLowerCase() === 'supply chain & logistics' ? 'supply chain and logistics' : i,
       ),
-      // Rule: an empty industries list means "any industry" (see extract.mjs).
+      // Rule: an empty industries list means "any industry".
       // Accepted deviation from the live API: the Java service only matches
       // "Any" against the explicit AppDirect tag, so untagged products match
       // no industry filter there.
