@@ -12,6 +12,8 @@ runtimes:
   - "bundle"
 connectorTypes: 
   - "outbound"
+compatibleVersions:
+  - "8.11"
 availability: "open-source"
 description: "Run Snowflake SQL from processes"
 seoDescription: "Query and write Snowflake data as a process step: run SQL statements with bound parameters, poll long-running statements and cancel them from Camunda."
@@ -28,7 +30,7 @@ lastModified: "2026-12-01"
 
 Read and write Snowflake data as a process step: look up customer or risk data before a decision, write a process result back to a table, or run a data job and wait for it to finish.
 
-**Requires Camunda 8.11 or later.** The connector is an element template on the Camunda REST Connector, using the Snowflake SQL API, so there is no JDBC driver, custom code or extra worker to run.
+The connector is an element template on the Camunda REST Connector, using the Snowflake SQL API, so there is no JDBC driver, custom code or extra worker to run.
 
 **Operations**
 
