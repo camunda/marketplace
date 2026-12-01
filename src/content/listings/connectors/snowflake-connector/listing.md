@@ -21,6 +21,7 @@ templates:
 smTemplate: "https://github.com/camunda/connectors/tree/main/connectors/snowflake"
 links: 
   github: "https://github.com/camunda/connectors"
+  docs: "https://docs.camunda.io/docs/next/components/connectors/out-of-the-box-connectors/snowflake/"
   support: "https://forum.camunda.io/"
 lastModified: "2026-12-01"
 ---
