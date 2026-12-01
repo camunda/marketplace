@@ -12,6 +12,8 @@ runtimes:
   - "bundle"
 connectorTypes: 
   - "outbound"
+compatibleVersions:
+  - "8.11"
 availability: "open-source"
 description: "Voice AI for your processes"
 seoDescription: "Generate speech, transcribe audio and run AI voice calls with ElevenLabs from your Camunda processes, using a reusable credential and no custom code."
@@ -28,7 +30,7 @@ lastModified: "2026-12-01"
 
 Bring ElevenLabs voice AI into your processes: turn text into speech, transcribe recordings, and place AI voice calls as process steps.
 
-**Requires Camunda 8.11 or later.** The connector is an element template on the Camunda REST Connector, so there is no custom code or extra worker to run.
+The connector is an element template on the Camunda REST Connector, so there is no custom code or extra worker to run.
 
 **Operations**
 
