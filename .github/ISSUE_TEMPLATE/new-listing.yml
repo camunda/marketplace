@@ -21,7 +21,7 @@ body:
     attributes:
       label: Company / Contributor
       description: Shown on your Marketplace profile. Users can select this name to see all your listings.
-      placeholder: "Example: Denodo Technologies"
+      placeholder: "Example: ACME Technologies"
     validations:
       required: true
 
