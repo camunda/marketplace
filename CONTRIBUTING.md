@@ -1,0 +1,51 @@
+# Contributing a listing
+
+This guide tells you what a good Marketplace submission contains. It assumes that your connector or blueprint already lives in a GitHub repository. The Marketplace listing describes that project and links to it. The code stays in your repository.
+
+## How to submit
+
+**Recommended: use the Agent skill.** The [`camunda-marketplace` skill](https://github.com/camunda/skills/tree/main/skills/camunda-marketplace) writes or checks a complete `listing.md` for you. Give it the URL of your repository, or your README. It reads the project and applies the rules in this guide. When the listing is ready, the skill can also submit it for you as a pull request. It does this only after you approve it.
+
+**If you want to do it manually**, or when you are ready to submit the file from the skill, choose one path:
+
+- **Issue template (easiest).** Open the [new listing form](https://github.com/camunda/marketplace/issues/new?template=new-listing.yml) and fill in the fields. A pull request is created for you.
+- **Pull request.** Fork this repository. Add a folder `src/content/listings/<type>s/<slug>/` that contains `listing.md` and your images. Open a pull request against `main`.
+
+Do not run a local build. CI checks the file and posts a preview link on your pull request. Look at the preview before you ask for a review.
+
+## What a good submission contains
+
+Most of this content already exists in your README. Reuse the facts, but write them for a visitor who is choosing a product: outcomes in the intro, technical detail in the features.
+
+| Part | What to provide |
+|---|---|
+| **Name** | The product name. A connector name must contain the word "Connector". A blueprint name describes the process. No ending punctuation. |
+| **Short description** | About five words, in sentence case. No ending punctuation. Example: `Integrate people in your processes`. |
+| **SEO description** | One or two full sentences, about 160 characters. Search engines show this text. Do not copy the intro. |
+| **Intro** | Several sentences. Say what problem the product solves, what it does, and what benefit the reader gets. |
+| **Features** | A `## Features` section. Each feature has a `###` title and one or two sentences. Put technical detail here: endpoints, authentication, configuration, setup. |
+| **Creator** | Your name or company, and your type: partner or community. A Camunda employee who submits independent content is community, with the name `Camunda / First Last`. Never use `Camunda Services GmbH` or `Camunda Inc.`. |
+| **Repository link** | Set `links.github` to your repository. |
+| **Documentation link** | An https link. Community members and partners link to the README of their repository or to their own docs. Make sure the README explains what the project does, how to install it, and how to configure it. |
+| **Templates** | For a connector, the URL of your element template file in the repository. For a blueprint, the URL of the `.bpmn` file. |
+| **Icon** | `icon.png` (required). Add a square image to your repository, or host it at a public URL. The issue template asks for that URL. |
+| **Gallery** | `gallery-1.png`, `gallery-2.png`, and so on (optional). Use screenshots that show the product at work. Screenshots in your README are a good source. |
+| **Compatibility** | Set `compatibleVersions` in the metadata. Do not write version numbers in the text. |
+
+The complete list of fields is in [`src/content.config.ts`](src/content.config.ts). Only `id`, `name`, and `description` are required, but a listing with more detail is easier to approve.
+
+## Writing rules
+
+- Use American English: `optimize`, `behavior`, `license`.
+- Write "Camunda", not "Camunda 8". Use a version only where it is the point, for example in a migration listing.
+- Write "connector" in lowercase, except in the product name.
+- Write "process", not "workflow".
+- Do not use em dashes.
+- Use sentence case in the short description, the lead paragraph, and the feature titles.
+- Do not use marketing claims that you cannot support. Every claim must be true for the current version.
+- Do not call something an "AI agent" if it only calls a model once. A connector can feed an agent, but it is not an agent.
+- Metadata values are plain text. Do not use bold, bullets, or line breaks in them.
+
+## Review
+
+A maintainer reviews each submission. The maintainer can ask you to change the copy, the images, or the tags. Reply on your pull request or issue. If your project changes later, open a new pull request that updates `listing.md`. After approval, your listing is published automatically.
