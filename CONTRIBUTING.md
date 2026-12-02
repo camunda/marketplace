@@ -7,8 +7,8 @@ This guide tells you what a good Marketplace submission contains. It assumes tha
 Choose one path:
 
 - **Agent skill (recommended).** The [`camunda-marketplace` skill](https://github.com/camunda/skills/tree/main/skills/camunda-marketplace) works with your AI coding agent. Give it the URL of your repository or your README. It writes and checks your `listing.md` with the rules in this guide. It can also open the pull request for you, but only after you approve it.
-- **Issue template.** Open the [new listing form](https://github.com/camunda/marketplace/issues/new?template=new-listing.yml) and fill in the fields. Give the URL of your repository for the links. Provide a public URL for your icon. A pull request is created for you.
-- **Pull request.** Fork this repository. Add a folder `src/content/listings/<type>s/<slug>/` that contains `listing.md` and your images. Open a pull request against `main`. Use the fields in this guide and in [`src/content.config.ts`](src/content.config.ts).
+- **Issue template (new listings only).** Open the [new listing form](https://github.com/camunda/marketplace/issues/new?template=new-listing.yml) and fill in the fields. Give the URL of your repository for the links. Provide a public URL for your icon. A pull request is created for you. The form always creates a new listing, so do not use it to change an existing one. It also removes Markdown headings and link destinations from the text. Write feature titles in bold and do not rely on links, or use a pull request.
+- **Pull request.** Use this path to change an existing listing, or when your text needs headings or links. Fork this repository. Add a folder `src/content/listings/<type>s/<slug>/` that contains `listing.md` and your images. Open a pull request against `main`. To change a listing, edit its existing folder and keep its slug and `id`. Use the fields in this guide and in [`src/content.config.ts`](src/content.config.ts).
 
 Do not run a local build. CI checks the file and posts a preview link on your pull request. Look at the preview before you ask for a review.
 
@@ -26,9 +26,9 @@ Most of this content already exists in your README. Reuse the facts, but write t
 | **Creator** | Your name or company, and your type: partner or community. The type `camunda` and the name `Camunda` are only for official Camunda out-of-the-box connectors. Camunda employees who submit other content: use community with the name `Camunda / First Last`. Never use `Camunda Services GmbH` or `Camunda Inc.`. |
 | **Repository link** | Set `links.github` to your repository. |
 | **Documentation link** | An https link. Community members and partners link to the README of their repository or to their own docs. Make sure the README explains what the project does, how to install it, and how to configure it. |
-| **Templates** | For a connector, the URL of your element template file in the repository. For a blueprint, the URL of the `.bpmn` file. |
-| **Icon** | `icon.png` (required). Add a square image to your repository, or host it at a public URL. The issue template asks for that URL. |
-| **Gallery** | `gallery-1.png`, `gallery-2.png`, and so on (optional). Use screenshots that show the product at work. Screenshots in your README are a good source. |
+| **Templates** | The raw download URLs of the files that users import into Web Modeler. For a connector, the element template file. For a blueprint, the `.bpmn`, `.dmn`, and `.form` files. The "Use in SaaS" button uses these URLs. |
+| **Icon** | `icon.<ext>` (required). Use `png`, `jpg`, `gif`, `svg`, or `webp`, and keep the real format of the file. Add a square image to your repository, or host it at a public URL. The issue template asks for that URL. |
+| **Gallery** | `gallery-1.<ext>`, `gallery-2.<ext>`, and so on (optional), in the same formats as the icon. Use screenshots that show the product at work. Screenshots in your README are a good source. |
 | **Compatibility** | Set `compatibleVersions` in the metadata. Do not write version numbers in the text. |
 
 The complete list of fields is in [`src/content.config.ts`](src/content.config.ts). Only `id`, `name`, and `description` are required, but a listing with more detail is easier to approve.
