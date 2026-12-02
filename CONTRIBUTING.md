@@ -4,12 +4,11 @@ This guide tells you what a good Marketplace submission contains. It assumes tha
 
 ## How to submit
 
-**Recommended: use the Agent skill.** The [`camunda-marketplace` skill](https://github.com/camunda/skills/tree/main/skills/camunda-marketplace) writes or checks a complete `listing.md` for you. Give it the URL of your repository, or your README. It reads the project and applies the rules in this guide. When the listing is ready, the skill can also submit it for you as a pull request. It does this only after you approve it.
+Choose one path:
 
-**If you want to do it manually**, or when you are ready to submit the file from the skill, choose one path:
-
-- **Issue template (easiest).** Open the [new listing form](https://github.com/camunda/marketplace/issues/new?template=new-listing.yml) and fill in the fields. A pull request is created for you.
-- **Pull request.** Fork this repository. Add a folder `src/content/listings/<type>s/<slug>/` that contains `listing.md` and your images. Open a pull request against `main`.
+- **Agent skill (recommended).** The [`camunda-marketplace` skill](https://github.com/camunda/skills/tree/main/skills/camunda-marketplace) works with your AI coding agent. Give it the URL of your repository or your README. It writes and checks your `listing.md` with the rules in this guide. It can also open the pull request for you, but only after you approve it.
+- **Issue template.** Open the [new listing form](https://github.com/camunda/marketplace/issues/new?template=new-listing.yml) and fill in the fields. Give the URL of your repository for the links. Provide a public URL for your icon. A pull request is created for you.
+- **Pull request.** Fork this repository. Add a folder `src/content/listings/<type>s/<slug>/` that contains `listing.md` and your images. Open a pull request against `main`. Use the fields in this guide and in [`src/content.config.ts`](src/content.config.ts).
 
 Do not run a local build. CI checks the file and posts a preview link on your pull request. Look at the preview before you ask for a review.
 
@@ -24,7 +23,7 @@ Most of this content already exists in your README. Reuse the facts, but write t
 | **SEO description** | One or two full sentences, about 160 characters. Search engines show this text. Do not copy the intro. |
 | **Intro** | Several sentences. Say what problem the product solves, what it does, and what benefit the reader gets. |
 | **Features** | A `## Features` section. Each feature has a `###` title and one or two sentences. Put technical detail here: endpoints, authentication, configuration, setup. |
-| **Creator** | Your name or company, and your type: partner or community. A Camunda employee who submits independent content is community, with the name `Camunda / First Last`. Never use `Camunda Services GmbH` or `Camunda Inc.`. |
+| **Creator** | Your name or company, and your type: partner or community. The type `camunda` and the name `Camunda` are only for official Camunda out-of-the-box connectors. Camunda employees who submit other content: use community with the name `Camunda / First Last`. Never use `Camunda Services GmbH` or `Camunda Inc.`. |
 | **Repository link** | Set `links.github` to your repository. |
 | **Documentation link** | An https link. Community members and partners link to the README of their repository or to their own docs. Make sure the README explains what the project does, how to install it, and how to configure it. |
 | **Templates** | For a connector, the URL of your element template file in the repository. For a blueprint, the URL of the `.bpmn` file. |
