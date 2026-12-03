@@ -52,7 +52,6 @@ function init() {
     }
     count.textContent = `${visible} listing${visible === 1 ? '' : 's'}`;
     updateCreatorChip();
-    syncUrl();
   }
 
   function updateCreatorChip() {
@@ -75,11 +74,33 @@ function init() {
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : ''));
   }
 
-  search?.addEventListener('input', applyFilters);
-  for (const b of boxes) b.addEventListener('change', applyFilters);
+  // Debounce the URL sync on typing: GA4 counts every history change as a
+  // page view, so the URL only updates once typing stops or on Enter.
+  let syncTimer;
+  function debouncedSyncUrl() {
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(syncUrl, 500);
+  }
+  search?.addEventListener('input', () => {
+    applyFilters();
+    debouncedSyncUrl();
+  });
+  search?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      clearTimeout(syncTimer);
+      syncUrl();
+    }
+  });
+  for (const b of boxes)
+    b.addEventListener('change', () => {
+      applyFilters();
+      syncUrl();
+    });
   creatorChip?.querySelector('button')?.addEventListener('click', () => {
     creator = '';
     applyFilters();
+    syncUrl();
   });
 
   // Clickable pills on result cards: the contributor pill sets the
@@ -99,6 +120,7 @@ function init() {
       }
     }
     applyFilters();
+    syncUrl();
   });
   applyFilters();
 }
