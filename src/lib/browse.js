@@ -52,7 +52,6 @@ function init() {
     }
     count.textContent = `${visible} listing${visible === 1 ? '' : 's'}`;
     updateCreatorChip();
-    syncUrl();
   }
 
   function updateCreatorChip() {
@@ -64,7 +63,11 @@ function init() {
 
   // Keep the URL in sync so every view is linkable (and the shown filters
   // always match the address bar).
+  let syncTimer;
   function syncUrl() {
+    // Cancel any pending debounced sync: an immediate sync (facet, chip,
+    // Enter) makes the deferred replaceState redundant.
+    clearTimeout(syncTimer);
     const next = new URLSearchParams();
     if (query) next.set('q', query);
     if (creator) next.set('creatorName', creator);
@@ -75,11 +78,32 @@ function init() {
     history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : ''));
   }
 
-  search?.addEventListener('input', applyFilters);
-  for (const b of boxes) b.addEventListener('change', applyFilters);
+  // Debounce the URL sync on typing: GA4 counts every history change as a
+  // page view, so the URL only updates once typing stops or on Enter.
+  function debouncedSyncUrl() {
+    clearTimeout(syncTimer);
+    syncTimer = setTimeout(syncUrl, 500);
+  }
+  search?.addEventListener('input', () => {
+    applyFilters();
+    debouncedSyncUrl();
+  });
+  search?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      clearTimeout(syncTimer);
+      syncUrl();
+    }
+  });
+  for (const b of boxes)
+    b.addEventListener('change', () => {
+      applyFilters();
+      syncUrl();
+    });
   creatorChip?.querySelector('button')?.addEventListener('click', () => {
     creator = '';
     applyFilters();
+    syncUrl();
   });
 
   // Clickable pills on result cards: the contributor pill sets the
@@ -99,6 +123,7 @@ function init() {
       }
     }
     applyFilters();
+    syncUrl();
   });
   applyFilters();
 }
