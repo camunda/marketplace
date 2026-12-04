@@ -63,7 +63,11 @@ function init() {
 
   // Keep the URL in sync so every view is linkable (and the shown filters
   // always match the address bar).
+  let syncTimer;
   function syncUrl() {
+    // Cancel any pending debounced sync: an immediate sync (facet, chip,
+    // Enter) makes the deferred replaceState redundant.
+    clearTimeout(syncTimer);
     const next = new URLSearchParams();
     if (query) next.set('q', query);
     if (creator) next.set('creatorName', creator);
@@ -76,7 +80,6 @@ function init() {
 
   // Debounce the URL sync on typing: GA4 counts every history change as a
   // page view, so the URL only updates once typing stops or on Enter.
-  let syncTimer;
   function debouncedSyncUrl() {
     clearTimeout(syncTimer);
     syncTimer = setTimeout(syncUrl, 500);
