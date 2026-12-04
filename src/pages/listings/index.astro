@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getListings, facetValues, assetUrl, runtimeLabel } from '../../lib/data';
+import { CreatorBadge } from '../../components/Badges.jsx';
 import { u } from '../../lib/url';
 
 const listings = await getListings();
@@ -112,15 +113,13 @@ const facets = facetGroups.map(([label, key]) => ({
               </a>
               <span class="meta">
                 {l.creatorType && (
-                  <button
-                    type="button"
-                    class={`badge badge-${l.creatorType}`}
+                  <CreatorBadge
+                    creatorType={l.creatorType}
+                    interactive
                     data-pill-facet="creatorType"
                     data-pill-value={l.creatorType}
                     title={`Filter by ${l.creatorType}`}
-                  >
-                    {l.creatorType[0].toUpperCase() + l.creatorType.slice(1)}
-                  </button>
+                  />
                 )}
                 {l.creatorName && (
                   <button type="button" class="pill" data-pill-creator={l.creatorName} title={`Show all listings by ${l.creatorName}`}>
@@ -367,7 +366,22 @@ const facets = facetGroups.map(([label, key]) => ({
     border-color: var(--accent-action-default);
     color: var(--accent-foreground-subtle);
   }
-  .meta .badge:hover { opacity: 0.85; }
+  /* The creator badge is a DS Badge rendered as a <button> (it filters by
+     creator type). The DS ships hover states for anchors only, so give the
+     button the "strong" background from its own token family. */
+  .meta :global(button[data-slot='badge']) {
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .meta :global(button[data-slot='badge'][data-variant='accent']:hover) {
+    background-color: var(--accent-background-strong);
+  }
+  .meta :global(button[data-slot='badge'][data-variant='info']:hover) {
+    background-color: var(--info-background-strong);
+  }
+  .meta :global(button[data-slot='badge'][data-variant='success']:hover) {
+    background-color: var(--success-background-strong);
+  }
   .card.hidden { display: none; }
 
   @media (max-width: 800px) {
