@@ -51,4 +51,10 @@ On submit, a pull request with your listing is opened in the marketplace reposit
               review status on the pull request.
 </li> <li data-astro-cid-k7joyi4t>We evaluate the submission against our guidelines. If it meets the requirements, we approve it and publish the listing.</li> <li data-astro-cid-k7joyi4t>If there are issues or we need more information, we tag you on the pull request.</li> </ol> <p data-astro-cid-k7joyi4t="true" data-slot="text" class="text-sm leading-5 font-normal">Thank you for your submission. We look forward to working with you!</p> </div> </div> </template><!--astro:end--></astro-island> </div>  </main> <footer class="site"> <div class="container"> <a href="https://camunda.com">Camunda</a> ·
 <a href="https://docs.camunda.io">Documentation</a> ·
-<a href="https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace">Terms of use</a> </div> </footer> </body></html> 
+<a href="https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace">Terms of use</a> ·
+<a href="#cookie-preferences" id="cookie-preferences">Cookie preferences</a> </div> </footer> <script>
+      document.getElementById('cookie-preferences')?.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.Osano?.cm?.showDrawer('osano-cm-preferences');
+      });
+    </script> </body> </html> 

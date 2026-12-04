@@ -42,4 +42,10 @@ const productCreator = "Mathias Geat";
     }, 6000);
   })();</script>  </main> <footer class="site"> <div class="container"> <a href="https://camunda.com">Camunda</a> ·
 <a href="https://docs.camunda.io">Documentation</a> ·
-<a href="https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace">Terms of use</a> </div> </footer> </body></html> 
+<a href="https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace">Terms of use</a> ·
+<a href="#cookie-preferences" id="cookie-preferences">Cookie preferences</a> </div> </footer> <script>
+      document.getElementById('cookie-preferences')?.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.Osano?.cm?.showDrawer('osano-cm-preferences');
+      });
+    </script> </body> </html> 
