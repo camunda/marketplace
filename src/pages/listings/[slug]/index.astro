@@ -71,6 +71,10 @@ const mediaSlides = [
 // "Open-source"/"listing-only" are internal terms and stay hidden;
 // "coming-soon" is meaningful to visitors.
 const showAvailability = l.availability === 'coming-soon';
+
+const editUrl = l.entry.filePath
+  ? `https://github.com/camunda/marketplace/edit/main/${l.entry.filePath.replace(/^\.\//, '')}`
+  : null;
 ---
 
 <Base title={l.name} description={l.seoDescription ?? l.description}>
@@ -156,6 +160,14 @@ const showAvailability = l.availability === 'coming-soon';
               ))}
             </ul>
           </div>
+        )
+      }
+
+      {
+        editUrl && (
+          <p class="edit-page">
+            <a href={editUrl} target="_blank" rel="noopener">Edit this page</a>
+          </p>
         )
       }
     </article>
@@ -385,6 +397,9 @@ const showAvailability = l.availability === 'coming-soon';
   .facet { border-top: 1px solid var(--line); padding: 12px 0; }
   .facet h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; color: var(--muted); }
   .facet p { margin: 0; font-size: 14px; }
+  .edit-page { margin: 40px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; }
+  .edit-page a { color: var(--blue); }
+  .edit-page a:hover { text-decoration: underline; }
   .updated { color: var(--muted); font-size: 13px; }
 </style>
 
