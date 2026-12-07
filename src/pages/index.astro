@@ -152,12 +152,22 @@ const categories = [
 </Base>
 
 <style>
-  /* Hero — dark band with an accent glow, inspired by camunda.com */
+  /* Hero — brand background image: a dark grid field with the brand arc
+     rising from the bottom edge.
+
+     The asset is pre-cropped to the band we want to show, and painted with
+     `background-size: 100% 100%` rather than `cover`. `cover` scales to the
+     hero's *width*, but the hero is a fixed-height band, so on wide screens
+     cover pushes the arc entirely below the band and the hero renders as
+     flat black. Stretching a pre-cropped band keeps one composition — and
+     one set of contrast measurements — at every viewport width. The artwork
+     is a soft gradient, so the non-uniform scale is not perceptible. */
   .hero {
-    background:
-      radial-gradient(60% 90% at 80% 0%, color-mix(in srgb, var(--accent-action-default) 45%, transparent) 0%, transparent 60%),
-      radial-gradient(50% 80% at 10% 100%, color-mix(in srgb, var(--accent-action-default) 25%, transparent) 0%, transparent 55%),
-      linear-gradient(160deg, #1b1440 0%, #100c26 55%, #0a0819 100%);
+    background-color: #1b1b1b;
+    background-image: url('../assets/hero-background.webp');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
     color: #fff;
     padding: 96px 0 112px;
   }
