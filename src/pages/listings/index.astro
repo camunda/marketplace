@@ -219,7 +219,30 @@ const facets = facetGroups.map(([label, key]) => ({
   }
   .group { margin-bottom: 8px; }
   .group h3, .group summary { font-size: 14px; font-weight: 600; margin: 8px 0; cursor: pointer; }
-  .group summary { list-style-position: outside; }
+  /* The native disclosure marker is laid out *outside* the summary's content
+     box, so it escaped the filter card's 20px padding and sat flush against
+     the border while every other row started at 20px. Drop the native marker
+     and draw a chevron at the trailing edge instead, so the whole filter
+     column shares one left inset. */
+  .group summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    list-style: none;
+  }
+  .group summary::-webkit-details-marker { display: none; }
+  .group summary::after {
+    content: '';
+    flex-shrink: 0;
+    width: 7px;
+    height: 7px;
+    border-right: 1.5px solid var(--neutral-foreground-subtle);
+    border-bottom: 1.5px solid var(--neutral-foreground-subtle);
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.15s ease;
+  }
+  .group[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
   .group label {
     display: flex;
     align-items: center;
