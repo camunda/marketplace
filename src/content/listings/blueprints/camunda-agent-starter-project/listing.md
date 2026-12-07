@@ -12,8 +12,7 @@ useCases:
 resourceTypes: 
   - "BPMN"
 compatibleVersions: 
-  - "8.8"
-  - "8.9"
+  - "8.10"
 availability: "open-source"
 description: "Start building Camunda agents quickly"
 seoDescription: "A ready-to-use starting point for building agents with Camunda. This blueprint includes working examples of core agent capabilities: time and date awareness, configurable wait behavior, and Slack-based communication via message events."
