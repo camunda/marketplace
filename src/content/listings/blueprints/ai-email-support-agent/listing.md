@@ -4,7 +4,6 @@ name: "AI Email Support Agent"
 creatorType: "camunda"
 creatorName: "Camunda / Bastian Körber"
 creatorUrl: "https://camunda.com/"
-promoted: true
 categories: 
   - "Quick Start"
 useCases: 

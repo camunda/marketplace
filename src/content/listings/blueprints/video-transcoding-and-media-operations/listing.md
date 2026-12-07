@@ -4,7 +4,6 @@ name: "Video transcoding and media operations"
 creatorType: "partner"
 creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://acheron-tech.com/"
-promoted: true
 categories: 
   - "Quick Start"
 industries: 

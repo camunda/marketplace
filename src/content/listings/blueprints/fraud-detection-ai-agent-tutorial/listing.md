@@ -4,7 +4,6 @@ name: "Fraud Detection AI Agent Tutorial"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "http://www.camunda.com"
-promoted: true
 categories: 
   - "Quick Start"
 industries: 

@@ -4,7 +4,6 @@ name: "Microservice Orchestration Quick Start"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/solutions/microservices-orchestration/"
-promoted: true
 categories: 
   - "Quick Start"
 useCases: 

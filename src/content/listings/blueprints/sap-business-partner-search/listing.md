@@ -4,7 +4,6 @@ name: "SAP Business Partner Search"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
-promoted: true
 categories: 
   - "Quick Start"
 resourceTypes: 

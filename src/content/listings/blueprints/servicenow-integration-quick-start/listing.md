@@ -4,7 +4,6 @@ name: "ServiceNow Integration Quick Start"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/"
-promoted: true
 categories: 
   - "Quick Start"
 resourceTypes: 
