@@ -12,3 +12,13 @@ test('preview deployment requires the deploy label and runs when it is added', (
   );
   assert.match(workflow, /uses: rossjrw\/pr-preview-action@v1\n\s+with:\n\s+source-dir: dist\n\s+action: deploy/);
 });
+
+test('skipped preview jobs do not cancel active deployments', () => {
+  const workflow = readFileSync('.github/workflows/pr-preview.yml', 'utf8');
+
+  assert.doesNotMatch(workflow, /^concurrency:/m);
+  assert.match(
+    workflow,
+    /^  preview:\n(?:    .*\n)*    concurrency:\n      group: pr-preview-\$\{\{ github\.event\.pull_request\.number \}\}\n      cancel-in-progress: true$/m,
+  );
+});
