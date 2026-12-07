@@ -52,10 +52,15 @@ function toListing(entry: ListingEntry): Listing {
 
 export async function getListings(): Promise<Listing[]> {
   const entries = await getCollection('listings');
-  // Most recently updated first; fall back to the name.
+  // Promoted first, then most recently updated; fall back to the name.
   return entries
     .map(toListing)
-    .sort((a, b) => (b.lastModified ?? '').localeCompare(a.lastModified ?? '') || a.name.localeCompare(b.name));
+    .sort(
+      (a, b) =>
+        Number(b.promoted ?? false) - Number(a.promoted ?? false) ||
+        (b.lastModified ?? '').localeCompare(a.lastModified ?? '') ||
+        a.name.localeCompare(b.name),
+    );
 }
 
 export const isConnector = (l: Listing) => l.type.includes('connector');
