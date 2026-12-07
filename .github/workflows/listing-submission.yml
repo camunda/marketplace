@@ -62,6 +62,8 @@ jobs:
             --body "$(cat <<EOF
           Submitted by @${SUBMITTER} in ${ISSUE_URL}.
 
+          Closes #${ISSUE_NUMBER}
+
           ## Review checklist
 
           - [ ] The listing metadata is complete and correct.
