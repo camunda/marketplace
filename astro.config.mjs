@@ -6,6 +6,10 @@ const DS_COMPONENTS = new URL(
   './node_modules/@camunda/design-system/dist/src/components',
   import.meta.url,
 ).pathname;
+const DS_LUCIDE = new URL(
+  './node_modules/@camunda/design-system/dist/src/icons/lucide.js',
+  import.meta.url,
+).pathname;
 
 export default defineConfig({
   site: 'https://marketplace.camunda.com',
@@ -32,6 +36,9 @@ export default defineConfig({
         // map also blocks deep imports. Alias to the dist source so we can
         // import individual components and skip the broken icons barrel.
         '@camunda/design-system/components': DS_COMPONENTS,
+        // Same issue for '@camunda/design-system/icons': use the DS Lucide
+        // proxy directly instead of the barrel.
+        '@camunda/design-system/icons/lucide': DS_LUCIDE,
       },
     },
   },
