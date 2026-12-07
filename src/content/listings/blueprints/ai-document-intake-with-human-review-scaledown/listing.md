@@ -4,6 +4,7 @@ name: "AI Document Intake with Human Review (ScaleDown)"
 creatorType: "community"
 creatorName: "Rajesh Ponna"
 creatorUrl: "https://github.com/rajeshponna"
+promoted: true
 categories:
   - "Quick Start"
 useCases:

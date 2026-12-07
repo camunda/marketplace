@@ -4,6 +4,7 @@ name: "Human Task Orchestration Quick Start"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/solutions/human-workflow/"
+promoted: true
 categories: 
   - "Quick Start"
 useCases: 

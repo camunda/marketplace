@@ -4,6 +4,7 @@ name: "Camunda + Ollama Blueprint"
 creatorType: "community"
 creatorName: "Rajesh Ponna"
 creatorUrl: "https://www.linkedin.com/in/ponna-rajesh"
+promoted: true
 categories: 
   - "Quick Start"
 industries: 

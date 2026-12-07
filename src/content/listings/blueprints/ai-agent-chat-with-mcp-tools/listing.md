@@ -4,6 +4,7 @@ name: "AI Agent Chat with MCP Tools"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/agentic-orchestration/"
+promoted: true
 categories: 
   - "Quick Start"
 useCases: 

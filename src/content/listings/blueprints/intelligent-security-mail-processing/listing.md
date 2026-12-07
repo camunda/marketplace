@@ -4,6 +4,7 @@ name: "Intelligent Security Mail Processing"
 creatorType: "partner"
 creatorName: "ilume Informatik AG"
 creatorUrl: "https://ilume.de/camunda"
+promoted: true
 categories: 
   - "Quick Start"
 compatibleVersions: 

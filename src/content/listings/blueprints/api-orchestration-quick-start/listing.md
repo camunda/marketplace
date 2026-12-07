@@ -4,6 +4,7 @@ name: "API Orchestration Quick Start"
 creatorType: "camunda"
 creatorName: "Camunda"
 creatorUrl: "https://camunda.com/solutions/api-orchestration/"
+promoted: true
 categories: 
   - "Quick Start"
 useCases: 

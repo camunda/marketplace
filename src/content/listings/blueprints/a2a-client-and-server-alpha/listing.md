@@ -4,6 +4,7 @@ name: "A2A Client and Server (alpha)"
 creatorType: "community"
 creatorName: "Camunda"
 creatorUrl: "https://github.com/HanselIdes"
+promoted: true
 categories: 
   - "Quick Start"
 useCases: 

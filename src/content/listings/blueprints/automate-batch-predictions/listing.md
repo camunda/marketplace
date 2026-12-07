@@ -4,6 +4,7 @@ name: "Automate Batch Predictions"
 creatorType: "partner"
 creatorName: "Acheron Software Consultancy Private Limited"
 creatorUrl: "https://acheron-tech.com/"
+promoted: true
 categories: 
   - "Quick Start"
 useCases: 
