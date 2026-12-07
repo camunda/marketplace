@@ -2,19 +2,19 @@ name: PR preview
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [opened, synchronize, reopened, labeled]
 
 permissions:
   contents: write
   pull-requests: write
 
-concurrency:
-  group: pr-preview-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
-
 jobs:
   preview:
+    if: contains(github.event.pull_request.labels.*.name, 'deploy') && (github.event.action != 'labeled' || github.event.label.name == 'deploy')
     runs-on: ubuntu-latest
+    concurrency:
+      group: pr-preview-${{ github.event.pull_request.number }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
 
@@ -36,3 +36,4 @@ jobs:
       - uses: rossjrw/pr-preview-action@v1
         with:
           source-dir: dist
+          action: deploy
