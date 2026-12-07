@@ -4,6 +4,7 @@ name: "Camunda Agent Starter Project"
 creatorType: "community"
 creatorName: "Camunda / Niall Deehan"
 creatorUrl: "http://www.camunda.com"
+promoted: true
 categories: 
   - "Quick Start"
 useCases: 
