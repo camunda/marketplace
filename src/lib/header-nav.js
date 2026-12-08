@@ -70,7 +70,10 @@ function init() {
     if ((!active || active === document.body) && lastHeaderFocus?.offsetParent === null) {
       active = lastHeaderFocus;
     }
-    if (!active || !active.closest?.('header.site')) return;
+    // Only the two controls the breakpoint swaps take part. Other header
+    // contents - the logo - stay visible at every width, so focus on them is
+    // never taken away and must not be handed off.
+    if (!active || (active !== toggle && !nav.contains(active))) return;
     if (e.matches && active === toggle) nav.querySelector('a')?.focus();
     else if (!e.matches && active !== toggle) toggle.focus();
   };
