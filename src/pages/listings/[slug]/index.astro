@@ -402,6 +402,12 @@ const editUrl = l.entry.filePath
   .edit-page a { color: var(--blue); display: inline-flex; align-items: center; gap: 6px; }
   .edit-page a:hover { text-decoration: underline; }
   .updated { color: var(--muted); font-size: 13px; }
+
+  /* Below the two-column breakpoint the sidebar stacks under the article
+     (same breakpoint as the browse page) so the page never scrolls sideways. */
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; }
+  }
 </style>
 
 <script>
