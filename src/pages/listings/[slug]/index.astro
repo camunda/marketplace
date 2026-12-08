@@ -414,7 +414,12 @@ const editUrl = l.entry.filePath
        sideways at 320px. */
     .layout { grid-template-columns: minmax(0, 1fr); }
     .head > div { min-width: 0; }
-    .head h1 { overflow-wrap: break-word; }
+    /* Both rules are needed and neither is redundant: 24px is what keeps
+       every current listing title off a mid-word break at 320px, and
+       break-word is the backstop for a future title long enough to
+       overflow anyway -- without it that title would scroll the page
+       sideways again. */
+    .head h1 { font-size: 24px; overflow-wrap: break-word; }
     .creator { flex-wrap: wrap; }
     .body { overflow-wrap: break-word; }
   }
