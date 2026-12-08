@@ -38,9 +38,19 @@ function init() {
   });
 
   // Tabbing out of the header closes it, so focus never sits behind an open
-  // panel that the user has visually left.
+  // panel that the user has visually left. The same listener remembers the
+  // last header control to hold focus, which the breakpoint handler below
+  // needs: by the time it runs the browser may already have dropped focus.
+  let lastHeaderFocus = null;
   document.addEventListener('focusin', (e) => {
-    if (isOpen() && !e.target.closest?.('header.site')) setOpen(false);
+    if (e.target.closest?.('header.site')) lastHeaderFocus = e.target;
+    else if (isOpen()) setOpen(false);
+  });
+  // Forget it again when focus merely moved on, so only a control that was
+  // taken away while focused is ever restored from. A hidden element has no
+  // offsetParent, which separates the two cases.
+  document.addEventListener('focusout', (e) => {
+    if (e.target === lastHeaderFocus && e.target.offsetParent !== null) lastHeaderFocus = null;
   });
 
   // Growing past the breakpoint restores the desktop row; reset the state so
@@ -48,6 +58,21 @@ function init() {
   const desktop = window.matchMedia('(min-width: 1024px)');
   const onChange = (e) => {
     if (e.matches) setOpen(false);
+    // Crossing the breakpoint hides whichever control the other side owns: the
+    // Menu button above 1024px, the nav links below it. If focus sat on the one
+    // that just disappeared, hand it to the counterpart - otherwise focus is
+    // left on <body> and the user loses their place. This fires at 200-400%
+    // browser zoom too, which crosses 1024 CSS px on a desktop screen.
+    let active = document.activeElement;
+    // Hiding the focused element drops focus to <body> before this runs, so
+    // recover from the remembered control - but only when it is the one that
+    // just went away, so a stale value cannot pull focus back into the header.
+    if ((!active || active === document.body) && lastHeaderFocus?.offsetParent === null) {
+      active = lastHeaderFocus;
+    }
+    if (!active || !active.closest?.('header.site')) return;
+    if (e.matches && active === toggle) nav.querySelector('a')?.focus();
+    else if (!e.matches && active !== toggle) toggle.focus();
   };
   if (desktop.addEventListener) desktop.addEventListener('change', onChange);
   else desktop.addListener(onChange);
