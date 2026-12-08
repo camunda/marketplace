@@ -109,6 +109,9 @@ const { title, description } = Astro.props;
           right: 0;
           z-index: 20;
           flex-direction: column;
+          /* The desktop rule wraps; a wrapped column would spill the links
+             into a second column instead of scrolling when 70vh is short. */
+          flex-wrap: nowrap;
           align-items: stretch;
           gap: 0;
           padding: 4px 0;
