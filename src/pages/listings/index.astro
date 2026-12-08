@@ -147,11 +147,31 @@ const facets = facetGroups.map(([label, key]) => ({
 </Base>
 
 <style>
-  /* Page header — compact variant of the home hero */
+  /* Page header — the same brand background image as the home hero, so the
+     two dark bands read as one system.
+
+     Sized `100% 100%` like the hero rather than `cover`. This band is much
+     shorter than the hero (348px vs 518px at 1440px, and only 348px against a
+     2560px width), so `cover` scales the artwork to the band's *width* and
+     pushes the brand arc below the band entirely — the header then renders as
+     a near-uniform dark block with no artwork in it at all. Stretching the
+     pre-cropped band keeps the arc, and the artwork is a soft gradient, so the
+     non-uniform scale is not perceptible.
+
+     The scrim on top is what the hero does not need. `.layout` below pulls up
+     over this band by 48px, so the "N listings" count sits on the band's
+     bottom edge — which is exactly where the arc is brightest. Unscrimmed, the
+     white count falls to 2.98:1 at 2560px, under the 4.5:1 AA threshold. The
+     gradient darkens only the bottom third and lifts it back to 5.3:1 or
+     better at every width while leaving the arc clearly visible. */
   .pagehead {
-    background:
-      radial-gradient(60% 100% at 85% 0%, color-mix(in srgb, var(--accent-action-default) 40%, transparent) 0%, transparent 60%),
-      linear-gradient(160deg, #1b1440 0%, #100c26 55%, #0a0819 100%);
+    background-color: #1b1b1b;
+    background-image:
+      linear-gradient(to bottom, rgba(10, 8, 25, 0) 70%, rgba(10, 8, 25, 0.5) 100%),
+      url('../../assets/hero-background.webp');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
     color: #fff;
     padding: 56px 0 88px;
   }
