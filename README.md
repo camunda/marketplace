@@ -25,6 +25,19 @@ Edit `listing.md` in the listing's directory and open a pull request. Images liv
 directory: `icon.png` is the icon, `gallery-*.png` the image gallery. The schema is defined in
 `src/content.config.ts` and is checked at build time. A malformed file fails the build.
 
+## Submit a listing
+
+Contributors submit listings through GitHub issue forms. A workflow turns each submission into a pull request.
+
+| Form | Template | For |
+|---|---|---|
+| New Marketplace listing | `.github/ISSUE_TEMPLATE/new-listing.yml` | Connectors and blueprints, with downloadable content. |
+| New Solution Accelerator | `.github/ISSUE_TEMPLATE/new-solution-accelerator.yml` | Solution accelerators. No downloadable content: description, documentation link, and a demo video or images. |
+
+A solution accelerator is stored under `solutions/` with the category "Solution Accelerators" and the availability
+`listing-only`. Recognized Migration Partners are not self-service. Add them as a pull request after the technical
+partner manager team vets the partner.
+
 ## Add a listing
 
 Copy the directory of an existing listing, adjust `listing.md` and the images, and open a pull

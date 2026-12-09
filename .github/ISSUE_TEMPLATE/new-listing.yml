@@ -1,12 +1,14 @@
 name: New Marketplace listing
-description: Submit a new connector, blueprint, or solution for the Camunda Marketplace. A pull request is created from your submission.
+description: Submit a new connector or blueprint for the Camunda Marketplace. Solution accelerators have their own form. A pull request is created from your submission.
 title: "[Listing]: "
 labels: ["listing-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Fill in the details of your connector, blueprint, or solution.
+        Fill in the details of your connector or blueprint.
+        To submit a solution accelerator, a listing without downloadable content, use the
+        [solution accelerator form](https://github.com/camunda/marketplace/issues/new?template=new-solution-accelerator.yml).
         On submit, a pull request with your listing is opened automatically.
         You can follow the review status on the pull request.
 
@@ -65,7 +67,6 @@ body:
       options:
         - Connector
         - Blueprint
-        - Solution
     validations:
       required: true
 
