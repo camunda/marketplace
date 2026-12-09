@@ -32,9 +32,11 @@ Contributors submit listings with the "New Marketplace listing" issue form
 The issue title is the listing name. The form has no separate name field. Fields marked as required in the
 form must be filled in. All other fields are optional, and their descriptions say so.
 
-The listing types are connector, blueprint, and solution. A solution is a solution accelerator: a listing without
-downloadable content. For a solution, leave the resources, the Self-Managed template URL, and the connector fields
-empty and select the availability `listing-only`. Add a documentation link and, ideally, a demo video.
+The listing types are connector, blueprint, and solution. A solution accelerator is not a type. It is a blueprint with
+the category "Solution Accelerators". A solution is an offering built by a partner and is always `listing-only`.
+
+A listing without downloadable content leaves the resources, the Self-Managed template URL, and the connector fields
+empty and has the availability `listing-only`. It needs a documentation link and, ideally, a demo video.
 
 Recognized Migration Partners are not self-service. Add them as a pull request after the technical partner manager
 team vets the partner.

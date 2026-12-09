@@ -12,10 +12,14 @@ body:
 
         Fields marked with an asterisk (*) are required. All other fields are optional.
 
-        Connectors and blueprints have downloadable content. A solution is a solution accelerator and has none:
-        it consists of a description, a link to further documentation, and ideally a demo video.
-        For a solution, leave **Resources**, **Self-Managed template URL**, **Connector runtimes**, and
-        **Connector types** empty, and select the availability **Listing only**.
+        - A **connector** or a **blueprint** can have downloadable content.
+        - A **solution accelerator** is a blueprint with the category **Solution Accelerators**. Choose the type
+          Blueprint and select that category.
+        - A **solution** is an offering built by a partner. It has no downloadable content.
+
+        If your listing has no downloadable content, leave **Resources**, **Self-Managed template URL**,
+        **Connector runtimes**, and **Connector types** empty, and select the availability **Listing only**.
+        Add a link to further documentation and, ideally, a demo video.
 
         On submit, a pull request with your listing is opened automatically.
         You can follow the review status on the pull request.
@@ -62,7 +66,7 @@ body:
     id: listing-type
     attributes:
       label: Listing type
-      description: Determines where the listing appears on the Marketplace. A solution is a solution accelerator, a listing without downloadable content.
+      description: Determines where the listing appears on the Marketplace. A solution accelerator is a blueprint with the category Solution Accelerators.
       options:
         - Connector
         - Blueprint
@@ -114,7 +118,7 @@ body:
     id: video
     attributes:
       label: Video URL
-      description: Optional. YouTube or Vimeo URL, shown in the media carousel on the detail page. For a solution, a demo video is strongly recommended.
+      description: Optional. YouTube or Vimeo URL, shown in the media carousel on the detail page. For a listing without downloadable content, a demo video is strongly recommended.
       placeholder: "https://www.youtube.com/watch?v=..."
     validations:
       required: false
@@ -125,7 +129,7 @@ body:
       label: Gallery images
       description: |
         Optional. One image URL per line. Shown in the media carousel on the detail page.
-        For a solution without a demo video, add images.
+        If you have no demo video, add images.
         Use landscape images with a normal aspect ratio. Very wide or very tall images
         can show distorted in the carousel.
         You can also drag and drop image files into this field.
@@ -142,7 +146,7 @@ body:
     attributes:
       label: Resources
       description: |
-        Optional. Not for solutions, which have no downloadable content.
+        Optional. Leave empty if the listing has no downloadable content.
         Element templates, BPMN files, forms, and so on. One resource per line:
         `Name | https://raw-url-of-the-file`
         Use the raw URL of the file so it can be imported into SaaS.
@@ -154,7 +158,7 @@ body:
     id: sm-template
     attributes:
       label: Self-Managed template URL
-      description: Optional. Not for solutions. Repository or template URL for Self-Managed setups.
+      description: Optional. Leave empty if the listing has no downloadable content. Repository or template URL for Self-Managed setups.
       placeholder: "https://github.com/example/repo"
     validations:
       required: false
@@ -176,7 +180,7 @@ body:
     id: link-docs
     attributes:
       label: Documentation
-      description: Optional for connectors and blueprints, expected for solutions. Use a different page than the repository URL, for example the rendered README or a docs site.
+      description: Optional for listings with downloadable content, expected for listings without. Use a different page than the repository URL, for example the rendered README or a docs site.
       placeholder: "https://example.com/docs"
     validations:
       required: false
@@ -326,7 +330,7 @@ body:
     id: availability
     attributes:
       label: Availability
-      description: Optional. For a solution, select Listing only.
+      description: Optional. Select Listing only if the listing has no downloadable content. A solution is always listing only.
       options:
         - Open source
         - Listing only
