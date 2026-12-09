@@ -100,8 +100,7 @@ body:
         Markdown. The main content of the listing detail page.
         Use the Preview tab to check your text. Note: the preview can show
         images and links, but they are removed when the listing is created and do not
-        show on the Marketplace. You can use: headings, line breaks, bulleted lists,
-        bold, and italic.
+        show on the Marketplace. Do not use images, links, or HTML.
     validations:
       required: true
 

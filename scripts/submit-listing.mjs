@@ -157,9 +157,8 @@ function slugify(name) {
 }
 
 /**
- * Guardrails for contributor-provided rich text: keep paragraphs, lists,
- * headings, bold and italic; strip links (keeping the link text), images and
- * raw HTML so listings cannot embed off-site assets or arbitrary markup.
+ * Guardrails for contributor-provided rich text: strip links (keeping the
+ * link text), images and raw HTML so listings cannot embed off-site assets or arbitrary markup.
  */
 function sanitizeRichText(text) {
   return stripMarkdownReferences(text)
