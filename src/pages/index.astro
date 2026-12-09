@@ -179,8 +179,9 @@ const categories = [
     border: 1px solid color-mix(in srgb, #fff 30%, transparent);
     background: color-mix(in srgb, #fff 8%, transparent);
     font-size: 13px;
-    font-weight: 600;
-    /* Eyebrow row of the type hierarchy: +2% tracking, 140% leading. */
+    /* Eyebrow row of the type hierarchy: Poppins Regular, +2% tracking,
+       140% leading. Caps and tracking carry the eyebrow, not weight. */
+    font-weight: 400;
     letter-spacing: 0.02em;
     line-height: 1.4;
     text-transform: uppercase;
@@ -234,9 +235,9 @@ const categories = [
     background: var(--accent-action-default);
     color: #fff;
     font-size: 14px;
-    /* This is a hand-built twin of a DS Button sitting directly above one, so
-       it takes the DS Button's weight (500) rather than inventing its own. */
-    font-weight: 500;
+    /* A hand-built twin of a DS Button sitting directly above one, so it
+       matches it: both are Regular now. */
+    font-weight: 400;
     cursor: pointer;
   }
   .hero-search button:hover { opacity: 0.9; }
@@ -244,11 +245,11 @@ const categories = [
     box-shadow: 0 0 0 3px var(--accent-action-default), 0 8px 24px color-mix(in srgb, #000 25%, transparent);
   }
   .hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-  /* The hero's secondary action. It renders as an underlined link, but it is
-     one of the two hero CTAs, so it takes the button weight (500). */
+  /* The hero's secondary action. It renders as an underlined link and sits
+     beside the primary CTA; both are Regular, like everything else. */
   .hero-secondary {
     color: #fff;
-    font-weight: 500;
+    font-weight: 400;
     border-bottom: 2px solid color-mix(in srgb, #fff 40%, transparent);
     padding-bottom: 2px;
   }

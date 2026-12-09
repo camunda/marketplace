@@ -4,12 +4,16 @@ import '@camunda/design-system/styles.css';
 // Brand faces, self-hosted as woff2 (latin subset) so the static build serves
 // them from its own origin and they resolve under a PR preview's base path.
 // Both packages already set font-display: swap.
-// 500 (Medium) is the weight the Design System's Button and Badge ask for.
-// Without it, CSS font matching resolves 500 down to 400, so every DS control
-// rendered as Regular while the hand-written chrome at 600 rendered SemiBold —
-// a two-step gap between controls that sit next to each other.
+//
+// Regular (400) is now the only weight the site's own type asks for, per the
+// brand guide's Marketing Type Hierarchy, so the Medium (500) face is gone —
+// measured as unloaded in the built pages before it was dropped.
+//
+// SemiBold (600) stays. It is not used by any rule here: it is the face CSS
+// font matching picks for <strong> inside contributor markdown, which the DS
+// preflight renders at `font-weight: bolder` (700). Without it the browser
+// synthesises a faux bold from Regular.
 import '@fontsource/poppins/latin-400.css';
-import '@fontsource/poppins/latin-500.css';
 import '@fontsource/poppins/latin-600.css';
 import '@fontsource/libertinus-serif/latin-400.css';
 
@@ -74,6 +78,29 @@ const { title, description } = Astro.props;
         -webkit-box-orient: vertical;
         overflow: hidden;
       }
+      /* ------------------------------------------------------------------
+         Brand typography overrides the Design System on font weight.
+
+         The Camunda brand guide's Marketing Type Hierarchy specifies Poppins
+         *Regular* for titles, body and eyebrow rows, and names no other
+         Poppins weight; its principles say to keep weight changes purposeful
+         and to "avoid introducing multiple weights within a single
+         composition". The Design System asks for Medium (500) on Button and
+         Badge and SemiBold (600) on CardTitle, which would put two or three
+         weights side by side in a single card. On type the brand guide takes
+         precedence over the DS, so both DS weight tokens resolve to Regular
+         here. This is the one place that override lives — nothing in
+         node_modules is forked or patched. Every DS weight rule reads one of
+         these two custom properties, so redefining them covers the utility
+         classes (.font-medium, .font-semibold) and the component rules alike.
+         --font-weight-bold is deliberately left alone: it carries <strong>
+         inside contributor markdown, which is semantic emphasis rather than a
+         UI weight choice.
+         ------------------------------------------------------------------ */
+      body.c4-ui {
+        --font-weight-medium: 400;
+        --font-weight-semibold: 400;
+      }
       body {
         margin: 0;
         /* IBM Plex Sans is retired as of brand v4.0, and the declaration that
@@ -102,12 +129,12 @@ const { title, description } = Astro.props;
       header.site .brand img { height: 28px; display: block; }
       header.site nav { display: flex; gap: 18px; align-items: center; flex: 1; flex-wrap: wrap; }
       header.site nav a { color: var(--muted); }
-      /* An affordance rendered as a link, so it takes the button weight (500)
-         rather than the link weight (400) the rest of the nav uses. */
+      /* An affordance rendered as a link. Weight is not what marks it out —
+         colour and position are — so it carries the one site weight. */
       header.site nav a.contribute {
         margin-left: auto;
         color: var(--blue);
-        font-weight: 500;
+        font-weight: 400;
       }
       /* The Menu button only exists below the breakpoint, and only with JS:
          without it the nav stays in the document as a plain list of links. */
@@ -129,8 +156,8 @@ const { title, description } = Astro.props;
           color: var(--ink);
           font: inherit;
           font-size: 15px;
-          /* Same weight as every other button on the site: the DS Button's 500. */
-          font-weight: 500;
+          /* One weight for the whole site: Poppins Regular. */
+          font-weight: 400;
           cursor: pointer;
         }
         html.js header.site .nav-toggle svg {
@@ -185,7 +212,7 @@ const { title, description } = Astro.props;
         border-radius: 4px;
         border: 1px solid var(--blue);
         color: var(--blue);
-        font-weight: 500;
+        font-weight: 400;
       }
       .button.primary { background: var(--blue); color: #fff; }
       .button:hover { text-decoration: none; opacity: 0.9; }
@@ -196,9 +223,9 @@ const { title, description } = Astro.props;
         background: var(--bg-soft);
         border: 1px solid var(--line);
         font-size: 12px;
-        /* The tag chips are <button>s, so they take the button weight (500) —
-           the same weight as the DS Badge they sit beside in the card meta row. */
-        font-weight: 500;
+        /* Matches the DS Badge the chips sit beside in the card meta row —
+           both are Regular now (see the brand-weight override above). */
+        font-weight: 400;
         color: var(--muted);
       }
     </style>

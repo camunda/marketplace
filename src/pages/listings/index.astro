@@ -242,15 +242,15 @@ const facets = facetGroups.map(([label, key]) => ({
   .filters h2 {
     margin: 0 0 12px;
     font-size: 13px;
-    font-weight: 600;
-    /* Eyebrow row: +2% tracking, 140% leading. */
+    font-weight: 400;
+    /* Eyebrow row: Poppins Regular, +2% tracking, 140% leading. */
     letter-spacing: 0.02em;
     line-height: 1.4;
     text-transform: uppercase;
     color: var(--neutral-foreground-subtle);
   }
   .group { margin-bottom: 8px; }
-  .group h3, .group summary { font-size: 14px; font-weight: 600; margin: 8px 0; cursor: pointer; }
+  .group h3, .group summary { font-size: 14px; font-weight: 400; margin: 8px 0; cursor: pointer; }
   /* The native disclosure marker is laid out *outside* the summary's content
      box, so it escaped the filter card's 20px padding and sat flush against
      the border while every other row started at 20px. Drop the native marker
@@ -311,15 +311,16 @@ const facets = facetGroups.map(([label, key]) => ({
     outline: none;
     box-shadow: 0 0 0 2px var(--ring);
   }
-  /* Summary line for the filter panel: same 14px/600 content tier as a
-     facet group heading, with a rule under it so it reads as the result of
-     the filters rather than as another group. */
+  /* Summary line for the filter panel: the same 14px content tier as a facet
+     group heading, with a rule under it so it reads as the result of the
+     filters rather than as another group. The rule and the full-strength ink
+     separate it, not weight. */
   .count {
     margin: 0 0 12px;
     padding-bottom: 12px;
     border-bottom: 1px solid var(--border);
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 400;
     color: var(--foreground);
   }
   /* `hidden` loses to the display below, so hide the chip explicitly. */
@@ -342,8 +343,8 @@ const facets = facetGroups.map(([label, key]) => ({
     border: 0;
     background: transparent;
     font-size: 16px;
-    /* One weight for every button on the site. */
-    font-weight: 500;
+    /* One weight for every button on the site: Poppins Regular. */
+    font-weight: 400;
     line-height: 1;
     cursor: pointer;
     color: var(--neutral-foreground-subtle);
