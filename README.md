@@ -29,6 +29,8 @@ directory: `icon.png` is the icon, `gallery-*.png` the image gallery. The schema
 
 Contributors submit listings with the "New Marketplace listing" issue form
 (`.github/ISSUE_TEMPLATE/new-listing.yml`). A workflow turns each submission into a pull request.
+The issue title is the listing name. The form has no separate name field. Fields marked as required in the
+form must be filled in. All other fields are optional, and their descriptions say so.
 
 The listing types are connector, blueprint, and solution. A solution is a solution accelerator: a listing without
 downloadable content. For a solution, leave the resources, the Self-Managed template URL, and the connector fields

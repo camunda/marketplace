@@ -1,12 +1,16 @@
 name: New Marketplace listing
 description: Submit a new connector, blueprint, or solution for the Camunda Marketplace. A pull request is created from your submission.
-title: "[Listing]: "
 labels: ["listing-submission"]
 body:
   - type: markdown
     attributes:
       value: |
         Fill in the details of your connector, blueprint, or solution.
+
+        Enter the name of your listing in the **Title** field at the top of this page, for example
+        "ACME ERP Connector". It is shown as the title on cards and on the detail page.
+
+        Fields marked with an asterisk (*) are required. All other fields are optional.
 
         Connectors and blueprints have downloadable content. A solution is a solution accelerator and has none:
         it consists of a description, a link to further documentation, and ideally a demo video.
@@ -53,15 +57,6 @@ body:
   - type: markdown
     attributes:
       value: "## Your listing"
-
-  - type: input
-    id: listing-name
-    attributes:
-      label: Listing name
-      description: Shown as the title on cards and the detail page.
-      placeholder: "Example: ACME ERP Connector"
-    validations:
-      required: true
 
   - type: dropdown
     id: listing-type
@@ -172,7 +167,7 @@ body:
     id: link-github
     attributes:
       label: GitHub repository
-      description: Link to the repository root, not to a raw README file.
+      description: Optional. Link to the repository root, not to a raw README file.
       placeholder: "https://github.com/example/repo"
     validations:
       required: false
@@ -181,7 +176,7 @@ body:
     id: link-docs
     attributes:
       label: Documentation
-      description: Use a different page than the repository URL, for example the rendered README or a docs site. Expected for solutions.
+      description: Optional for connectors and blueprints, expected for solutions. Use a different page than the repository URL, for example the rendered README or a docs site.
       placeholder: "https://example.com/docs"
     validations:
       required: false
@@ -190,6 +185,7 @@ body:
     id: link-preview
     attributes:
       label: Preview
+      description: Optional.
       placeholder: "https://example.com/preview"
     validations:
       required: false
@@ -198,6 +194,7 @@ body:
     id: link-demo
     attributes:
       label: Demo
+      description: Optional.
       placeholder: "https://example.com/demo"
     validations:
       required: false
@@ -206,7 +203,7 @@ body:
     id: link-support
     attributes:
       label: Support
-      description: Where users can get help.
+      description: Optional. Where users can get help.
       placeholder: "https://example.com/support"
     validations:
       required: false
@@ -228,7 +225,7 @@ body:
     id: categories
     attributes:
       label: Categories
-      description: For a solution accelerator, select Solution Accelerators.
+      description: Optional. For a solution accelerator, select Solution Accelerators.
       multiple: true
       options:
         - AI Services
@@ -251,6 +248,7 @@ body:
     id: industries
     attributes:
       label: Industries
+      description: Optional. Leave empty if the listing applies to any industry.
       multiple: true
       options:
         - Financial Services
@@ -270,6 +268,7 @@ body:
     id: use-cases
     attributes:
       label: Use cases
+      description: Optional.
       multiple: true
       options:
         - Agentic AI orchestration
@@ -284,6 +283,7 @@ body:
     id: compatible-versions
     attributes:
       label: Compatible Camunda versions
+      description: Optional.
       multiple: true
       options:
         - "8.2"
@@ -302,7 +302,7 @@ body:
     id: runtimes
     attributes:
       label: Connector runtimes
-      description: Only for connectors.
+      description: Optional. Only for connectors.
       multiple: true
       options:
         - Camunda Connectors Runtime
@@ -314,7 +314,7 @@ body:
     id: connector-types
     attributes:
       label: Connector types
-      description: Only for connectors.
+      description: Optional. Only for connectors.
       multiple: true
       options:
         - inbound
@@ -326,7 +326,7 @@ body:
     id: availability
     attributes:
       label: Availability
-      description: For a solution, select Listing only.
+      description: Optional. For a solution, select Listing only.
       options:
         - Open source
         - Listing only
