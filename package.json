@@ -8,6 +8,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "test": "npm run build && node --test --test-concurrency=1 tests/*.test.mjs",
     "test:api": "npm run build && node --test --test-concurrency=1 tests/api-parity.test.mjs"
   },
   "dependencies": {

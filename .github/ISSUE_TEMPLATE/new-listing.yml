@@ -1,12 +1,26 @@
 name: New Marketplace listing
 description: Submit a new connector, blueprint, or solution for the Camunda Marketplace. A pull request is created from your submission.
-title: "[Listing]: "
 labels: ["listing-submission"]
 body:
   - type: markdown
     attributes:
       value: |
         Fill in the details of your connector, blueprint, or solution.
+
+        Enter the name of your listing in the **Title** field at the top of this page, for example
+        "ACME ERP Connector". It is shown as the title on cards and on the detail page.
+
+        Fields marked with an asterisk (*) are required. All other fields are optional.
+
+        - A **connector** or a **blueprint** can have downloadable content.
+        - A **solution** is an offering built by a partner. It has no downloadable content.
+        - A **solution accelerator** is not a type. It has the category **Solution Accelerators**. Without
+          downloadable content, choose the type Solution. With downloadable content, choose the type Blueprint.
+
+        If your listing has no downloadable content, leave **Resources**, **Self-Managed template URL**,
+        **Connector runtimes**, and **Connector types** empty, and select the availability **Listing only**.
+        Add a link to further documentation and, ideally, a demo video.
+
         On submit, a pull request with your listing is opened automatically.
         You can follow the review status on the pull request.
 
@@ -48,20 +62,11 @@ body:
     attributes:
       value: "## Your listing"
 
-  - type: input
-    id: listing-name
-    attributes:
-      label: Listing name
-      description: Shown as the title on cards and the detail page.
-      placeholder: "Example: ACME ERP Connector"
-    validations:
-      required: true
-
   - type: dropdown
     id: listing-type
     attributes:
       label: Listing type
-      description: Determines where the listing appears on the Marketplace.
+      description: Determines where the listing appears on the Marketplace. A solution accelerator has the type Solution, or the type Blueprint if it has downloadable content, and the category Solution Accelerators.
       options:
         - Connector
         - Blueprint
@@ -94,9 +99,8 @@ body:
       description: |
         Markdown. The main content of the listing detail page.
         Use the Preview tab to check your text. Note: the preview can show
-        images and links, but they are removed at build time and do not
-        show on the Marketplace. You can use: line breaks, bulleted lists,
-        bold, and italic.
+        images and links, but they are removed when the listing is created and do not
+        show on the Marketplace. Do not use images, links, or HTML.
     validations:
       required: true
 
@@ -113,7 +117,7 @@ body:
     id: video
     attributes:
       label: Video URL
-      description: Optional. YouTube or Vimeo URL, shown in the media carousel on the detail page.
+      description: Optional. YouTube or Vimeo URL, shown in the media carousel on the detail page. For a listing without downloadable content, a demo video is strongly recommended.
       placeholder: "https://www.youtube.com/watch?v=..."
     validations:
       required: false
@@ -124,6 +128,7 @@ body:
       label: Gallery images
       description: |
         Optional. One image URL per line. Shown in the media carousel on the detail page.
+        If you have no demo video, add images.
         Use landscape images with a normal aspect ratio. Very wide or very tall images
         can show distorted in the carousel.
         You can also drag and drop image files into this field.
@@ -140,7 +145,8 @@ body:
     attributes:
       label: Resources
       description: |
-        Optional. Element templates, BPMN files, forms, and so on. One resource per line:
+        Optional. Leave empty if the listing has no downloadable content.
+        Element templates, BPMN files, forms, and so on. One resource per line:
         `Name | https://raw-url-of-the-file`
         Use the raw URL of the file so it can be imported into SaaS.
       placeholder: "Approval process BPMN | https://raw.githubusercontent.com/example/repo/main/process.bpmn"
@@ -151,7 +157,7 @@ body:
     id: sm-template
     attributes:
       label: Self-Managed template URL
-      description: Optional. Repository or template URL for Self-Managed setups.
+      description: Optional. Leave empty if the listing has no downloadable content. Repository or template URL for Self-Managed setups.
       placeholder: "https://github.com/example/repo"
     validations:
       required: false
@@ -164,7 +170,7 @@ body:
     id: link-github
     attributes:
       label: GitHub repository
-      description: Link to the repository root, not to a raw README file.
+      description: Optional. Link to the repository root, not to a raw README file.
       placeholder: "https://github.com/example/repo"
     validations:
       required: false
@@ -173,7 +179,7 @@ body:
     id: link-docs
     attributes:
       label: Documentation
-      description: Use a different page than the repository URL, for example the rendered README or a docs site.
+      description: Optional for listings with downloadable content, expected for listings without. Use a different page than the repository URL, for example the rendered README or a docs site.
       placeholder: "https://example.com/docs"
     validations:
       required: false
@@ -182,6 +188,7 @@ body:
     id: link-preview
     attributes:
       label: Preview
+      description: Optional.
       placeholder: "https://example.com/preview"
     validations:
       required: false
@@ -190,6 +197,7 @@ body:
     id: link-demo
     attributes:
       label: Demo
+      description: Optional.
       placeholder: "https://example.com/demo"
     validations:
       required: false
@@ -198,7 +206,7 @@ body:
     id: link-support
     attributes:
       label: Support
-      description: Where users can get help.
+      description: Optional. Where users can get help.
       placeholder: "https://example.com/support"
     validations:
       required: false
@@ -220,6 +228,7 @@ body:
     id: categories
     attributes:
       label: Categories
+      description: Optional. For a solution accelerator, select Solution Accelerators.
       multiple: true
       options:
         - AI Services
@@ -242,6 +251,7 @@ body:
     id: industries
     attributes:
       label: Industries
+      description: Optional. Leave empty if the listing applies to any industry.
       multiple: true
       options:
         - Financial Services
@@ -261,6 +271,7 @@ body:
     id: use-cases
     attributes:
       label: Use cases
+      description: Optional.
       multiple: true
       options:
         - Agentic AI orchestration
@@ -275,6 +286,7 @@ body:
     id: compatible-versions
     attributes:
       label: Compatible Camunda versions
+      description: Optional.
       multiple: true
       options:
         - "8.2"
@@ -293,6 +305,7 @@ body:
     id: runtimes
     attributes:
       label: Connector runtimes
+      description: Optional. Only for connectors.
       multiple: true
       options:
         - Camunda Connectors Runtime
@@ -304,7 +317,7 @@ body:
     id: connector-types
     attributes:
       label: Connector types
-      description: Only for connectors.
+      description: Optional. Only for connectors.
       multiple: true
       options:
         - inbound
@@ -316,6 +329,7 @@ body:
     id: availability
     attributes:
       label: Availability
+      description: Optional. Select Listing only if the listing has no downloadable content. A solution is always listing only.
       options:
         - Open source
         - Listing only

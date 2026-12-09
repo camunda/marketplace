@@ -65,6 +65,10 @@ const listings = defineCollection({
 
     // Audit
     lastModified: z.string().optional(),
+
+    // Internal: pin to the top of listings and API responses.
+    // Deliberately not documented in README.
+    promoted: z.boolean().optional(),
   }),
 });
 

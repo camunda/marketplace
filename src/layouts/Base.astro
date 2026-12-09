@@ -12,6 +12,14 @@ const { title, description } = Astro.props;
 <!doctype html>
 <html lang="en">
   <head>
+    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://ssgtm.camunda.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-W75FL8TJ');
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {/* Same favicon as marketplace.camunda.com */}
@@ -46,6 +54,9 @@ const { title, description } = Astro.props;
       header.site {
         border-bottom: 1px solid var(--line);
         padding: 14px 0;
+        /* Anchors the mobile nav panel, which is positioned rather than
+           in-flow so opening it does not move the page. */
+        position: relative;
       }
       header.site .container {
         display: flex;
@@ -59,6 +70,68 @@ const { title, description } = Astro.props;
         margin-left: auto;
         color: var(--blue);
         font-weight: 600;
+      }
+      /* The Menu button only exists below the breakpoint, and only with JS:
+         without it the nav stays in the document as a plain list of links. */
+      header.site .nav-toggle { display: none; }
+      /* 1024px: the seven nav links first fit on a single row at ~1000px, so
+         everything narrower collapses behind the Menu button. */
+      @media (max-width: 1023px) {
+        html.js header.site .nav-toggle {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          margin-left: auto;
+          /* 44px minimum touch target. */
+          min-height: 44px;
+          padding: 10px 14px;
+          border: 1px solid var(--line);
+          border-radius: 4px;
+          background: none;
+          color: var(--ink);
+          font: inherit;
+          font-size: 15px;
+          font-weight: 600;
+          cursor: pointer;
+        }
+        html.js header.site .nav-toggle svg {
+          width: 20px;
+          height: 20px;
+        }
+        html.js header.site .nav-toggle .icon-close,
+        html.js header.site .nav-toggle[aria-expanded='true'] .icon-open { display: none; }
+        html.js header.site .nav-toggle[aria-expanded='true'] .icon-close { display: block; }
+        html.js header.site nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          z-index: 20;
+          flex-direction: column;
+          /* The desktop rule wraps; a wrapped column would spill the links
+             into a second column instead of scrolling when 70vh is short. */
+          flex-wrap: nowrap;
+          align-items: stretch;
+          gap: 0;
+          padding: 4px 0;
+          /* White in light mode; the border and elevation carry the edge,
+             because the fill alone is the same colour as the page. */
+          background: var(--neutral-background-subtle);
+          border-bottom: 1px solid var(--line);
+          box-shadow: var(--shadow-md);
+          max-height: 70vh;
+          overflow-y: auto;
+        }
+        html.js header.site nav[data-open] { display: flex; }
+        html.js header.site nav a {
+          display: flex;
+          align-items: center;
+          min-height: 44px;
+          padding: 10px 20px;
+        }
+        html.js header.site nav a + a { border-top: 1px solid var(--line); }
+        html.js header.site nav a.contribute { margin-left: 0; }
       }
       footer.site {
         margin-top: 60px;
@@ -86,24 +159,34 @@ const { title, description } = Astro.props;
         font-size: 12px;
         color: var(--muted);
       }
-      .badge {
-        display: inline-block;
-        padding: 2px 10px;
-        border-radius: 999px;
-        font-size: 12px;
-        font-weight: 600;
-        color: #fff;
-      }
-      .badge-camunda { background: #466dff; }
-      .badge-partner { background: #7d5fff; }
-      .badge-community { background: #2da44e; }
     </style>
   </head>
   <body class="c4-ui">
     <header class="site">
       <div class="container">
         <a class="brand" href={u('/')}><img src={u('/logo.png')} alt="Camunda Marketplace" /></a>
-        <nav>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <svg
+            class="icon-open"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg
+          >
+          <svg
+            class="icon-close"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg
+          >
+          Menu
+        </button>
+        <nav id="site-nav">
           <a href={u('/listings/?type=connector')}>Connectors</a>
           <a href={u('/listings/?type=blueprint')}>Blueprints</a>
           <a href={u('/listings/?type=solution')}>Solutions</a>
@@ -123,8 +206,18 @@ const { title, description } = Astro.props;
       <div class="container">
         <a href="https://camunda.com">Camunda</a> ·
         <a href="https://docs.camunda.io">Documentation</a> ·
-        <a href="https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace">Terms of use</a>
+        <a href="https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace">Terms of use</a> ·
+        <a href="#cookie-preferences" id="cookie-preferences">Cookie preferences</a>
       </div>
     </footer>
+    <script>
+      import '../lib/header-nav.js';
+    </script>
+    <script is:inline>
+      document.getElementById('cookie-preferences')?.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.Osano?.cm?.showDrawer('osano-cm-preferences');
+      });
+    </script>
   </body>
 </html>

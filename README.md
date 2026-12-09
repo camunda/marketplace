@@ -25,6 +25,23 @@ Edit `listing.md` in the listing's directory and open a pull request. Images liv
 directory: `icon.png` is the icon, `gallery-*.png` the image gallery. The schema is defined in
 `src/content.config.ts` and is checked at build time. A malformed file fails the build.
 
+## Submit a listing
+
+Contributors submit listings with the "New Marketplace listing" issue form
+(`.github/ISSUE_TEMPLATE/new-listing.yml`). A workflow turns each submission into a pull request.
+The issue title is the listing name. The form has no separate name field. Fields marked as required in the
+form must be filled in. All other fields are optional, and their descriptions say so.
+
+The listing types are connector, blueprint, and solution. A solution accelerator is not a type. It has the category
+"Solution Accelerators" and the type solution, or blueprint if it has downloadable content. A solution is an offering
+built by a partner and is always `listing-only`.
+
+A listing without downloadable content leaves the resources, the Self-Managed template URL, and the connector fields
+empty and has the availability `listing-only`. It needs a documentation link and, ideally, a demo video.
+
+Recognized Migration Partners are not self-service. Add them as a pull request after the technical partner manager
+team vets the partner.
+
 ## Add a listing
 
 Copy the directory of an existing listing, adjust `listing.md` and the images, and open a pull
@@ -102,8 +119,9 @@ Two GitHub Actions workflows deploy the site:
 
 - **deploy-pages.yml** — every push to `main` builds and publishes `dist/` to the `gh-pages`
   branch (root of the Pages site).
-- **pr-preview.yml** — every pull request gets a preview at
-  `<pages-url>/pr-preview/pr-<number>/` with a comment on the PR. Internal links are
+- **pr-preview.yml** — a pull request with the `deploy` label gets a preview at
+  `<pages-url>/pr-preview/pr-<number>/`, with a comment on the PR. Pull requests created from
+  a submission do not have this label: a reviewer adds it. Internal links are
   base-path-aware (`src/lib/url.ts`), so previews work in a subdirectory.
 
 One-time setup: in the repository settings, set Pages to "Deploy from a branch", branch

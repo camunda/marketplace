@@ -45,12 +45,12 @@ test('issue submissions use the GitHub run ID', () => {
     const issueBody = join(work, 'issue.md');
     writeFileSync(
       issueBody,
-      '### Listing name\nRun ID test\n\n### Listing type\nConnector\n\n' +
+      '### Listing type\nConnector\n\n' +
         '### Short description\nTest\n\n### Detail page content\nDescription\n',
     );
     execFileSync('node', [join(ROOT, 'scripts/submit-listing.mjs'), issueBody], {
       cwd: work,
-      env: { ...process.env, SUBMISSION_ID: '900000002' },
+      env: { ...process.env, SUBMISSION_ID: '900000002', ISSUE_TITLE: 'Run ID test' },
     });
 
     const listing = readFileSync(

@@ -5,6 +5,7 @@ import { getListings, webModelerImportUrl, videoEmbedUrl, parseVideo, assetUrl, 
 import { u } from '../../../lib/url';
 import { CreatorBadge, Pill } from '../../../components/Badges.jsx';
 import { Cta } from '../../../components/Cta.jsx';
+import { SquarePen } from '@camunda/design-system/icons/lucide';
 
 export async function getStaticPaths() {
   const listings = await getListings();
@@ -71,6 +72,10 @@ const mediaSlides = [
 // "Open-source"/"listing-only" are internal terms and stay hidden;
 // "coming-soon" is meaningful to visitors.
 const showAvailability = l.availability === 'coming-soon';
+
+const editUrl = l.entry.filePath
+  ? `https://github.com/camunda/marketplace/edit/main/${l.entry.filePath.replace(/^\.\//, '')}`
+  : null;
 ---
 
 <Base title={l.name} description={l.seoDescription ?? l.description}>
@@ -156,6 +161,14 @@ const showAvailability = l.availability === 'coming-soon';
               ))}
             </ul>
           </div>
+        )
+      }
+
+      {
+        editUrl && (
+          <p class="edit-page">
+            <a href={editUrl} target="_blank" rel="noopener"><SquarePen size={16} aria-hidden="true" />Edit this page</a>
+          </p>
         )
       }
     </article>
@@ -385,7 +398,31 @@ const showAvailability = l.availability === 'coming-soon';
   .facet { border-top: 1px solid var(--line); padding: 12px 0; }
   .facet h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; color: var(--muted); }
   .facet p { margin: 0; font-size: 14px; }
+  .edit-page { margin: 40px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; }
+  .edit-page a { color: var(--blue); display: inline-flex; align-items: center; gap: 6px; }
+  .edit-page a:hover { text-decoration: underline; }
   .updated { color: var(--muted); font-size: 13px; }
+
+  /* Below the two-column breakpoint the sidebar stacks under the article
+     (same breakpoint as the browse page) so the page never scrolls sideways. */
+  @media (max-width: 800px) {
+    /* minmax(0, 1fr) alone is not enough: the track may shrink, but the grid
+       item keeps its default min-width: auto and still overflows it, so a long
+       unbreakable word or a bare URL drags the page wider than the viewport.
+       The four rules below let that content actually wrap. All five were
+       measured: dropping any one of them leaves listing pages scrolling
+       sideways at 320px. */
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .head > div { min-width: 0; }
+    /* Both rules are needed and neither is redundant: 24px is what keeps
+       every current listing title off a mid-word break at 320px, and
+       break-word is the backstop for a future title long enough to
+       overflow anyway -- without it that title would scroll the page
+       sideways again. */
+    .head h1 { font-size: 24px; overflow-wrap: break-word; }
+    .creator { flex-wrap: wrap; }
+    .body { overflow-wrap: break-word; }
+  }
 </style>
 
 <script>

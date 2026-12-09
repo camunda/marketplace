@@ -29,6 +29,8 @@ jobs:
         id: listing
         env:
           SUBMISSION_ID: ${{ github.run_id }}
+          # The issue title is the listing name.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           node scripts/submit-listing.mjs /tmp/issue-body.md | tee submission.log
           grep '^dir=' submission.log | tail -1 >> "$GITHUB_OUTPUT"
@@ -62,13 +64,18 @@ jobs:
             --body "$(cat <<EOF
           Submitted by @${SUBMITTER} in ${ISSUE_URL}.
 
+          Closes #${ISSUE_NUMBER}
+
           ## Review checklist
 
           - [ ] The listing metadata is complete and correct.
+          - [ ] The listing name is the name of the listing. It comes from the issue title, which is sometimes written as a subject line.
           - [ ] The detail page content follows the content rules (line breaks, lists, bold, italic only).
           - [ ] The icon and the gallery images show correctly.
           - [ ] The links go to the correct targets. The source code URL and the documentation URL are different pages.
-          - [ ] The listing type and the facets are correct.
+          - [ ] The listing type and the facets are correct. A solution accelerator has the category Solution Accelerators and the type Solution, or Blueprint if it has downloadable content.
+
+          To check the listing on a preview, add the "deploy" label to this pull request.
 
           Close this pull request to reject the submission.
           EOF
@@ -76,3 +83,13 @@ jobs:
 
           gh issue comment "$ISSUE_NUMBER" \
             --body "Thank you for your submission, @${SUBMITTER}. We opened pull request ${pr_url} for it. You can follow the review status there."
+
+      - name: Comment when the submission could not be processed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.SUBMISSION_PAT || secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" \
+            --body "We could not create a pull request from this submission. The reason is in the workflow run: ${RUN_URL}. Check that the issue title is the name of your listing and that the required fields are filled in."
