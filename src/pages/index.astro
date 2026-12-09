@@ -234,7 +234,9 @@ const categories = [
     background: var(--accent-action-default);
     color: #fff;
     font-size: 14px;
-    font-weight: 600;
+    /* This is a hand-built twin of a DS Button sitting directly above one, so
+       it takes the DS Button's weight (500) rather than inventing its own. */
+    font-weight: 500;
     cursor: pointer;
   }
   .hero-search button:hover { opacity: 0.9; }
