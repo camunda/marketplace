@@ -102,10 +102,12 @@ const { title, description } = Astro.props;
       header.site .brand img { height: 28px; display: block; }
       header.site nav { display: flex; gap: 18px; align-items: center; flex: 1; flex-wrap: wrap; }
       header.site nav a { color: var(--muted); }
+      /* An affordance rendered as a link, so it takes the button weight (500)
+         rather than the link weight (400) the rest of the nav uses. */
       header.site nav a.contribute {
         margin-left: auto;
         color: var(--blue);
-        font-weight: 600;
+        font-weight: 500;
       }
       /* The Menu button only exists below the breakpoint, and only with JS:
          without it the nav stays in the document as a plain list of links. */
@@ -183,7 +185,7 @@ const { title, description } = Astro.props;
         border-radius: 4px;
         border: 1px solid var(--blue);
         color: var(--blue);
-        font-weight: 600;
+        font-weight: 500;
       }
       .button.primary { background: var(--blue); color: #fff; }
       .button:hover { text-decoration: none; opacity: 0.9; }

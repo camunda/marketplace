@@ -244,9 +244,11 @@ const categories = [
     box-shadow: 0 0 0 3px var(--accent-action-default), 0 8px 24px color-mix(in srgb, #000 25%, transparent);
   }
   .hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  /* The hero's secondary action. It renders as an underlined link, but it is
+     one of the two hero CTAs, so it takes the button weight (500). */
   .hero-secondary {
     color: #fff;
-    font-weight: 600;
+    font-weight: 500;
     border-bottom: 2px solid color-mix(in srgb, #fff 40%, transparent);
     padding-bottom: 2px;
   }
@@ -275,7 +277,9 @@ const categories = [
     letter-spacing: -0.03em;
   }
   .section-head p { margin: 0; color: var(--neutral-foreground-subtle); }
-  .view-all { font-weight: 600; white-space: nowrap; }
+  /* Text links carry the body weight, so a link never renders heavier than the
+     copy around it. Colour, not weight, is what marks them as links. */
+  .view-all { font-weight: 400; white-space: nowrap; }
 
   /* Category cards */
   .grid {
@@ -311,7 +315,7 @@ const categories = [
   /* Titles row: Poppins, -2% tracking (inherited from body), 140% leading. */
   .category h3 { margin: 0 0 8px; font-size: 18px; font-weight: 400; line-height: 1.4; }
   .category p { margin: 0 0 16px; color: var(--neutral-foreground-subtle); font-size: 14px; line-height: 1.55; }
-  .category-link { color: var(--accent-foreground-subtle); font-weight: 600; font-size: 14px; }
+  .category-link { color: var(--accent-foreground-subtle); font-weight: 400; font-size: 14px; }
 
   /* Featured cards grid */
   .grid.cards { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
