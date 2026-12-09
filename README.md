@@ -35,6 +35,9 @@ form must be filled in. All other fields are optional, and their descriptions sa
 The listing types are connector, blueprint, and solution. A solution accelerator is not a type. It is a blueprint with
 the category "Solution Accelerators". A solution is an offering built by a partner and is always `listing-only`.
 
+Older listings that came from AppDirect can differ: many listing-only solution accelerators have the type
+`solution`, or `blueprint` and `solution`. New submissions use the type Blueprint.
+
 A listing without downloadable content leaves the resources, the Self-Managed template URL, and the connector fields
 empty and has the availability `listing-only`. It needs a documentation link and, ideally, a demo video.
 
@@ -118,8 +121,9 @@ Two GitHub Actions workflows deploy the site:
 
 - **deploy-pages.yml** — every push to `main` builds and publishes `dist/` to the `gh-pages`
   branch (root of the Pages site).
-- **pr-preview.yml** — every pull request gets a preview at
-  `<pages-url>/pr-preview/pr-<number>/` with a comment on the PR. Internal links are
+- **pr-preview.yml** — a pull request with the `deploy` label gets a preview at
+  `<pages-url>/pr-preview/pr-<number>/`, with a comment on the PR. Pull requests created from
+  a submission do not have this label: a reviewer adds it. Internal links are
   base-path-aware (`src/lib/url.ts`), so previews work in a subdirectory.
 
 One-time setup: in the repository settings, set Pages to "Deploy from a branch", branch

@@ -67,3 +67,24 @@ test('every optional field says it is optional, and no required field does', () 
     assert.equal(optional, !required, `${item.id}: ${required ? 'required' : 'optional'}`);
   }
 });
+
+test('the workflow tells the contributor when a submission fails', () => {
+  const workflow = readFileSync('.github/workflows/listing-submission.yml', 'utf8');
+  const step = workflow.split('      - name: Comment when the submission could not be processed\n')[1];
+  assert.ok(step, 'missing failure comment step');
+  assert.match(step, /if: failure\(\)/);
+  assert.match(step, /gh issue comment "\$ISSUE_NUMBER"/);
+});
+
+test('the review checklist covers the listing name and the accelerator category', () => {
+  const workflow = readFileSync('.github/workflows/listing-submission.yml', 'utf8');
+  assert.match(workflow, /The listing name is the name of the listing/);
+  assert.match(workflow, /category Solution Accelerators/);
+});
+
+test('tests run in CI', () => {
+  const workflow = readFileSync('.github/workflows/tests.yml', 'utf8');
+  assert.match(workflow, /pull_request:/);
+  assert.match(workflow, /run: npm test/);
+  assert.match(JSON.parse(readFileSync('package.json', 'utf8')).scripts.test, /node --test/);
+});

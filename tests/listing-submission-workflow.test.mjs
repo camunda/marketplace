@@ -5,7 +5,8 @@ import assert from 'node:assert/strict';
 
 test('submission PR closes the issue that opened it', () => {
   const workflow = readFileSync('.github/workflows/listing-submission.yml', 'utf8');
-  const step = workflow.split('      - name: Create pull request\n')[1];
+  // Only this step: the workflow has more steps after it.
+  const step = workflow.split('      - name: Create pull request\n')[1]?.split('\n      - name:')[0];
   assert.ok(step);
   const script = step.split('        run: |\n')[1]
     .split('\n').map((line) => line.replace(/^          /, '')).join('\n');
