@@ -27,16 +27,15 @@ directory: `icon.png` is the icon, `gallery-*.png` the image gallery. The schema
 
 ## Submit a listing
 
-Contributors submit listings through GitHub issue forms. A workflow turns each submission into a pull request.
+Contributors submit listings with the "New Marketplace listing" issue form
+(`.github/ISSUE_TEMPLATE/new-listing.yml`). A workflow turns each submission into a pull request.
 
-| Form | Template | For |
-|---|---|---|
-| New Marketplace listing | `.github/ISSUE_TEMPLATE/new-listing.yml` | Connectors and blueprints, with downloadable content. |
-| New Solution Accelerator | `.github/ISSUE_TEMPLATE/new-solution-accelerator.yml` | Solution accelerators. No downloadable content: description, documentation link, and a demo video or images. |
+The listing types are connector, blueprint, and solution. A solution is a solution accelerator: a listing without
+downloadable content. For a solution, leave the resources, the Self-Managed template URL, and the connector fields
+empty and select the availability `listing-only`. Add a documentation link and, ideally, a demo video.
 
-A solution accelerator is stored under `solutions/` with the category "Solution Accelerators" and the availability
-`listing-only`. Recognized Migration Partners are not self-service. Add them as a pull request after the technical
-partner manager team vets the partner.
+Recognized Migration Partners are not self-service. Add them as a pull request after the technical partner manager
+team vets the partner.
 
 ## Add a listing
 

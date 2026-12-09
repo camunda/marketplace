@@ -18,14 +18,7 @@ const CONTENT_DIR = join(process.cwd(), 'src/content', 'listings');
 const MAX_IMAGES = 8;
 const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
 
-const TYPE_DIRS = {
-  Connector: 'connectors',
-  Blueprint: 'blueprints',
-  Solution: 'solutions',
-  // Submitted through its own form. Stored like a solution, but without downloadable content.
-  'Solution Accelerator': 'solutions',
-};
-const SOLUTION_ACCELERATOR = 'Solution Accelerator';
+const TYPE_DIRS = { Connector: 'connectors', Blueprint: 'blueprints', Solution: 'solutions' };
 const CREATOR_TYPES = {
   'Community Member': 'community',
   'Camunda Partner': 'partner',
@@ -340,17 +333,13 @@ if (links.docs && smTemplate && links.docs.replace(/\/$/, '') === smTemplate.rep
   links.docs = `${links.docs}#readme`;
 }
 
-const isAccelerator = typeLabel === SOLUTION_ACCELERATOR;
-const categories = pickOptions(get('Categories'), MULTI_SELECTS.Categories);
-if (isAccelerator && !categories.includes('Solution Accelerators')) categories.push('Solution Accelerators');
-
 const record = {
   id: listingId(files),
   name,
   creatorType: CREATOR_TYPES[get('I am a')] ?? undefined,
   creatorName: get('Company / Contributor') || undefined,
   creatorUrl: get('Link to your website') || undefined,
-  categories,
+  categories: pickOptions(get('Categories'), MULTI_SELECTS.Categories),
   industries: pickOptions(get('Industries'), MULTI_SELECTS.Industries),
   useCases: pickOptions(get('Use cases'), MULTI_SELECTS['Use cases']),
   runtimes: pickOptions(get('Connector runtimes'), MULTI_SELECTS['Connector runtimes']).map(
@@ -361,12 +350,11 @@ const record = {
     get('Compatible Camunda versions'),
     MULTI_SELECTS['Compatible Camunda versions'],
   ),
-  // A solution accelerator has no downloadable content, so it is always listing only.
-  availability: isAccelerator ? 'listing-only' : (AVAILABILITY[get('Availability')] ?? undefined),
+  availability: AVAILABILITY[get('Availability')] ?? undefined,
   description,
   seoDescription: get('SEO description') || undefined,
-  templates: isAccelerator ? [] : parseResources(get('Resources')),
-  smTemplate: isAccelerator ? undefined : smTemplate,
+  templates: parseResources(get('Resources')),
+  smTemplate,
   video: get('Video URL') || undefined,
   links,
   lastModified: new Date().toISOString().slice(0, 10),

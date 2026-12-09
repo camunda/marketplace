@@ -8,18 +8,11 @@ import { u } from '../lib/url';
 
 const SUBMIT_LISTING =
   'https://github.com/camunda/marketplace-rewrite/issues/new?template=new-listing.yml';
-const SUBMIT_SOLUTION_ACCELERATOR =
-  'https://github.com/camunda/marketplace-rewrite/issues/new?template=new-solution-accelerator.yml';
 const cards = [
   {
     title: 'Submit a listing',
-    text: 'Share a connector or a blueprint with the Camunda community.',
+    text: 'Share a connector, a blueprint, or a solution accelerator with the Camunda community.',
     href: SUBMIT_LISTING,
-  },
-  {
-    title: 'Submit a solution accelerator',
-    text: 'Describe a solution accelerator with a demo video and a link to its documentation. It has no downloadable content.',
-    href: SUBMIT_SOLUTION_ACCELERATOR,
   },
   {
     title: 'Suggest ideas',
@@ -30,7 +23,7 @@ const cards = [
 ];
 ---
 
-<Base title="Contribute" description="Submit a connector, blueprint, or solution accelerator to the Camunda Marketplace.">
+<Base title="Contribute" description="Submit a connector or blueprint to the Camunda Marketplace.">
   <div class="container">
     <Heading as="h1" variant="heading-xl">Contribute to the Marketplace</Heading>
     <div class="intro">
@@ -87,9 +80,9 @@ const cards = [
         <div class="step">
           <Heading as="h3" variant="heading-md">Step 2: Submit the listing</Heading>
           <Text as="p" variant="body-md">
-            Use the "Submit a listing" form for connectors and blueprints. For a solution accelerator, use the
-            "Submit a solution accelerator" form. It has no resources or Self-Managed template fields and asks for a
-            documentation link and, ideally, a demo video.
+            A solution accelerator is submitted with the type "Solution". It has no downloadable content, so leave the
+            resources and the Self-Managed template empty and select the availability "Listing only". Add a link to
+            further documentation and, ideally, a demo video. If you have no video, add gallery images.
           </Text>
           <ol>
             <li>
@@ -98,7 +91,7 @@ const cards = [
               more input.
             </li>
             <li>
-              Give the listing a name, a type (connector or blueprint), a short description of one
+              Give the listing a name, a type (connector, blueprint, or solution), a short description of one
               sentence, and the detail page content in Markdown. The detail page supports paragraphs, lists, bold,
               and italic only; images, links, and headings are removed automatically.
             </li>

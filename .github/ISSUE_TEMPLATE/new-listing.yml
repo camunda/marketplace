@@ -1,14 +1,18 @@
 name: New Marketplace listing
-description: Submit a new connector or blueprint for the Camunda Marketplace. Solution accelerators have their own form. A pull request is created from your submission.
+description: Submit a new connector, blueprint, or solution for the Camunda Marketplace. A pull request is created from your submission.
 title: "[Listing]: "
 labels: ["listing-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Fill in the details of your connector or blueprint.
-        To submit a solution accelerator, a listing without downloadable content, use the
-        [solution accelerator form](https://github.com/camunda/marketplace/issues/new?template=new-solution-accelerator.yml).
+        Fill in the details of your connector, blueprint, or solution.
+
+        Connectors and blueprints have downloadable content. A solution is a solution accelerator and has none:
+        it consists of a description, a link to further documentation, and ideally a demo video.
+        For a solution, leave **Resources**, **Self-Managed template URL**, **Connector runtimes**, and
+        **Connector types** empty, and select the availability **Listing only**.
+
         On submit, a pull request with your listing is opened automatically.
         You can follow the review status on the pull request.
 
@@ -63,10 +67,11 @@ body:
     id: listing-type
     attributes:
       label: Listing type
-      description: Determines where the listing appears on the Marketplace.
+      description: Determines where the listing appears on the Marketplace. A solution is a solution accelerator, a listing without downloadable content.
       options:
         - Connector
         - Blueprint
+        - Solution
     validations:
       required: true
 
@@ -114,7 +119,7 @@ body:
     id: video
     attributes:
       label: Video URL
-      description: Optional. YouTube or Vimeo URL, shown in the media carousel on the detail page.
+      description: Optional. YouTube or Vimeo URL, shown in the media carousel on the detail page. For a solution, a demo video is strongly recommended.
       placeholder: "https://www.youtube.com/watch?v=..."
     validations:
       required: false
@@ -125,6 +130,7 @@ body:
       label: Gallery images
       description: |
         Optional. One image URL per line. Shown in the media carousel on the detail page.
+        For a solution without a demo video, add images.
         Use landscape images with a normal aspect ratio. Very wide or very tall images
         can show distorted in the carousel.
         You can also drag and drop image files into this field.
@@ -141,7 +147,8 @@ body:
     attributes:
       label: Resources
       description: |
-        Optional. Element templates, BPMN files, forms, and so on. One resource per line:
+        Optional. Not for solutions, which have no downloadable content.
+        Element templates, BPMN files, forms, and so on. One resource per line:
         `Name | https://raw-url-of-the-file`
         Use the raw URL of the file so it can be imported into SaaS.
       placeholder: "Approval process BPMN | https://raw.githubusercontent.com/example/repo/main/process.bpmn"
@@ -152,7 +159,7 @@ body:
     id: sm-template
     attributes:
       label: Self-Managed template URL
-      description: Optional. Repository or template URL for Self-Managed setups.
+      description: Optional. Not for solutions. Repository or template URL for Self-Managed setups.
       placeholder: "https://github.com/example/repo"
     validations:
       required: false
@@ -174,7 +181,7 @@ body:
     id: link-docs
     attributes:
       label: Documentation
-      description: Use a different page than the repository URL, for example the rendered README or a docs site.
+      description: Use a different page than the repository URL, for example the rendered README or a docs site. Expected for solutions.
       placeholder: "https://example.com/docs"
     validations:
       required: false
@@ -221,6 +228,7 @@ body:
     id: categories
     attributes:
       label: Categories
+      description: For a solution accelerator, select Solution Accelerators.
       multiple: true
       options:
         - AI Services
@@ -294,6 +302,7 @@ body:
     id: runtimes
     attributes:
       label: Connector runtimes
+      description: Only for connectors.
       multiple: true
       options:
         - Camunda Connectors Runtime
@@ -317,6 +326,7 @@ body:
     id: availability
     attributes:
       label: Availability
+      description: For a solution, select Listing only.
       options:
         - Open source
         - Listing only
