@@ -158,7 +158,7 @@ function slugify(name) {
 
 /**
  * Guardrails for contributor-provided rich text: keep paragraphs, lists,
- * bold and italic; strip links (keeping the link text), images, headings and
+ * headings, bold and italic; strip links (keeping the link text), images and
  * raw HTML so listings cannot embed off-site assets or arbitrary markup.
  */
 function sanitizeRichText(text) {
@@ -167,7 +167,6 @@ function sanitizeRichText(text) {
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '') // images
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // links -> text
     .replace(/<[^>]+>/g, '') // raw HTML tags
-    .replace(/^#{1,6}\s+/gm, '') // headings -> plain text
     .replace(/[ \t]+\n/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .trim();

@@ -13,9 +13,9 @@ body:
         Fields marked with an asterisk (*) are required. All other fields are optional.
 
         - A **connector** or a **blueprint** can have downloadable content.
-        - A **solution accelerator** is a blueprint with the category **Solution Accelerators**. Choose the type
-          Blueprint and select that category.
         - A **solution** is an offering built by a partner. It has no downloadable content.
+        - A **solution accelerator** is not a type. It has the category **Solution Accelerators**. Without
+          downloadable content, choose the type Solution. With downloadable content, choose the type Blueprint.
 
         If your listing has no downloadable content, leave **Resources**, **Self-Managed template URL**,
         **Connector runtimes**, and **Connector types** empty, and select the availability **Listing only**.
@@ -66,7 +66,7 @@ body:
     id: listing-type
     attributes:
       label: Listing type
-      description: Determines where the listing appears on the Marketplace. A solution accelerator is a blueprint with the category Solution Accelerators.
+      description: Determines where the listing appears on the Marketplace. A solution accelerator has the type Solution, or the type Blueprint if it has downloadable content, and the category Solution Accelerators.
       options:
         - Connector
         - Blueprint
@@ -99,8 +99,8 @@ body:
       description: |
         Markdown. The main content of the listing detail page.
         Use the Preview tab to check your text. Note: the preview can show
-        images and links, but they are removed at build time and do not
-        show on the Marketplace. You can use: line breaks, bulleted lists,
+        images and links, but they are removed when the listing is created and do not
+        show on the Marketplace. You can use: headings, line breaks, bulleted lists,
         bold, and italic.
     validations:
       required: true

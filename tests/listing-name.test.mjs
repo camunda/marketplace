@@ -88,3 +88,39 @@ test('tests run in CI', () => {
   assert.match(workflow, /run: npm test/);
   assert.match(JSON.parse(readFileSync('package.json', 'utf8')).scripts.test, /node --test/);
 });
+
+test('headings in the detail page content are kept, links and images are removed', () => {
+  const work = mkdtempSync(join(tmpdir(), 'listing-headings-'));
+  const issueBody = join(work, 'issue.md');
+  writeFileSync(
+    issueBody,
+    '### Listing type\nSolution\n\n### Short description\nTest\n\n### Detail page content\n' +
+      'Intro with [a link](https://example.com).\n\n## Features\n\n### Claims intake\n\n- Fast\n\n' +
+      '![shot](https://example.com/a.png)\n\n### Support\nname\n',
+  );
+  const result = spawnSync('node', [join(ROOT, 'scripts/submit-listing.mjs'), issueBody], {
+    cwd: work,
+    encoding: 'utf8',
+    env: { ...process.env, ISSUE_TITLE: 'Heading Test' },
+  });
+  try {
+    assert.equal(result.status, 0, result.stderr);
+    const listing = readFileSync(
+      join(work, 'src/content/listings/solutions/heading-test/listing.md'),
+      'utf8',
+    );
+    assert.match(listing, /^## Features$/m);
+    assert.match(listing, /^### Claims intake$/m);
+    assert.match(listing, /Intro with a link\./);
+    assert.doesNotMatch(listing, /example\.com/);
+  } finally {
+    rmSync(work, { recursive: true, force: true });
+  }
+});
+
+test('the form and the contribute page type listing-only accelerators as Solution', () => {
+  const form = readFileSync(join(ROOT, '.github/ISSUE_TEMPLATE/new-listing.yml'), 'utf8');
+  const page = readFileSync(join(ROOT, 'src/pages/contribute.astro'), 'utf8');
+  assert.match(form, /Without\s+downloadable content, choose the type Solution/);
+  assert.match(page, /choose the type "Solution"/);
+});
