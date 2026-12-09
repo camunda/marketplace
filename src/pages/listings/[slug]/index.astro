@@ -216,7 +216,15 @@ const editUrl = l.entry.filePath
     object-fit: contain;
     flex-shrink: 0;
   }
-  .head h1 { margin: 0 0 4px; font-size: 32px; font-weight: 600; letter-spacing: -0.01em; }
+  /* Titles row: Poppins, -2% tracking, 140% leading. The listing name is a
+     catalog title, not display copy, so it keeps the text face. */
+  .head h1 {
+    margin: 0 0 4px;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+  }
   .creator { color: var(--muted); margin: 0; display: flex; gap: 8px; align-items: center; }
   .ctas { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0; }
 
@@ -392,11 +400,20 @@ const editUrl = l.entry.filePath
     border-top: 1px solid var(--line);
     margin: 24px 0;
   }
-  .resources h2 { margin: 32px 0 8px; font-size: 20px; }
+  .resources h2 { margin: 32px 0 8px; font-size: 20px; font-weight: 400; line-height: 1.4; }
   .resources ul { margin: 0; padding-left: 24px; list-style: disc; }
   .resources li { margin-bottom: 4px; }
   .facet { border-top: 1px solid var(--line); padding: 12px 0; }
-  .facet h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; color: var(--muted); }
+  /* Eyebrow row: +2% tracking, 140% leading. */
+  .facet h3 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
   .facet p { margin: 0; font-size: 14px; }
   .edit-page { margin: 40px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; }
   .edit-page a { color: var(--blue); display: inline-flex; align-items: center; gap: 6px; }

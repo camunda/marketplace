@@ -180,15 +180,22 @@ const categories = [
     background: color-mix(in srgb, #fff 8%, transparent);
     font-size: 13px;
     font-weight: 600;
-    letter-spacing: 0.04em;
+    /* Eyebrow row of the type hierarchy: +2% tracking, 140% leading. */
+    letter-spacing: 0.02em;
+    line-height: 1.4;
     text-transform: uppercase;
     margin-bottom: 16px;
   }
+  /* Display row: Libertinus Serif, -3% tracking, 105% leading. The weight is
+     set explicitly because the DS preflight resets h1-h6 to font-weight:
+     inherit, which left this heading's weight to whatever body happened to be. */
   .hero h1 {
     margin: 0 0 16px;
+    font-family: var(--font-brand-display);
     font-size: clamp(36px, 5vw, 56px);
+    font-weight: 400;
     line-height: 1.05;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
   }
   .lede {
     margin: 0 0 28px;
@@ -257,7 +264,14 @@ const categories = [
     gap: 24px;
     flex-wrap: wrap;
   }
-  .section-head h2 { margin: 0 0 8px; font-size: 30px; letter-spacing: -0.01em; }
+  .section-head h2 {
+    margin: 0 0 8px;
+    font-family: var(--font-brand-display);
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
   .section-head p { margin: 0; color: var(--neutral-foreground-subtle); }
   .view-all { font-weight: 600; white-space: nowrap; }
 
@@ -292,7 +306,8 @@ const categories = [
     margin-bottom: 16px;
   }
   .category-icon svg { width: 24px; height: 24px; }
-  .category h3 { margin: 0 0 8px; font-size: 18px; }
+  /* Titles row: Poppins, -2% tracking (inherited from body), 140% leading. */
+  .category h3 { margin: 0 0 8px; font-size: 18px; font-weight: 400; line-height: 1.4; }
   .category p { margin: 0 0 16px; color: var(--neutral-foreground-subtle); font-size: 14px; line-height: 1.55; }
   .category-link { color: var(--accent-foreground-subtle); font-weight: 600; font-size: 14px; }
 
@@ -313,7 +328,14 @@ const categories = [
       linear-gradient(140deg, #1b1440 0%, #100c26 100%);
     color: #fff;
   }
-  .contribute h2 { margin: 0 0 8px; font-size: 28px; }
+  .contribute h2 {
+    margin: 0 0 8px;
+    font-family: var(--font-brand-display);
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
   .contribute p {
     margin: 0;
     max-width: 520px;
