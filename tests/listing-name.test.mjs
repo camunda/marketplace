@@ -89,7 +89,7 @@ test('tests run in CI', () => {
   assert.match(JSON.parse(readFileSync('package.json', 'utf8')).scripts.test, /node --test/);
 });
 
-test('headings in the detail page content are kept, links and images are removed', () => {
+test('headings, links, and images are removed from the detail page content', () => {
   const work = mkdtempSync(join(tmpdir(), 'listing-headings-'));
   const issueBody = join(work, 'issue.md');
   writeFileSync(
@@ -109,8 +109,9 @@ test('headings in the detail page content are kept, links and images are removed
       join(work, 'src/content/listings/solutions/heading-test/listing.md'),
       'utf8',
     );
-    assert.match(listing, /^## Features$/m);
-    assert.match(listing, /^### Claims intake$/m);
+    assert.doesNotMatch(listing, /^#{1,6}\s/m);
+    assert.match(listing, /^Features$/m);
+    assert.match(listing, /^Claims intake$/m);
     assert.match(listing, /Intro with a link\./);
     assert.doesNotMatch(listing, /example\.com/);
   } finally {
