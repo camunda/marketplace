@@ -7,7 +7,10 @@
  * script parses those sections, downloads icon and gallery images, and
  * writes src/content/listings/<type>s/<slug>/listing.md.
  *
- * Usage: node scripts/submit-listing.mjs <issue-body-file>
+ * The listing name is the issue title, passed in the ISSUE_TITLE environment
+ * variable. The issue form has no separate name field.
+ *
+ * Usage: ISSUE_TITLE="<listing name>" node scripts/submit-listing.mjs <issue-body-file>
  * Prints "dir=<typeDir>/<slug>" as the last stdout line.
  */
 import { readFileSync, readdirSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -65,7 +68,6 @@ const KNOWN_LABELS = new Set([
   'Company / Contributor',
   'I am a',
   'Link to your website',
-  'Listing name',
   'Listing type',
   'Short description',
   'SEO description',
@@ -155,9 +157,8 @@ function slugify(name) {
 }
 
 /**
- * Guardrails for contributor-provided rich text: keep paragraphs, lists,
- * bold and italic; strip links (keeping the link text), images, headings and
- * raw HTML so listings cannot embed off-site assets or arbitrary markup.
+ * Guardrails for contributor-provided rich text: strip links (keeping the
+ * link text), images and raw HTML so listings cannot embed off-site assets or arbitrary markup.
  */
 function sanitizeRichText(text) {
   return stripMarkdownReferences(text)
@@ -165,7 +166,6 @@ function sanitizeRichText(text) {
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '') // images
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // links -> text
     .replace(/<[^>]+>/g, '') // raw HTML tags
-    .replace(/^#{1,6}\s+/gm, '') // headings -> plain text
     .replace(/[ \t]+\n/g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .trim();
@@ -303,10 +303,11 @@ if (!bodyFile) fail('no issue body file given (usage: node scripts/submit-listin
 const fields = parseIssueForm(readFileSync(bodyFile, 'utf8'));
 const get = (label) => (fields.get(label) ?? '').trim();
 
-const name = get('Listing name');
+// The issue title is the listing name.
+const name = (process.env.ISSUE_TITLE ?? '').replace(/\s+/g, ' ').trim();
 const typeLabel = get('Listing type');
 const description = get('Short description');
-if (!name) fail('missing required field: Listing name');
+if (!name) fail('missing listing name: the issue title is the listing name');
 if (!TYPE_DIRS[typeLabel]) fail(`missing or unknown Listing type: "${typeLabel}"`);
 if (!description) fail('missing required field: Short description');
 
