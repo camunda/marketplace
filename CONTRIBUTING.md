@@ -59,4 +59,4 @@ The complete list of fields is in [`src/content.config.ts`](src/content.config.t
 
 ## Review
 
-A maintainer reviews each submission. The maintainer can ask you to change the copy, the images, or the tags. Reply on your pull request or issue. If your project changes later, open a new pull request that updates `listing.md`. After approval, your listing is published automatically.
+A Camunda maintainer reviews each submission. The maintainer can ask you to change the copy, the images, or the tags. Reply on your pull request or issue. If your project changes later, open a new pull request that updates `listing.md`. After approval, your listing is published automatically.
