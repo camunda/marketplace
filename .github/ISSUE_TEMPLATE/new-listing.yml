@@ -99,9 +99,9 @@ body:
       description: |
         Markdown. The main content of the listing detail page.
         Use the Preview tab to check your text. Note: the preview can show
-        headings, images, and links, but they are removed when the listing is created and do not
-        show on the Marketplace. You can use: line breaks, bulleted lists,
-        bold, and italic. A reviewer can add structure in the pull request.
+        images and links, but they are removed when the listing is created and do not
+        show on the Marketplace. You can use: headings, line breaks, bulleted lists,
+        bold, and italic.
     validations:
       required: true
 
