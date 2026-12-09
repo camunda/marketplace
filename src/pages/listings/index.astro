@@ -44,6 +44,9 @@ const facets = facetGroups.map(([label, key]) => ({
     <aside>
       <div class="filters">
         <h2>Filters</h2>
+        {/* The count lives with the filters because the filters are what
+            change it — browse.js rewrites #count on every filter change. */}
+        <p id="count" class="count"></p>
         <div class="group">
           <h3>Type</h3>
           {
@@ -76,16 +79,13 @@ const facets = facetGroups.map(([label, key]) => ({
       </div>
     </aside>
 
-    <section>
-      <div class="filterbar">
-        <p id="count" class="count"></p>
-        {/* The contributor filter is not a sidebar facet (the list of all
-            contributors would be too long); it shows as a chip instead. */}
-        <p id="creator-filter" class="creator-filter" hidden>
-          Contributor: <strong data-creator-name></strong>
-          <button type="button" aria-label="Clear contributor filter">&times;</button>
-        </p>
-      </div>
+    <section class="results-col">
+      {/* The contributor filter is not a sidebar facet (the list of all
+          contributors would be too long); it shows as a chip instead. */}
+      <p id="creator-filter" class="creator-filter" hidden>
+        Contributor: <strong data-creator-name></strong>
+        <button type="button" aria-label="Clear contributor filter">&times;</button>
+      </p>
       <ul id="results" class="results">
         {
           listings.map((l) => (
@@ -147,11 +147,32 @@ const facets = facetGroups.map(([label, key]) => ({
 </Base>
 
 <style>
-  /* Page header — compact variant of the home hero */
+  /* Page header — the same brand background image as the home hero, so the
+     two dark bands read as one system.
+
+     Sized `100% 100%` like the hero rather than `cover`. This band is much
+     shorter than the hero (348px vs 518px at 1440px, and only 348px against a
+     2560px width), so `cover` scales the artwork to the band's *width* and
+     pushes the brand arc below the band entirely — the header then renders as
+     a near-uniform dark block with no artwork in it at all. Stretching the
+     pre-cropped band keeps the arc, and the artwork is a soft gradient, so the
+     non-uniform scale is not perceptible.
+
+     The scrim on top is what the hero does not need. It was added when the
+     "N listings" count sat on the band's bottom edge, where the arc is
+     brightest: unscrimmed, the white count fell to 2.98:1 at 2560px, under
+     the 4.5:1 AA threshold. The count has since moved into the filter panel,
+     so nothing sits on that bottom edge any more — the h1 and lede clear AA
+     over the artwork with or without the scrim. The gradient is kept for now
+     as a contrast floor for the band; dropping it is a visual call. */
   .pagehead {
-    background:
-      radial-gradient(60% 100% at 85% 0%, color-mix(in srgb, var(--accent-action-default) 40%, transparent) 0%, transparent 60%),
-      linear-gradient(160deg, #1b1440 0%, #100c26 55%, #0a0819 100%);
+    background-color: #1b1b1b;
+    background-image:
+      linear-gradient(to bottom, rgba(10, 8, 25, 0) 70%, rgba(10, 8, 25, 0.5) 100%),
+      url('../../assets/hero-background.webp');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
     color: #fff;
     padding: 56px 0 88px;
   }
@@ -201,6 +222,10 @@ const facets = facetGroups.map(([label, key]) => ({
     align-items: start;
   }
   aside { position: sticky; top: 16px; }
+  /* `.layout` pulls both columns 48px up into the dark header band. Only the
+     filter card is meant to overlap it, so give the results column that 48px
+     back — otherwise the first row of cards sits on the artwork. */
+  .results-col { padding-top: 48px; }
   .filters {
     background: var(--popover, #fff);
     border: 1px solid var(--border);
@@ -278,20 +303,16 @@ const facets = facetGroups.map(([label, key]) => ({
     outline: none;
     box-shadow: 0 0 0 2px var(--ring);
   }
-  .filterbar {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin: 8px 0 16px;
-  }
-  /* The results column overlaps the dark page header band, so the count
-     needs a light color to stay readable. */
+  /* Summary line for the filter panel: same 14px/600 content tier as a
+     facet group heading, with a rule under it so it reads as the result of
+     the filters rather than as another group. */
   .count {
-    color: color-mix(in srgb, #fff 80%, transparent);
+    margin: 0 0 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
     font-size: 14px;
     font-weight: 600;
-    margin: 0;
+    color: var(--foreground);
   }
   /* `hidden` loses to the display below, so hide the chip explicitly. */
   .creator-filter[hidden] { display: none; }
@@ -299,7 +320,9 @@ const facets = facetGroups.map(([label, key]) => ({
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    margin: 0;
+    /* Sits above the results grid now that the count has moved out of this
+       column, so it carries the gap the old filterbar used to provide. */
+    margin: 0 0 16px;
     padding: 4px 12px;
     border-radius: 999px;
     border: 1px solid var(--border);
@@ -410,8 +433,6 @@ const facets = facetGroups.map(([label, key]) => ({
   @media (max-width: 800px) {
     .layout { grid-template-columns: 1fr; }
     aside { position: static; }
-    /* Single-column layout: the filterbar sits on the white background. */
-    .count { color: var(--neutral-foreground-strong, var(--foreground)); }
   }
 </style>
 
