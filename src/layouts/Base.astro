@@ -196,6 +196,9 @@ const { title, description } = Astro.props;
         background: var(--bg-soft);
         border: 1px solid var(--line);
         font-size: 12px;
+        /* The tag chips are <button>s, so they take the button weight (500) —
+           the same weight as the DS Badge they sit beside in the card meta row. */
+        font-weight: 500;
         color: var(--muted);
       }
     </style>
