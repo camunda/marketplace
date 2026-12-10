@@ -93,13 +93,14 @@ const { title, description } = Astro.props;
       header.site nav a { color: var(--muted); }
       header.site nav a.contribute {
         margin-left: auto;
-        color: var(--blue);
+        color: var(--ink);
         font-weight: 400;
         text-decoration: underline;
         text-decoration-thickness: 1px;
         text-underline-offset: 3px;
       }
-      header.site nav a.contribute:hover { text-decoration-thickness: 2px; }
+      header.site nav a.contribute:hover { text-decoration: none; }
+      header.site nav a.contribute:focus-visible { text-decoration: underline; }
       /* The Menu button only exists below the breakpoint, and only with JS:
          without it the nav stays in the document as a plain list of links. */
       header.site .nav-toggle { display: none; }
