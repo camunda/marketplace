@@ -51,13 +51,16 @@ const { title, description } = Astro.props;
 
         /* Camunda brand typography. Source: the handbook page "Camunda
            Typography" (id 484493d8), DRI amanda.andrews.
-           Poppins Regular carries titles, body copy and eyebrows; Libertinus
-           Serif Regular is reserved for display headings. Bebas Neue is the
-           logo font and is deliberately not used anywhere here.
+           Poppins Regular carries titles, body copy and the small uppercase
+           labels above a heading; Libertinus Serif Regular is reserved for
+           display headings. Bebas Neue is the logo font and is deliberately
+           not used anywhere here.
 
-           The heading face is deliberately a single declaration: every display
-           heading on the site resolves through --font-brand-display, so
-           changing the brand heading typeface is a one-line change. */
+           --font-brand-display drives the hand-written display headings on the
+           home and browse pages, so changing the brand heading typeface there
+           is a one-line change. It does not reach every heading: the listing
+           detail h1 and the DS-rendered page titles on /contribute and /ideas
+           follow --font-sans. */
         --font-brand-display: 'Libertinus Serif', 'Iowan Old Style', Palatino, Georgia, serif;
         --font-brand-text: 'Poppins', 'Segoe UI', system-ui, sans-serif;
 
@@ -82,14 +85,14 @@ const { title, description } = Astro.props;
          Brand typography overrides the Design System on font weight.
 
          The Camunda brand guide's Marketing Type Hierarchy specifies Poppins
-         *Regular* for titles, body and eyebrow rows, and names no other
-         Poppins weight; its principles say to keep weight changes purposeful
-         and to "avoid introducing multiple weights within a single
-         composition". The Design System asks for Medium (500) on Button and
-         Badge and SemiBold (600) on CardTitle, which would put two or three
-         weights side by side in a single card. On type the brand guide takes
-         precedence over the DS, so both DS weight tokens resolve to Regular
-         here. This is the one place that override lives — nothing in
+         *Regular* for titles, body and the small uppercase label rows above a
+         heading, and names no other Poppins weight; its principles say to keep
+         weight changes purposeful and to "avoid introducing multiple weights
+         within a single composition". The Design System asks for Medium (500)
+         on Button and Badge and SemiBold (600) on CardTitle, which would put
+         two or three weights side by side in a single card. On type the brand
+         guide takes precedence over the DS, so both DS weight tokens resolve
+         to Regular here. This is the one place that override lives — nothing in
          node_modules is forked or patched. Every DS weight rule reads one of
          these two custom properties, so redefining them covers the utility
          classes (.font-medium, .font-semibold) and the component rules alike.
