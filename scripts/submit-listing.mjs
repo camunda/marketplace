@@ -25,7 +25,7 @@ const TYPE_DIRS = { Connector: 'connectors', Blueprint: 'blueprints', Solution: 
 const CREATOR_TYPES = {
   'Community Member': 'community',
   'Camunda Partner': 'partner',
-  'Camunda Employee': 'camunda',
+  'Camunda Connectors Team': 'camunda',
 };
 const RUNTIMES = {
   'Camunda Connectors Runtime': 'bundle',
