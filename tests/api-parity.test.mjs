@@ -7,6 +7,17 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 
+test('blueprint feed labels importable blueprints "Use blueprint"', () => {
+  const { items } = readJson(join(root, 'dist/api/v1/blueprints-full.json'));
+  const withCta = items.filter((item) => item.cta !== null);
+
+  assert.ok(withCta.length > 0);
+  for (const { cta } of withCta) {
+    assert.deepEqual(cta, { text: 'Use blueprint', iconRef: 'web-modeler' });
+  }
+  assert.ok(items.some((item) => item.cta === null));
+});
+
 test('blueprint feed exposes API facet values without changing public entries', () => {
   const apiDir = join(root, 'dist/api/v1');
   const full = readJson(join(apiDir, 'blueprints-full.json')).items;
