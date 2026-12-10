@@ -46,7 +46,7 @@ export function blueprintListEntry(l: Listing) {
       return path ? siteUrl(path) : null;
     })(),
     ...(version ? { requiredCamundaVersion: version } : {}),
-    cta: saasTemplateUrls(l).length ? { iconRef: 'web-modeler' } : null,
+    cta: saasTemplateUrls(l).length ? { text: 'Use Blueprint', iconRef: 'web-modeler' } : null,
   };
 }
 

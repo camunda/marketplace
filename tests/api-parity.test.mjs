@@ -7,13 +7,13 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 
-test('blueprint feed leaves the import button label to the client', () => {
+test('blueprint feed labels importable blueprints "Use Blueprint"', () => {
   const { items } = readJson(join(root, 'dist/api/v1/blueprints-full.json'));
   const withCta = items.filter((item) => item.cta !== null);
 
   assert.ok(withCta.length > 0);
   for (const { cta } of withCta) {
-    assert.deepEqual(cta, { iconRef: 'web-modeler' });
+    assert.deepEqual(cta, { text: 'Use Blueprint', iconRef: 'web-modeler' });
   }
   assert.ok(items.some((item) => item.cta === null));
 });
