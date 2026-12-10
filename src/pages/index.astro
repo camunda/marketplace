@@ -245,15 +245,27 @@ const categories = [
     box-shadow: 0 0 0 3px var(--accent-action-default), 0 8px 24px color-mix(in srgb, #000 25%, transparent);
   }
   .hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-  /* The hero's secondary action. It renders as an underlined link and sits
-     beside the primary CTA; both are Regular, like everything else. */
+  /* The hero's secondary action. It sits beside the primary CTA and is the
+     same kind of affordance as the masthead's Contribute link, so the two
+     carry the same underline — see header.site nav a.contribute in
+     Base.astro. Both are Regular, like everything else.
+
+     This was a 2px border-bottom rule, which is twice a normal underline and
+     read as added weight against the dark hero even though the text has
+     always been Poppins Regular. A real text-decoration at 1px with a 3px
+     offset clears Poppins' descenders without that effect. The Design System
+     ships no underline token, so the values are hand-written and repeated in
+     Base.astro. */
   .hero-secondary {
     color: #fff;
     font-weight: 400;
-    border-bottom: 2px solid color-mix(in srgb, #fff 40%, transparent);
-    padding-bottom: 2px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
   }
-  .hero-secondary:hover { text-decoration: none; border-color: #fff; }
+  /* The underline is on at rest now, so hover thickens it instead of adding
+     it. Colour is deliberately untouched — that belongs to #39. */
+  .hero-secondary:hover { text-decoration-thickness: 2px; }
 
   /* Section headings */
   section.container { margin-top: 72px; }

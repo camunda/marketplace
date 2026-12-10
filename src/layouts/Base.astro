@@ -130,12 +130,24 @@ const { title, description } = Astro.props;
       header.site nav { display: flex; gap: 18px; align-items: center; flex: 1; flex-wrap: wrap; }
       header.site nav a { color: var(--muted); }
       /* An affordance rendered as a link. Weight is not what marks it out —
-         colour and position are — so it carries the one site weight. */
+         colour, position and the underline are — so it carries the one site
+         weight. The underline matches .hero-secondary in index.astro so the
+         home hero's "Become a contributor" and this link read as the same
+         kind of thing. The Design System ships no underline token, so the
+         values are hand-written in both places: 1px at a 3px offset clears
+         Poppins' descenders without reading as extra weight. */
       header.site nav a.contribute {
         margin-left: auto;
         color: var(--blue);
         font-weight: 400;
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
       }
+      /* The underline is on at rest now, so hover thickens it instead of
+         adding it (the global a:hover rule above). Colour is deliberately
+         untouched — that belongs to #39. */
+      header.site nav a.contribute:hover { text-decoration-thickness: 2px; }
       /* The Menu button only exists below the breakpoint, and only with JS:
          without it the nav stays in the document as a plain list of links. */
       header.site .nav-toggle { display: none; }
