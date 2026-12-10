@@ -6,7 +6,7 @@ This guide tells you what a good Marketplace submission contains. A connector or
 
 | Type | What it is | Downloadable content |
 |---|---|---|
-| **Connector** | Lets a process integrate with an external tool or system. | Yes |
+| **Connector** | Lets a process integrate with an external tool or system. | Yes, or listing only |
 | **Blueprint** | A starting-point process model that users import into Modeler. | Yes, or listing only |
 | **Solution** | An offering built by a partner, such as an AI agent or a migration service. | No, always listing only |
 
@@ -21,6 +21,8 @@ Choose one path:
 - **Agent skill (recommended).** The [`camunda-marketplace` skill](https://github.com/camunda/skills/tree/main/skills/camunda-marketplace) works with your AI coding agent. Give it the URL of your repository or your README, or a description of your offering. It writes and checks your `listing.md` with the rules in this guide. It can also open the pull request for you, but only after you approve it.
 - **Issue template (new listings only).** Open the [new listing form](https://github.com/camunda/marketplace/issues/new?template=new-listing.yml). Enter the name of your listing as the issue title, then fill in the fields. Fields marked with an asterisk are required. All other fields are optional. Give the URL of your repository for the source code link, and a different page for the documentation, such as the rendered README or a docs site. Provide a public URL for your icon. A pull request is created for you. The form always creates a new listing, so do not use it to change an existing one. It also removes links, images, and HTML from the text, so do not rely on them.
 - **Pull request.** Use this path to change an existing listing. On the page of an existing listing, **Edit this page** opens its file in GitHub's editor and proposes the change as a pull request. Fork this repository. Add a folder `src/content/listings/<type>s/<slug>/` that contains `listing.md` and your images. Open a pull request against `main`. To change a listing, edit its existing folder and keep its slug and `id`. Use the fields in this guide and in [`src/content.config.ts`](src/content.config.ts).
+
+By contributing, you agree to the [Terms of use for Camunda Marketplace](https://legal.camunda.com/licensing-and-other-legal-terms#terms-of-use-camunda-marketplace).
 
 Do not run a local build. CI checks the file. A preview of the site is built for pull requests with the label `deploy`. Ask a maintainer to add it, or add it yourself if you can, and look at the preview before you ask for a review.
 
@@ -39,8 +41,9 @@ Most of this content already exists in your README. Reuse the facts, but write t
 | **Repository link** | Set `links.github` to your repository. |
 | **Documentation link** | An https link to a different page than the repository link, because the listing page shows each URL only once. Community members and partners link to the rendered README of their repository or to their own docs. Make sure the README explains what the project does, how to install it, and how to configure it. |
 | **Templates** | Only for listings with downloadable content. The raw download URLs of the files that users import into Web Modeler. For a connector, the element template file. For a blueprint, the `.bpmn`, `.dmn`, and `.form` files. The "Use in SaaS" button uses these URLs. |
-| **Icon** | `icon.<ext>` (required). Use `png`, `jpg`, `gif`, `svg`, or `webp`, and keep the real format of the file. Add a square image to your repository, or host it at a public URL. The issue template asks for that URL. |
+| **Icon** | `icon.<ext>` (required). Use `png`, `jpg`, `gif`, `svg`, or `webp`, and keep the real format of the file. Use a square image. In a pull request, add the file next to `listing.md`. In the issue form, give a public URL, and the form downloads the image for you. |
 | **Gallery** | `gallery-1.<ext>`, `gallery-2.<ext>`, and so on (optional), in the same formats as the icon. Use screenshots that show the product at work. Screenshots in your README are a good source. |
+| **License and legal terms** | For an open-source listing, add a `LICENSE.md` to your repository. Put the legal terms from the [Marketplace contribute page](https://marketplace.camunda.com/contribute) before your license terms. For a blueprint, replace "Connector" with "Blueprint" in that text. Not needed for a listing without downloadable content. |
 | **Compatibility** | Set `compatibleVersions` in the metadata. Do not write version numbers in the text. |
 
 The complete list of fields is in [`src/content.config.ts`](src/content.config.ts). Only `id`, `name`, and `description` are required, but a listing with more detail is easier to approve.
@@ -59,4 +62,4 @@ The complete list of fields is in [`src/content.config.ts`](src/content.config.t
 
 ## Review
 
-A Camunda maintainer reviews each submission. The maintainer can ask you to change the copy, the images, or the tags. Reply on your pull request or issue. If your project changes later, open a new pull request that updates `listing.md`. After approval, your listing is published automatically.
+A Camunda maintainer reviews each submission. The maintainer can ask you to change the copy, the images, or the tags. Reply on your pull request or issue. If your project changes later, open a new pull request that updates `listing.md`. Your listing is published automatically after a maintainer merges the pull request. An approved pull request that is not merged yet is not published.
