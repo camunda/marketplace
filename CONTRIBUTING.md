@@ -43,8 +43,15 @@ Most of this content already exists in your README. Reuse the facts, but write t
 | **Templates** | Only for listings with downloadable content. The raw download URLs of the files that users import into Web Modeler. For a connector, the element template file. For a blueprint, the `.bpmn`, `.dmn`, and `.form` files. The "Use in SaaS" button uses these URLs. |
 | **Icon** | `icon.<ext>` (required). Use `png`, `jpg`, `gif`, `svg`, or `webp`, and keep the real format of the file. Use a square image. In a pull request, add the file next to `listing.md`. In the issue form, give a public URL, and the form downloads the image for you. |
 | **Gallery** | `gallery-1.<ext>`, `gallery-2.<ext>`, and so on (optional), in the same formats as the icon. Use screenshots that show the product at work. Screenshots in your README are a good source. |
-| **License and legal terms** | For an open-source listing, add a `LICENSE.md` to your repository. Put the legal terms from the [Marketplace contribute page](https://marketplace.camunda.com/contribute) before your license terms. For a blueprint, replace "Connector" with "Blueprint" in that text. Not needed for a listing without downloadable content. |
+| **License and legal terms** | For an open-source listing, add a `LICENSE.md` to your repository and put the legal terms below before your license terms. Not needed for a listing without downloadable content. |
 | **Compatibility** | Set `compatibleVersions` in the metadata. Do not write version numbers in the text. |
+
+Add this text before your license terms in `LICENSE.md`. For a blueprint, replace "Connector" with "Blueprint".
+
+> [!NOTE]
+> This Connector is developed by Camunda's partners or independent third-party developers. To receive assistance or support for the Connector [Name of Connector], contact [Your Name] directly using the contact information provided. Camunda disclaims any support obligation for the Connector.
+>
+> By installing this connector, you consent to Camunda sharing your contact information with the developer of this connector so that you can receive more information about it directly from the developer.
 
 The complete list of fields is in [`src/content.config.ts`](src/content.config.ts). Only `id`, `name`, and `description` are required, but a listing with more detail is easier to approve.
 
