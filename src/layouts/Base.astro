@@ -56,11 +56,12 @@ const { title, description } = Astro.props;
            display headings. Bebas Neue is the logo font and is deliberately
            not used anywhere here.
 
-           --font-brand-display drives the hand-written display headings on the
-           home and browse pages, so changing the brand heading typeface there
-           is a one-line change. It does not reach every heading: the listing
-           detail h1 and the DS-rendered page titles on /contribute and /ideas
-           follow --font-sans. */
+           --font-brand-display drives every display heading, so changing the
+           brand heading typeface is a one-line change: the hand-written ones
+           on the home and browse pages, and the DS-rendered page titles on
+           /contribute and /ideas (see the rule below). It deliberately does
+           not reach the listing detail h1 -- a listing name is a catalog
+           title, not display copy -- which follows --font-sans. */
         --font-brand-display: 'Libertinus Serif', 'Iowan Old Style', Palatino, Georgia, serif;
         --font-brand-text: 'Poppins', 'Segoe UI', system-ui, sans-serif;
 
@@ -103,6 +104,28 @@ const { title, description } = Astro.props;
       body.c4-ui {
         --font-weight-medium: 400;
         --font-weight-semibold: 400;
+      }
+      /* ------------------------------------------------------------------
+         The /contribute and /ideas page titles are the Design System's
+         <Heading as="h1">, not hand-written markup, so they do not pick up
+         --font-brand-display the way the home and browse h1s do.
+
+         --font-heading is not the hook. The DS pre-compiled its utility to
+         `.font-heading { font-family: var(--font-sans) }` (0.70.0,
+         dist/styles.css:1931), so redefining the token changes its value and
+         nothing on screen -- confirmed by injecting an override in a browser
+         and reading the rendered face back.
+
+         The rendered element is the hook: Heading emits data-slot="heading"
+         and `as` chooses the tag, so this matches the page title and nothing
+         else. The h2/h3 inside the submission guide stay on Poppins, the same
+         way the browse page keeps Poppins everywhere below its serif h1. The
+         listing detail title is a plain <h1> with no data-slot, so it is
+         untouched. Colour is deliberately not set here -- that is #39's other
+         half.
+         ------------------------------------------------------------------ */
+      h1[data-slot='heading'] {
+        font-family: var(--font-brand-display);
       }
       body {
         margin: 0;
