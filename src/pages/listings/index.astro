@@ -251,7 +251,10 @@ const facets = facetGroups.map(([label, key]) => ({
     color: var(--neutral-foreground-subtle);
   }
   .group { margin-bottom: 8px; }
-  .group h3, .group summary { font-size: 14px; font-weight: 400; margin: 8px 0; cursor: pointer; }
+  /* The group labels are the one place the panel carries weight: SemiBold so
+     each heading separates from the options listed under it. The panel's own
+     FILTERS heading and the result count stay Regular. */
+  .group h3, .group summary { font-size: 14px; font-weight: 600; margin: 8px 0; cursor: pointer; }
   /* The native disclosure marker is laid out *outside* the summary's content
      box, so it escaped the filter card's 20px padding and sat flush against
      the border while every other row started at 20px. Drop the native marker
@@ -331,8 +334,12 @@ const facets = facetGroups.map(([label, key]) => ({
     align-items: center;
     gap: 8px;
     /* Sits above the results grid now that the count has moved out of this
-       column, so it carries the gap the old filterbar used to provide. */
-    margin: 0 0 16px;
+       column, so it carries the gap the old filterbar used to provide. The
+       8px above it clears the dark header band: `.results-col`'s 48px padding
+       lands the chip exactly on the band's bottom edge, so without this it
+       sits flush against the artwork. 8px is the panel's smallest rhythm
+       step; the Design System ships no spacing scale to take it from. */
+    margin: 8px 0 16px;
     padding: 4px 12px;
     border-radius: 999px;
     border: 1px solid var(--border);
