@@ -176,9 +176,6 @@ const facets = facetGroups.map(([label, key]) => ({
     color: #fff;
     padding: 56px 0 88px;
   }
-  /* Display row: Libertinus Serif, -3% tracking, 105% leading. Without the
-     explicit leading this heading inherited 1.5, putting a 42px h1 in a 63px
-     line box and oversizing the header band. */
   .pagehead h1 {
     margin: 0 0 10px;
     font-family: var(--font-brand-display);
@@ -243,17 +240,12 @@ const facets = facetGroups.map(([label, key]) => ({
     margin: 0 0 12px;
     font-size: 13px;
     font-weight: 400;
-    /* Small uppercase label row of the type hierarchy: Poppins Regular,
-       +2% tracking, 140% leading. */
     letter-spacing: 0.02em;
     line-height: 1.4;
     text-transform: uppercase;
     color: var(--neutral-foreground-subtle);
   }
   .group { margin-bottom: 8px; }
-  /* The group labels are the one place the panel carries weight: SemiBold so
-     each heading separates from the options listed under it. The panel's own
-     FILTERS heading and the result count stay Regular. */
   .group h3, .group summary { font-size: 14px; font-weight: 600; margin: 8px 0; cursor: pointer; }
   /* The native disclosure marker is laid out *outside* the summary's content
      box, so it escaped the filter card's 20px padding and sat flush against
@@ -315,10 +307,8 @@ const facets = facetGroups.map(([label, key]) => ({
     outline: none;
     box-shadow: 0 0 0 2px var(--ring);
   }
-  /* Summary line for the filter panel: the same 14px content tier as a facet
-     group heading, with a rule under it so it reads as the result of the
-     filters rather than as another group. The rule and the full-strength ink
-     separate it, not weight. */
+  /* The rule under this line marks it as the result of the filters rather
+     than as another facet group. */
   .count {
     margin: 0 0 12px;
     padding-bottom: 12px;
@@ -333,12 +323,8 @@ const facets = facetGroups.map(([label, key]) => ({
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    /* Sits above the results grid now that the count has moved out of this
-       column, so it carries the gap the old filterbar used to provide. The
-       8px above it clears the dark header band: `.results-col`'s 48px padding
-       lands the chip exactly on the band's bottom edge, so without this it
-       sits flush against the artwork. 8px is the panel's smallest rhythm
-       step; the Design System ships no spacing scale to take it from. */
+    /* The 8px top clears the dark header band: `.results-col`'s 48px padding
+       lands the chip exactly on the band's bottom edge. */
     margin: 8px 0 16px;
     padding: 4px 12px;
     border-radius: 999px;
@@ -351,7 +337,6 @@ const facets = facetGroups.map(([label, key]) => ({
     border: 0;
     background: transparent;
     font-size: 16px;
-    /* One weight for every button on the site: Poppins Regular. */
     font-weight: 400;
     line-height: 1;
     cursor: pointer;
@@ -404,8 +389,6 @@ const facets = facetGroups.map(([label, key]) => ({
     flex-shrink: 0;
     border-radius: 8px;
   }
-  /* Titles row: Poppins, 140% leading. Listing names are catalog titles, not
-     display copy, so they keep the text face. */
   .card h3 { margin: 0 0 4px; font-size: 16px; font-weight: 400; line-height: 1.4; }
   .card p {
     margin: 0;
