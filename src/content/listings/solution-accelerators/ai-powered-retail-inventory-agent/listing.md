@@ -1,9 +1,6 @@
 ---
 id: 778695
 name: "AI-Powered Retail Inventory Agent"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "PragmaEdge Inc"
 creatorUrl: "https://pragmaedge.com/"

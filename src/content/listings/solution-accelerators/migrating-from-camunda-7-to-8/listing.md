@@ -1,14 +1,12 @@
 ---
 id: 775500
 name: "Migrating from Camunda 7 to 8"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "envite"
 creatorUrl: "https://envite.de"
 categories: 
   - "Migration Solutions"
+  - "Camunda 7 to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

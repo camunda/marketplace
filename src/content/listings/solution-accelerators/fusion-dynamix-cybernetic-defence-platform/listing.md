@@ -2,9 +2,6 @@
 id: 773510
 name: "Fusion Dynamix - Cybernetic Defence Platform"
 legacySlug: "fusion-dynamix---cybernetic-defence-platform"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "Blue Nebula"
 creatorUrl: "https://bluenebula.io"

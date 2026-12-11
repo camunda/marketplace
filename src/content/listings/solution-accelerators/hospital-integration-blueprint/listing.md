@@ -1,9 +1,6 @@
 ---
 id: 778691
 name: "Hospital Integration Blueprint"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "PragmaEdge Inc"
 creatorUrl: "https://pragmaedge.com"

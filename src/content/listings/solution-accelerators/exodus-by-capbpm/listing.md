@@ -1,14 +1,12 @@
 ---
 id: 480548
 name: "Exodus by CapBPM"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "Capital BPM"
 creatorUrl: "https://capbpm.com/exodus"
 categories: 
   - "Migration Solutions"
+  - "Camunda 7 to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

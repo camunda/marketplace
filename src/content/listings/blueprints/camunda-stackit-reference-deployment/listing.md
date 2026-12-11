@@ -1,9 +1,6 @@
 ---
 id: 836160
 name: "Camunda STACKIT Reference Deployment"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "envite consulting GmbH"
 creatorUrl: "https://envite.de/green-bpm"
@@ -13,7 +10,7 @@ compatibleVersions:
   - "8.8"
   - "8.9"
   - "8.10"
-availability: "listing-only"
+availability: "open-source"
 description: "Camunda 8 deployment blueprint for STACKIT"
 seoDescription: "A blueprint for deploying Camunda 8 on the sovereign STACKIT cloud via Terraform. Get high availability, secrets management, and observability configured from day one."
 smTemplate: "https://github.com/envite-consulting/camunda-stackit-deployment"

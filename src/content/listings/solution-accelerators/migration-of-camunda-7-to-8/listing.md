@@ -1,14 +1,12 @@
 ---
 id: 519694
 name: "Migration of Camunda 7 to 8"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "\"J-IT\" IT-Dienstleistungs GesmbH"
 creatorUrl: "https://jit.at/"
 categories: 
   - "Migration Solutions"
+  - "Camunda 7 to Camunda 8"
 compatibleVersions: 
   - "8.2"
   - "8.3"

@@ -1,9 +1,6 @@
 ---
 id: 519685
 name: "AI Customer Service Agent"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "Incentro"
 creatorUrl: "https://www.incentro.com/"

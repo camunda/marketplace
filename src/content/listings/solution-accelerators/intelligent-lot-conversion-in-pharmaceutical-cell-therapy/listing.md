@@ -1,9 +1,6 @@
 ---
 id: 780873
 name: "Intelligent Lot Conversion in Pharmaceutical Cell Therapy"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "Cognizant"
 creatorUrl: "https://www.cognizant.com"

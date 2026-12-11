@@ -2,9 +2,6 @@
 id: 719979
 name: "Agentic AI Orchestration with Form.io"
 legacySlug: "agentic-ai-orchestration-with-formio"
-type: 
-  - "solution"
-  - "blueprint"
 creatorType: "partner"
 creatorName: "Form.io"
 creatorUrl: "https://form.io/"
