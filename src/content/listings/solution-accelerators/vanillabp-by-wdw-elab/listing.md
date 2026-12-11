@@ -6,7 +6,7 @@ creatorName: "WDW eLab GmbH"
 creatorUrl: "https://wdw-consulting.com/leistungen/development/"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
+  - "Migrating Camunda 7 to 8"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 

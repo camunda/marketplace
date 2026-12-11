@@ -7,7 +7,7 @@ creatorName: "EY"
 creatorUrl: "https://www.ey.com/"
 categories: 
   - "Migration Solutions"
-  - "Other to Camunda 8"
+  - "Migrating Others to Camunda 8"
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"

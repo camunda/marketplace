@@ -6,7 +6,7 @@ creatorName: "\"J-IT\" IT-Dienstleistungs GesmbH"
 creatorUrl: "https://jit.at/"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
+  - "Migrating Camunda 7 to 8"
 compatibleVersions: 
   - "8.2"
   - "8.3"
