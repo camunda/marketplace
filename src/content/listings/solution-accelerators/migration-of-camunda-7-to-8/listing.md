@@ -6,7 +6,6 @@ creatorName: "\"J-IT\" IT-Dienstleistungs GesmbH"
 creatorUrl: "https://jit.at/"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
 compatibleVersions: 
   - "8.2"
   - "8.3"
@@ -15,7 +14,7 @@ compatibleVersions:
   - "8.6"
   - "8.7"
 availability: "listing-only"
-description: "Expert-led, structured Camunda migration approach"
+description: "Expert-led, structured Camunda 7 to 8 migration approach"
 seoDescription: "Structured, fixed-price migration from Camunda 7 to 8  for both embedded and remote engines. Designed for reliability, transparency, and peace of mind."
 links: 
   support: "https://forum.camunda.io/"

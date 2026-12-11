@@ -6,7 +6,6 @@ creatorName: "envite"
 creatorUrl: "https://envite.de"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 
@@ -19,7 +18,7 @@ compatibleVersions:
   - "8.8"
   - "8.9"
 availability: "listing-only"
-description: "Structured, reliable, & future-proof migrations"
+description: "Structured, reliable, & future-proof Camunda 7 to 8 migrations"
 seoDescription: "envite consulting is a top-level Platinum Camunda Partner delivering reliable, future-proof migrations from Camunda 7 to Camunda 8."
 links: 
   support: "https://forum.camunda.io/"

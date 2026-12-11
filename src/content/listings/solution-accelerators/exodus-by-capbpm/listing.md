@@ -6,7 +6,6 @@ creatorName: "Capital BPM"
 creatorUrl: "https://capbpm.com/exodus"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 
@@ -18,7 +17,7 @@ compatibleVersions:
   - "8.7"
   - "8.8"
 availability: "listing-only"
-description: "Effortlessly upgrade to Camunda 8"
+description: "Effortlessly upgrade from Camunda 7 to Camunda 8"
 seoDescription: "Exodus by Capital BPM is a streamlined solution designed for fast, reliable, and cost-effective migration from Camunda 7 to Camunda 8."
 video: "https://youtu.be/RQ_lR41mueY?feature=shared"
 links: 

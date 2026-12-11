@@ -7,7 +7,6 @@ creatorName: "EY"
 creatorUrl: "https://www.ey.com/"
 categories: 
   - "Migration Solutions"
-  - "Other to Camunda 8"
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"
@@ -24,7 +23,7 @@ compatibleVersions:
   - "8.8"
   - "8.9"
 availability: "listing-only"
-description: "Accelerate your migration to Camunda"
+description: "Accelerate migration from legacy BPM platforms to Camunda"
 seoDescription: "Transition legacy and proprietary process models into Camunda-compliant BPMN 2.0, reducing migration effort and delivery risk."
 links: 
   support: "https://forum.camunda.io/"

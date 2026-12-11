@@ -6,7 +6,6 @@ creatorName: "Integrity Vision"
 creatorUrl: "https://integrity-vision.com/"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
 compatibleVersions: 
   - "8.2"
   - "8.3"
@@ -16,7 +15,7 @@ compatibleVersions:
   - "8.7"
   - "8.8"
 availability: "listing-only"
-description: "Safe. Transparent. Reliable. Future-ready Migration."
+description: "Safe, transparent, future-ready Camunda 7 to 8 migration"
 seoDescription: "Seamlessly migrate from Camunda 7 to Camunda 8 with Integrity Vision. We deliver secure, low-risk transitions with expert support, architecture alignment, API adaptation, and historical data migration — tailored for your business needs."
 video: "https://youtu.be/zd4mQJueHOM?feature=shared"
 links: 

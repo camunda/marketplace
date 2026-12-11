@@ -6,8 +6,6 @@ creatorName: "Nterra"
 creatorUrl: "https://www.nterra.com/?utm_source=camundamarketplace&utm_medium=link"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
-  - "Other to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 
@@ -21,7 +19,7 @@ compatibleVersions:
   - "8.7"
   - "8.8"
 availability: "listing-only"
-description: "Smooth migration to Camunda 8 from integration experts"
+description: "Smooth migration to Camunda 8 from legacy systems or Camunda 7"
 seoDescription: "nterra is your experienced partner, ensuring a smooth transition from your legacy system or a previous Camunda version to Camunda 8. As integration experts, we see the big picture."
 links: 
   support: "https://forum.camunda.io/"

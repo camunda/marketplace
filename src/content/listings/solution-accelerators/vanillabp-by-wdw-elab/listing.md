@@ -6,7 +6,6 @@ creatorName: "WDW eLab GmbH"
 creatorUrl: "https://wdw-consulting.com/leistungen/development/"
 categories: 
   - "Migration Solutions"
-  - "Camunda 7 to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 compatibleVersions: 
@@ -18,7 +17,7 @@ compatibleVersions:
   - "8.7"
   - "8.8"
 availability: "listing-only"
-description: "Simplify Camunda migration and reduce risk"
+description: "Simplify Camunda 7 to 8 migration and reduce risk"
 seoDescription: "Migrate from Camunda 7 to 8 with VanillaBP: seamless, flexible, and low-risk. Run both platforms in parallel and avoid \"big bang\" migrations."
 video: "https://player.vimeo.com/video/826237905?h=e6f3eef34a&"
 links: 
