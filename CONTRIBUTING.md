@@ -1,16 +1,18 @@
 # Contributing a listing
 
-This guide tells you what a good Marketplace submission contains. A connector or blueprint with downloadable content lives in a GitHub repository. The Marketplace listing describes that project and links to it. The code stays in your repository. A listing without downloadable content, such as a solution, describes an offering and links to its documentation.
+This guide tells you what a good Marketplace submission contains. A connector or blueprint lives in a GitHub repository. The Marketplace listing describes that project and links to it. The code stays in your repository. A solution accelerator has no downloadable content. Its listing describes an offering and links to its documentation.
 
 ## Listing types
 
 | Type | What it is | Downloadable content |
 |---|---|---|
 | **Connector** | Lets a process integrate with an external tool or system. | Yes, or listing only |
-| **Blueprint** | A starting-point process model that users import into Modeler. | Yes, or listing only |
-| **Solution** | An offering built by a partner, such as an AI agent or a migration service. | No, always listing only |
+| **Blueprint** | A starting-point process model that users import into Modeler. | Always |
+| **Solution accelerator** | An offering built by a partner, such as an AI agent or a migration service. | Never, always listing only |
 
-A **solution accelerator** is not a type. It is a listing with the category `Solution Accelerators`. Without downloadable content it has the type Solution. With downloadable content it has the type Blueprint.
+A blueprint always has downloadable content: resources or a Self-Managed template. A listing without downloadable content is a solution accelerator, and a solution accelerator never has downloadable content. The submission form and CI reject any other combination.
+
+Subcategories such as AI Agents and Migration Solutions are categories, not types. They are labels for browsing and filtering. Add them with the field Categories.
 
 A listing without downloadable content has the availability `listing-only`. Leave the resources, the Self-Managed template, and the connector fields empty, add a link to further documentation, and add a demo video if you have one. Recognized migration partners are not self-service. The Technical Partner Manager team vets the partner and the Marketplace team adds the listing.
 
