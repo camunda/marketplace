@@ -10,9 +10,9 @@ This guide tells you what a good Marketplace submission contains. A connector or
 | **Blueprint** | A starting-point process model that users import into Modeler. | Always |
 | **Solution accelerator** | An offering built by a partner, such as an AI agent or a migration service. | Never, always listing only |
 
-A blueprint always has downloadable content: resources or a Self-Managed template. A listing without downloadable content is a solution accelerator, and a solution accelerator never has downloadable content. The submission form and CI reject any other combination.
+A blueprint always has downloadable content: resources or a Self-Managed template. A solution accelerator never has downloadable content and is always listing only. A connector can also be listing only, and stays a connector. The submission form and CI reject a blueprint without downloadable content, a listing-only blueprint, and a solution accelerator with downloadable content.
 
-Subcategories such as AI Agents and Migration Solutions are categories, not types. They are labels for browsing and filtering. Add them with the field Categories.
+Categories such as Agentic Solutions and Data & Analytics are not types. They are labels for browsing and filtering. Add them with the field Categories. To appear under AI Agents in the navigation, choose the use case Agentic AI orchestration.
 
 A listing without downloadable content has the availability `listing-only`. Leave the resources, the Self-Managed template, and the connector fields empty, add a link to further documentation, and add a demo video if you have one. Recognized migration partners are not self-service. The Technical Partner Manager team vets the partner and the Marketplace team adds the listing.
 
