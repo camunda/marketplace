@@ -4,6 +4,7 @@ import {
   assetUrl,
   saasTemplateUrls,
   hasSourceFiles,
+  isSolutionAccelerator,
   type Listing,
 } from './data';
 
@@ -69,10 +70,13 @@ export function blueprintFacets(l: Listing) {
     useCases: l.useCases.map((u) =>
       u.toLowerCase() === 'microservices orchestration' ? 'microservice orchestration' : u,
     ),
-    // The API filter calls the "Solution Accelerators" category "solutions".
+    // The API filter calls solution accelerators "solutions". The former
+    // category Solution Accelerators still marks them for older listings.
     categories: [
       ...l.categories,
-      ...(l.categories.includes('Solution Accelerators') ? ['solutions'] : []),
+      ...(isSolutionAccelerator(l) || l.categories.includes('Solution Accelerators')
+        ? ['solutions']
+        : []),
     ],
     industries: [
       ...l.industries.map((i) =>

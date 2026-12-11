@@ -1,11 +1,11 @@
-import { getListings, isBlueprint } from '../../../../lib/data';
+import { getListings, inBlueprintFeed } from '../../../../lib/data';
 
 /**
  * Replicates marketplace-api: GET /api/v1/blueprints/{id}
  */
 export async function getStaticPaths() {
   const listings = await getListings();
-  return listings.filter(isBlueprint).map((l) => ({
+  return listings.filter(inBlueprintFeed).map((l) => ({
     params: { id: String(l.id) },
     props: { l },
   }));

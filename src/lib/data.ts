@@ -10,19 +10,28 @@ export type ListingEntry = CollectionEntry<'listings'>;
  * View over a listing entry: the directory path provides slug and type,
  * and the media files (icon.*, gallery-*) are detected from the directory.
  */
+export type ListingType = 'connector' | 'blueprint' | 'solution-accelerator';
+
+/** Display label of a listing type. */
+export const TYPE_LABELS: Record<ListingType, string> = {
+  connector: 'Connector',
+  blueprint: 'Blueprint',
+  'solution-accelerator': 'Solution accelerator',
+};
+
 export interface Listing extends ListingEntry['data'] {
   slug: string;
-  type: ('connector' | 'blueprint' | 'solution')[];
+  type: ListingType[];
   icon: string | null;
   gallery: string[];
   entry: ListingEntry;
 }
 
 const CONTENT_DIR = join(process.cwd(), 'src', 'content', 'listings');
-const TYPE_DIRS: Record<string, Listing['type'][number]> = {
+const TYPE_DIRS: Record<string, ListingType> = {
   connectors: 'connector',
   blueprints: 'blueprint',
-  solutions: 'solution',
+  'solution-accelerators': 'solution-accelerator',
 };
 
 function toListing(entry: ListingEntry): Listing {
@@ -65,7 +74,16 @@ export async function getListings(): Promise<Listing[]> {
 
 export const isConnector = (l: Listing) => l.type.includes('connector');
 export const isBlueprint = (l: Listing) => l.type.includes('blueprint');
-export const isSolution = (l: Listing) => l.type.includes('solution');
+export const isSolutionAccelerator = (l: Listing) => l.type.includes('solution-accelerator');
+
+/** Listings of the blueprint API feeds. Solution accelerators were part of these
+ *  feeds before they became a type of their own, so they stay in them. */
+export const inBlueprintFeed = (l: Listing) => isBlueprint(l) || isSolutionAccelerator(l);
+
+/** A listing has downloadable content when it has templates, a Self-Managed
+ *  template, or resources. Blueprints always have it, solution accelerators never. */
+export const hasDownloadableContent = (l: Pick<Listing, 'templates' | 'saasTemplate' | 'smTemplate' | 'resources'>) =>
+  l.templates.length > 0 || Boolean(l.saasTemplate) || Boolean(l.smTemplate) || l.resources.length > 0;
 
 /** Display label for a runtime facet value (raw values are `bundle`/`self-hosted`). */
 export const runtimeLabel = (r: string): string =>

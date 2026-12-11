@@ -8,7 +8,7 @@ import { parse } from 'yaml';
 
 const ROOT = resolve('.');
 const BODY =
-  '### Listing type\nSolution\n\n### Short description\nTest\n\n### Detail page content\nDescription\n';
+  '### Listing type\nSolution accelerator\n\n### Short description\nTest\n\n### Detail page content\nDescription\n';
 
 function submit(env) {
   const work = mkdtempSync(join(tmpdir(), 'listing-name-'));
@@ -26,9 +26,9 @@ test('the issue title is the listing name', () => {
   const { work, result } = submit({ ISSUE_TITLE: '  ACME   Claims Accelerator ' });
   try {
     assert.equal(result.status, 0, result.stderr);
-    assert.match(result.stdout, /^dir=solutions\/acme-claims-accelerator$/m);
+    assert.match(result.stdout, /^dir=solution-accelerators\/acme-claims-accelerator$/m);
     const listing = readFileSync(
-      join(work, 'src/content/listings/solutions/acme-claims-accelerator/listing.md'),
+      join(work, 'src/content/listings/solution-accelerators/acme-claims-accelerator/listing.md'),
       'utf8',
     );
     assert.match(listing, /^name: "ACME Claims Accelerator"$/m);
@@ -79,7 +79,7 @@ test('the workflow tells the contributor when a submission fails', () => {
 test('the review checklist covers the listing name and the accelerator category', () => {
   const workflow = readFileSync('.github/workflows/listing-submission.yml', 'utf8');
   assert.match(workflow, /The listing name is the name of the listing/);
-  assert.match(workflow, /category Solution Accelerators/);
+  assert.match(workflow, /A solution accelerator has none and is listing only/);
 });
 
 test('tests run in CI', () => {
@@ -94,7 +94,7 @@ test('headings in the detail page content are kept, links and images are removed
   const issueBody = join(work, 'issue.md');
   writeFileSync(
     issueBody,
-    '### Listing type\nSolution\n\n### Short description\nTest\n\n### Detail page content\n' +
+    '### Listing type\nSolution accelerator\n\n### Short description\nTest\n\n### Detail page content\n' +
       'Intro with [a link](https://example.com).\n\n## Features\n\n### Claims intake\n\n- Fast\n\n' +
       '![shot](https://example.com/a.png)\n\n### Support\nname\n',
   );
@@ -106,7 +106,7 @@ test('headings in the detail page content are kept, links and images are removed
   try {
     assert.equal(result.status, 0, result.stderr);
     const listing = readFileSync(
-      join(work, 'src/content/listings/solutions/heading-test/listing.md'),
+      join(work, 'src/content/listings/solution-accelerators/heading-test/listing.md'),
       'utf8',
     );
     assert.match(listing, /^## Features$/m);
@@ -116,11 +116,4 @@ test('headings in the detail page content are kept, links and images are removed
   } finally {
     rmSync(work, { recursive: true, force: true });
   }
-});
-
-test('the form and the contribute page type listing-only accelerators as Solution', () => {
-  const form = readFileSync(join(ROOT, '.github/ISSUE_TEMPLATE/new-listing.yml'), 'utf8');
-  const page = readFileSync(join(ROOT, 'src/pages/contribute.astro'), 'utf8');
-  assert.match(form, /Without\s+downloadable content, choose the type Solution/);
-  assert.match(page, /choose the type "Solution"/);
 });

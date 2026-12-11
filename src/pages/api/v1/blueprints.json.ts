@@ -1,4 +1,4 @@
-import { getListings, isBlueprint, hasSourceFiles } from '../../../lib/data';
+import { getListings, inBlueprintFeed, hasSourceFiles } from '../../../lib/data';
 import { blueprintListEntry } from '../../../lib/api';
 
 /**
@@ -8,6 +8,6 @@ import { blueprintListEntry } from '../../../lib/api';
  */
 export async function GET() {
   const listings = await getListings();
-  const items = listings.filter(isBlueprint).filter(hasSourceFiles).map(blueprintListEntry);
+  const items = listings.filter(inBlueprintFeed).filter(hasSourceFiles).map(blueprintListEntry);
   return Response.json({ items });
 }

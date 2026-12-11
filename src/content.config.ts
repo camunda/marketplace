@@ -16,8 +16,8 @@ const listings = defineCollection({
     // from the directory slug. Used for redirect pages.
     legacySlug: z.string().optional(),
     // Only set when a listing belongs to more than one type; otherwise the
-    // parent directory (connectors/ blueprints/ solutions/) is the type.
-    type: z.array(z.enum(['connector', 'blueprint', 'solution'])).optional(),
+    // parent directory (connectors/ blueprints/ solution-accelerators/) is the type.
+    type: z.array(z.enum(['connector', 'blueprint', 'solution-accelerator'])).optional(),
 
     // Creator
     creatorType: z.enum(['camunda', 'partner', 'community']).optional(),
