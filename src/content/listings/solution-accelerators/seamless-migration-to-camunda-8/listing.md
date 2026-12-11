@@ -6,6 +6,8 @@ creatorName: "Nterra"
 creatorUrl: "https://www.nterra.com/?utm_source=camundamarketplace&utm_medium=link"
 categories: 
   - "Migration Solutions"
+  - "Camunda 7 to Camunda 8"
+  - "Other to Camunda 8"
 useCases: 
   - "Microservices orchestration"
 resourceTypes: 
