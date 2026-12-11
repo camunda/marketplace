@@ -6,13 +6,15 @@ creatorName: "cimt AG"
 creatorUrl: "https://www.cimt-ag.de/"
 categories: 
   - "Migration Solutions"
+  - "Migrating Camunda 7 to 8"
+  - "Migrating Others to Camunda 8"
 compatibleVersions: 
   - "8.6"
   - "8.7"
   - "8.8"
   - "8.9"
 availability: "listing-only"
-description: "Tailored Camunda 8 migration services"
+description: "Tailored migration services from Camunda 7 or other platforms to Camunda 8"
 seoDescription: "Plan and deliver your Camunda 8 migration with cimt's three-phase framework, from readiness and strategy to pilot implementation, scaling, and support."
 links: 
   demo: "https://www.cimt-ag.de/camunda/"
