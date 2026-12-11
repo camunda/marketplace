@@ -21,7 +21,11 @@ const CONTENT_DIR = join(process.cwd(), 'src/content', 'listings');
 const MAX_IMAGES = 8;
 const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
 
-const TYPE_DIRS = { Connector: 'connectors', Blueprint: 'blueprints', Solution: 'solutions' };
+const TYPE_DIRS = {
+  Connector: 'connectors',
+  Blueprint: 'blueprints',
+  'Solution accelerator': 'solution-accelerators',
+};
 const CREATOR_TYPES = {
   'Community Member': 'community',
   'Camunda Partner': 'partner',
@@ -43,7 +47,7 @@ const MULTI_SELECTS = {
   Categories: [
     'AI Services', 'Agentic Solutions', 'Automation Services', 'Cloud Computing Services',
     'Collaboration Tools', 'Data & Analytics', 'Enterprise Applications', 'External Data Services',
-    'Migration Solutions', 'Patterns', 'Quick Start', 'Solution Accelerators', 'Technical Protocols',
+    'Migration Solutions', 'Patterns', 'Quick Start', 'Technical Protocols',
   ],
   Industries: [
     'Financial Services', 'Healthcare', 'Insurance', 'Manufacturing', 'Media and Entertainment',
@@ -334,6 +338,20 @@ if (links.docs && smTemplate && links.docs.replace(/\/$/, '') === smTemplate.rep
   links.docs = `${links.docs}#readme`;
 }
 
+// The type rules: a blueprint has downloadable content, a solution accelerator
+// is listing only and has none.
+const resources = parseResources(get('Resources'));
+const hasDownloads = resources.length > 0 || Boolean(smTemplate);
+if (typeLabel === 'Blueprint' && !hasDownloads) {
+  fail('a blueprint needs downloadable content: fill in Resources or the Self-Managed template URL, or choose the type Solution accelerator');
+}
+if (typeLabel === 'Blueprint' && AVAILABILITY[get('Availability')] === 'listing-only') {
+  fail('a blueprint has downloadable content, so it cannot be listing only: choose Open source or Coming soon as the availability, or remove Resources and the Self-Managed template URL and choose the type Solution accelerator');
+}
+if (typeLabel === 'Solution accelerator' && hasDownloads) {
+  fail('a solution accelerator is listing only: leave Resources and the Self-Managed template URL empty, or choose the type Blueprint and an availability other than Listing only');
+}
+
 const record = {
   id: listingId(files),
   name,
@@ -351,10 +369,13 @@ const record = {
     get('Compatible Camunda versions'),
     MULTI_SELECTS['Compatible Camunda versions'],
   ),
-  availability: AVAILABILITY[get('Availability')] ?? undefined,
+  availability:
+    typeLabel === 'Solution accelerator'
+      ? 'listing-only'
+      : (AVAILABILITY[get('Availability')] ?? undefined),
   description,
   seoDescription: get('SEO description') || undefined,
-  templates: parseResources(get('Resources')),
+  templates: resources,
   smTemplate,
   video: get('Video URL') || undefined,
   links,

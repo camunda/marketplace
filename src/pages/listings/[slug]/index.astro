@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { render } from 'astro:content';
-import { getListings, webModelerImportUrl, videoEmbedUrl, parseVideo, assetUrl, runtimeLabel } from '../../../lib/data';
+import { getListings, webModelerImportUrl, videoEmbedUrl, parseVideo, assetUrl, runtimeLabel, TYPE_LABELS } from '../../../lib/data';
 import { u } from '../../../lib/url';
 import { CreatorBadge, Pill } from '../../../components/Badges.jsx';
 import { Cta } from '../../../components/Cta.jsx';
@@ -18,10 +18,8 @@ const importUrl = webModelerImportUrl(l);
 const embedUrl = videoEmbedUrl(l);
 const videoLink = !embedUrl && l.video ? parseVideo(l.video)?.url : null;
 
-const typeLabel = (t: string) => t[0].toUpperCase() + t.slice(1);
-
 const sidebar: [string, string[]][] = [
-  ['Type', l.type.map(typeLabel)],
+  ['Type', l.type.map((t) => TYPE_LABELS[t])],
   ['Categories', l.categories],
   ['Industries', l.industries],
   ['Use cases', l.useCases],

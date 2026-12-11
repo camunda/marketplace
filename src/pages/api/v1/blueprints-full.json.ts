@@ -1,4 +1,4 @@
-import { getListings, isBlueprint } from '../../../lib/data';
+import { getListings, inBlueprintFeed } from '../../../lib/data';
 import { blueprintListEntry, blueprintFacets } from '../../../lib/api';
 
 /**
@@ -10,7 +10,7 @@ import { blueprintListEntry, blueprintFacets } from '../../../lib/api';
 export async function GET() {
   const listings = await getListings();
   const items = listings
-    .filter(isBlueprint)
+    .filter(inBlueprintFeed)
     
     .map((l) => ({ ...blueprintListEntry(l), facets: blueprintFacets(l) }));
   return Response.json({ items });

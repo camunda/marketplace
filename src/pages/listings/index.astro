@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getListings, facetValues, assetUrl, runtimeLabel } from '../../lib/data';
+import { getListings, facetValues, assetUrl, runtimeLabel, TYPE_LABELS } from '../../lib/data';
 import { CreatorBadge } from '../../components/Badges.jsx';
 import { u } from '../../lib/url';
 
@@ -30,7 +30,7 @@ const facets = facetGroups.map(([label, key]) => ({
     <div class="container">
       <h1>Browse Marketplace</h1>
       <p>
-        Search and filter connectors, blueprints, and solutions for your
+        Search and filter connectors, blueprints, and solution accelerators for your
         Camunda projects.
       </p>
       <div class="searchwrap">
@@ -50,9 +50,9 @@ const facets = facetGroups.map(([label, key]) => ({
         <div class="group">
           <h3>Type</h3>
           {
-            ['connector', 'blueprint', 'solution'].map((t) => (
+            Object.entries(TYPE_LABELS).map(([t, label]) => (
               <label>
-                <input type="checkbox" data-facet="type" value={t} /> {t[0].toUpperCase() + t.slice(1)}s
+                <input type="checkbox" data-facet="type" value={t} /> {label}s
               </label>
             ))
           }
