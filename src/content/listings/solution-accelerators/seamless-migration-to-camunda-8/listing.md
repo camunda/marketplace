@@ -6,10 +6,10 @@ creatorName: "Nterra"
 creatorUrl: "https://www.nterra.com/?utm_source=camundamarketplace&utm_medium=link"
 categories: 
   - "Migration Solutions"
-  - "Migrating Camunda 7 to 8"
-  - "Migrating Others to Camunda 8"
 useCases: 
   - "Microservices orchestration"
+  - "Migrating Camunda 7 to 8"
+  - "Migrating Others to Camunda 8"
 resourceTypes: 
   - "BPMN"
 compatibleVersions: 

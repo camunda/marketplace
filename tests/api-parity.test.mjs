@@ -52,3 +52,13 @@ test('blueprint feed exposes API facet values without changing public entries', 
     publicItems,
   );
 });
+
+test('blueprint feed leaves the migration path use cases to the website', () => {
+  const { items } = readJson(join(root, 'dist/api/v1/blueprints-full.json'));
+  assert.ok(items.length > 0);
+  for (const { facets } of items) {
+    for (const value of facets.useCases) {
+      assert.ok(!value.startsWith('Migrating '), `unexpected use case ${value}`);
+    }
+  }
+});

@@ -6,6 +6,7 @@ creatorName: "Integrity Vision"
 creatorUrl: "https://integrity-vision.com/"
 categories: 
   - "Migration Solutions"
+useCases: 
   - "Migrating Camunda 7 to 8"
 compatibleVersions: 
   - "8.2"

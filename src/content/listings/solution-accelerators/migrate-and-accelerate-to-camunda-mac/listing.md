@@ -7,13 +7,13 @@ creatorName: "EY"
 creatorUrl: "https://www.ey.com/"
 categories: 
   - "Migration Solutions"
-  - "Migrating Others to Camunda 8"
 useCases: 
   - "Microservices orchestration"
   - "Human Task orchestration"
   - "RPA bot orchestration"
   - "Simplified case management"
   - "Agentic AI orchestration"
+  - "Migrating Others to Camunda 8"
 compatibleVersions: 
   - "8.2"
   - "8.3"

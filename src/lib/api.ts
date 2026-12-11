@@ -51,6 +51,9 @@ export function blueprintListEntry(l: Listing) {
   };
 }
 
+/** Use cases that only the website's filters use. They are not part of the legacy API. */
+const MIGRATION_PATH_USE_CASES = ['Migrating Camunda 7 to 8', 'Migrating Others to Camunda 8'];
+
 /** Facet fields consumed by njs/filter.js (CONNECTOR_FACETS). */
 export function connectorFacets(l: Listing) {
   return {
@@ -67,9 +70,11 @@ export function blueprintFacets(l: Listing) {
   return {
     // The live API matches use cases by AppDirect attribute id; its filter
     // values differ from the tag spelling ("Microservices" -> "microservice").
-    useCases: l.useCases.map((u) =>
-      u.toLowerCase() === 'microservices orchestration' ? 'microservice orchestration' : u,
-    ),
+    useCases: l.useCases
+      .filter((u) => !MIGRATION_PATH_USE_CASES.includes(u))
+      .map((u) =>
+        u.toLowerCase() === 'microservices orchestration' ? 'microservice orchestration' : u,
+      ),
     // The API filter calls solution accelerators "solutions". The former
     // category Solution Accelerators still marks them for older listings.
     categories: [

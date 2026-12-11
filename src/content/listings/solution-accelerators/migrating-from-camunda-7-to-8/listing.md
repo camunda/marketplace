@@ -6,9 +6,9 @@ creatorName: "envite"
 creatorUrl: "https://envite.de"
 categories: 
   - "Migration Solutions"
-  - "Migrating Camunda 7 to 8"
 useCases: 
   - "Microservices orchestration"
+  - "Migrating Camunda 7 to 8"
 compatibleVersions: 
   - "8.2"
   - "8.3"

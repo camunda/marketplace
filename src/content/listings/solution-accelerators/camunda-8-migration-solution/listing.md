@@ -6,6 +6,7 @@ creatorName: "cimt AG"
 creatorUrl: "https://www.cimt-ag.de/"
 categories: 
   - "Migration Solutions"
+useCases: 
   - "Migrating Camunda 7 to 8"
   - "Migrating Others to Camunda 8"
 compatibleVersions: 
