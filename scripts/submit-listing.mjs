@@ -346,10 +346,10 @@ if (typeLabel === 'Blueprint' && !hasDownloads) {
   fail('a blueprint needs downloadable content: fill in Resources or the Self-Managed template URL, or choose the type Solution accelerator');
 }
 if (typeLabel === 'Blueprint' && AVAILABILITY[get('Availability')] === 'listing-only') {
-  fail('a blueprint has downloadable content, so it cannot be listing only: choose the type Solution accelerator instead');
+  fail('a blueprint has downloadable content, so it cannot be listing only: choose Open source or Coming soon as the availability, or remove Resources and the Self-Managed template URL and choose the type Solution accelerator');
 }
 if (typeLabel === 'Solution accelerator' && hasDownloads) {
-  fail('a solution accelerator is listing only: leave Resources and the Self-Managed template URL empty, or choose the type Blueprint');
+  fail('a solution accelerator is listing only: leave Resources and the Self-Managed template URL empty, or choose the type Blueprint and an availability other than Listing only');
 }
 
 const record = {
