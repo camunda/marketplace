@@ -43,10 +43,11 @@ body:
     id: creator-type
     attributes:
       label: I am a
+      description: Camunda Connectors Team is only for official Camunda out-of-the-box connectors. Camunda employees who contribute anything else choose Community Member and enter their name as Camunda / First Last.
       options:
         - Community Member
         - Camunda Partner
-        - Camunda Employee
+        - Camunda Connectors Team
     validations:
       required: true
 
