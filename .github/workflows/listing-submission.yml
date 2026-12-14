@@ -73,7 +73,7 @@ jobs:
           - [ ] The detail page content follows the content rules (line breaks, lists, bold, italic only).
           - [ ] The icon and the gallery images show correctly.
           - [ ] The links go to the correct targets. The source code URL and the documentation URL are different pages.
-          - [ ] The listing type and the facets are correct. A solution accelerator has the category Solution Accelerators and the type Solution, or Blueprint if it has downloadable content.
+          - [ ] The listing type and the facets are correct. A blueprint has downloadable content. A solution accelerator has none and is listing only.
 
           To check the listing on a preview, add the "deploy" label to this pull request.
 

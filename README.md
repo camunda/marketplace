@@ -32,12 +32,12 @@ Contributors submit listings with the "New Marketplace listing" issue form
 The issue title is the listing name. The form has no separate name field. Fields marked as required in the
 form must be filled in. All other fields are optional, and their descriptions say so.
 
-The listing types are connector, blueprint, and solution. A solution accelerator is not a type. It has the category
-"Solution Accelerators" and the type solution, or blueprint if it has downloadable content. A solution is an offering
-built by a partner and is always `listing-only`.
+The listing types are connector, blueprint, and solution accelerator. A blueprint always has downloadable content
+(resources or a Self-Managed template). A solution accelerator is always `listing-only` and never has downloadable
+content. The submission script and a test enforce both rules.
 
-A listing without downloadable content leaves the resources, the Self-Managed template URL, and the connector fields
-empty and has the availability `listing-only`. It needs a documentation link and, ideally, a demo video.
+A solution accelerator leaves the resources, the Self-Managed template URL, and the connector fields empty. It needs a
+documentation link and, ideally, a demo video.
 
 Recognized Migration Partners are not self-service. Add them as a pull request after the technical partner manager
 team vets the partner.
@@ -45,7 +45,7 @@ team vets the partner.
 ## Add a listing
 
 Copy the directory of an existing listing, adjust `listing.md` and the images, and open a pull
-request. Put the directory under `connectors/`, `blueprints/` or `solutions/`. The `id` field is
+request. Put the directory under `connectors/`, `blueprints/` or `solution-accelerators/`. The `id` field is
 the original AppDirect product id. Reuse it for existing listings so old URLs can be redirected.
 For new listings, use the next free id.
 
@@ -53,7 +53,7 @@ For new listings, use the next free id.
 
 Each listing is a directory `src/content/listings/<type>s/<slug>/` with a `listing.md`
 (frontmatter metadata + markdown body) and its media files. The directory path carries the
-type (`connectors/`, `blueprints/`, `solutions/`) and the slug. Media follows a naming
+type (`connectors/`, `blueprints/`, `solution-accelerators/`) and the slug. Media follows a naming
 convention: `icon.png` for the icon, `gallery-1.png`, `gallery-2.png`, ... for the image
 gallery. Example:
 

@@ -12,12 +12,12 @@ body:
 
         Fields marked with an asterisk (*) are required. All other fields are optional.
 
-        - A **connector** or a **blueprint** can have downloadable content.
-        - A **solution** is an offering built by a partner. It has no downloadable content.
-        - A **solution accelerator** is not a type. It has the category **Solution Accelerators**. Without
-          downloadable content, choose the type Solution. With downloadable content, choose the type Blueprint.
+        - A **connector** has downloadable content.
+        - A **blueprint** always has downloadable content: resources or a Self-Managed template.
+        - A **solution accelerator** is listing only. It never has downloadable content. It is an offering
+          built by a partner or by Camunda, such as an AI agent or a migration service.
 
-        If your listing has no downloadable content, leave **Resources**, **Self-Managed template URL**,
+        For a solution accelerator, leave **Resources**, **Self-Managed template URL**,
         **Connector runtimes**, and **Connector types** empty, and select the availability **Listing only**.
         Add a link to further documentation and, ideally, a demo video.
 
@@ -66,11 +66,11 @@ body:
     id: listing-type
     attributes:
       label: Listing type
-      description: Determines where the listing appears on the Marketplace. A solution accelerator has the type Solution, or the type Blueprint if it has downloadable content, and the category Solution Accelerators.
+      description: Determines where the listing appears on the Marketplace. A blueprint has downloadable content. A solution accelerator is listing only and has none.
       options:
         - Connector
         - Blueprint
-        - Solution
+        - Solution accelerator
     validations:
       required: true
 
@@ -228,7 +228,7 @@ body:
     id: categories
     attributes:
       label: Categories
-      description: Optional. For a solution accelerator, select Solution Accelerators.
+      description: Optional.
       multiple: true
       options:
         - AI Services
@@ -242,7 +242,6 @@ body:
         - Migration Solutions
         - Patterns
         - Quick Start
-        - Solution Accelerators
         - Technical Protocols
     validations:
       required: false
@@ -329,7 +328,7 @@ body:
     id: availability
     attributes:
       label: Availability
-      description: Optional. Select Listing only if the listing has no downloadable content. A solution is always listing only.
+      description: Optional. A solution accelerator is always listing only. A blueprint cannot be listing only.
       options:
         - Open source
         - Listing only
