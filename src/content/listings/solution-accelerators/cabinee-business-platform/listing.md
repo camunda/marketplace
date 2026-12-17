@@ -13,7 +13,7 @@ compatibleVersions:
 availability: "listing-only"
 description: "Flexible end-user app for Camunda"
 seoDescription: "A highly adaptable business platform, Cabinee combines a ready-to-use end-user application with native Camunda integration to automate virtually any process in days, not months."
-video: "https://www.youtube.com/watch?v=kmh_QQRWzZQ"
+video: "https://urldefense.com/v3/__https://youtu.be/gIb_yZEy-kA__;!!LAgu3in8cj8!L9U5dMZ8pJV_5ijBqiDqCFqijMe4YJ7_M9h9X1pmI9E_HCmRiamsKygNLt8CrXz2Y2xSm8clh_mcuu-MTGreiQ$"
 links: 
   support: "https://cabinee.com/"
 lastModified: "2026-09-25"
