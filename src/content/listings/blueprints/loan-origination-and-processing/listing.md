@@ -22,19 +22,19 @@ availability: "open-source"
 description: "Orchestrate a chatbot-driven loan process"
 seoDescription: "Reduce the time and effort to deliver loans faster. This blueprint provides a customizable foundation to simplify the lending process, shorten approval times, and enhance self-service through digital channels."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-loan-origination-and-processing/bank-loan-origination-and-processing.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-loan-origination-and-processing/bank-loan-origination-and-processing.bpmn"
     name: "Resource 1"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-loan-origination-and-processing/calculate-loan-results.dmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-loan-origination-and-processing/calculate-loan-results.dmn"
     name: "Resource 2"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-loan-origination-and-processing/loan-application-form.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-loan-origination-and-processing/loan-application-form.form"
     name: "Resource 3"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-loan-origination-and-processing/loan-underwriting-form.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-loan-origination-and-processing/loan-underwriting-form.form"
     name: "Resource 4"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/bank-loan-origination-and-processing"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/bank-loan-origination-and-processing"
 links: 
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-loan-origination-and-processing/bank-loan-origination-and-processing.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-loan-origination-and-processing/bank-loan-origination-and-processing.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2026-04-09"
+lastModified: "2026-12-18"
 ---
 
 Reduce the time and effort to deliver loans faster. This blueprint provides a customizable foundation to simplify the lending process, shorten approval times, and enhance self-service through digital channels.

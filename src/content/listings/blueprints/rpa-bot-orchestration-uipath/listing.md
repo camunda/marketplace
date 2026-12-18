@@ -16,13 +16,13 @@ availability: "open-source"
 description: "Orchestrate your UiPath bots"
 seoDescription: "This blueprint orchestrates UiPath RPA bots as part of Camunda-based processes."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/rpa-orchestration-uipath/RPA%20Orchestration%20-%20with%20compensation.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/rpa-orchestration-uipath/RPA%20Orchestration%20-%20with%20compensation.bpmn"
     name: "RPA Bot Orchestration (UiPath) Blueprint"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/rpa-orchestration-uipath"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/rpa-orchestration-uipath"
 links: 
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/rpa-orchestration-uipath/RPA%20Orchestration%20-%20with%20compensation.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/rpa-orchestration-uipath/RPA%20Orchestration%20-%20with%20compensation.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2025-06-30"
+lastModified: "2026-12-18"
 ---
 
 This blueprint orchestrates UiPath RPA bots as part of Camunda-based processes.

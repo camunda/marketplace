@@ -22,17 +22,17 @@ availability: "open-source"
 description: "Reduce time to resolve disputes"
 seoDescription: "Handling credit card fraud disputes can be expensive and time-consuming. This blueprint illustrates how to improve the process and increase customer satisfaction through a combination of automated and manual tasks."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-customer-complaint-dispute-handling/Bank_customer_complaint_dispute_handling.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-customer-complaint-dispute-handling/Bank_customer_complaint_dispute_handling.bpmn"
     name: "Resource 1"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-customer-complaint-dispute-handling/decide_on_fraud_case.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-customer-complaint-dispute-handling/decide_on_fraud_case.form"
     name: "Resource 2"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-customer-complaint-dispute-handling/determine_fraud_rating_confidence.dmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-customer-complaint-dispute-handling/determine_fraud_rating_confidence.dmn"
     name: "Resource 3"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/capital-market-exception-processing"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/bank-customer-complaint-dispute-handling"
 links: 
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/bank-customer-complaint-dispute-handling/Bank_customer_complaint_dispute_handling.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/bank-customer-complaint-dispute-handling/Bank_customer_complaint_dispute_handling.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2025-05-22"
+lastModified: "2026-12-18"
 ---
 
 Handling credit card fraud disputes can be expensive and time-consuming. This blueprint illustrates how to improve the process and increase customer satisfaction through a combination of automated and manual tasks.

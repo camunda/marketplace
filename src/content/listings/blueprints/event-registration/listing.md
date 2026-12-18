@@ -18,15 +18,15 @@ availability: "open-source"
 description: "Efficient, automated event sign-up system"
 seoDescription: "Use BPMN, Connectors, and Camunda forms to automate event registration."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/event-registration/Event%20Registration.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/event-registration/Event%20Registration.bpmn"
     name: "Event Registration.bpmn"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/event-registration/EventRegistration.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/event-registration/EventRegistration.form"
     name: "EventRegistration.form"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/event-registration"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/event-registration"
 links: 
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/event-registration/Event%20Registration.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/event-registration/Event%20Registration.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2026-04-09"
+lastModified: "2026-12-18"
 ---
 
 Use BPMN, Connectors, and Camunda forms to automate event registration.
