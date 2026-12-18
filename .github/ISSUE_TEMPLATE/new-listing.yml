@@ -12,12 +12,12 @@ body:
 
         Fields marked with an asterisk (*) are required. All other fields are optional.
 
-        - A **connector** has downloadable content.
+        - A **connector** usually has downloadable content, but can also be listing only.
         - A **blueprint** always has downloadable content: resources or a Self-Managed template.
         - A **solution accelerator** is listing only. It never has downloadable content. It is an offering
           built by a partner or by Camunda, such as an AI agent or a migration service.
 
-        For a solution accelerator, leave **Resources**, **Self-Managed template URL**,
+        For a solution accelerator or a listing-only connector, leave **Resources**, **Self-Managed template URL**,
         **Connector runtimes**, and **Connector types** empty, and select the availability **Listing only**.
         Add a link to further documentation and, ideally, a demo video.
 
