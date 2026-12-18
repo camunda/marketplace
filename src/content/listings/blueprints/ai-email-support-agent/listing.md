@@ -18,20 +18,20 @@ availability: "open-source"
 description: "End-to-end email orchestration with AI"
 seoDescription: "Orchestrate AI-driven email communications with Camunda. Short-term and long-term memory chunks enrich replies and built-in, configurable guardrails ensure a human knowledge worker is involved when necessary."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/AI%20Email%20Support%20Agent.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/AI%20Email%20Support%20Agent.bpmn"
     name: "Resource 1"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/escalate-to-human.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/escalate-to-human.form"
     name: "Resource 2"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/human-resolution.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/human-resolution.form"
     name: "Resource 3"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/review-case-resolution.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/solutions/bank-ai-loan-approval/review-case-resolution.form"
     name: "Resource 4"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/bank-ai-loan-approval"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/bank-ai-loan-approval"
 video: "https://www.youtube.com/watch?v=32299Ksezp0"
 links: 
-  docs: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/bank-ai-loan-approval#readme"
+  docs: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/bank-ai-loan-approval#readme"
   support: "https://forum.camunda.io/"
-lastModified: "2026-10-12"
+lastModified: "2026-12-18"
 ---
 
 Orchestrate AI-driven email communications with Camunda. Short-term and long-term memory chunks enrich replies and built-in, configurable guardrails ensure a human knowledge worker is involved when necessary.

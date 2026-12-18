@@ -21,17 +21,17 @@ availability: "open-source"
 description: "Orchestrate CI/CD pipelines with Camunda"
 seoDescription: "Implement a customizable process development lifecycle (PDLC) that begins when Web Modeler changes are complete and ends when the process and all other dependencies are released to production."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/ci-cd/CI-CD%20Pipeline.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/ci-cd/CI-CD%20Pipeline.bpmn"
     name: "CI-CD Pipeline.bpmn"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/ci-cd/CICDPipelineStart.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/ci-cd/CICDPipelineStart.form"
     name: "CICDPipelineStart.form"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/ci-cd/ManualQATesting.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/ci-cd/ManualQATesting.form"
     name: "ManualQATesting.form"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/ci-cd"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/ci-cd"
 links: 
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/ci-cd/CI-CD%20Pipeline.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/ci-cd/CI-CD%20Pipeline.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2026-04-09"
+lastModified: "2026-12-18"
 ---
 
 Implement a customizable process development lifecycle (PDLC) that begins when Web Modeler changes are complete and ends when the process and all other dependencies are released to production.

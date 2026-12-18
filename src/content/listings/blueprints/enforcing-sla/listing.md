@@ -17,17 +17,17 @@ availability: "open-source"
 description: "Guarantee SLA compliance in processes"
 seoDescription: "Use BPMN to orchestrate processes that enforce SLAs."
 templates: 
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/enforcing-sla/Enforcing%20SLA.bpmn"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/enforcing-sla/Enforcing%20SLA.bpmn"
     name: "Enforcing SLA.bpmn"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/enforcing-sla/AnswerInquiry.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/enforcing-sla/AnswerInquiry.form"
     name: "AnswerInquiry.form"
-  - url: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/enforcing-sla/LogReply.form"
+  - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/enforcing-sla/LogReply.form"
     name: "LogReply.form"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/enforcing-sla"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/enforcing-sla"
 links: 
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/main/solutions/enforcing-sla/Enforcing%20SLA.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/main/solutions/enforcing-sla/Enforcing%20SLA.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2026-04-09"
+lastModified: "2026-12-18"
 ---
 
 Use BPMN to orchestrate processes that enforce SLAs.
