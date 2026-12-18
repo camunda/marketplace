@@ -29,12 +29,12 @@ templates:
     name: "Initial Request Form"
   - url: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/solutions/ai-agent-chat-with-tools/ai-agent-chat-with-tools.integration.test.json"
     name: "ai-agent-chat-with-tools.integration.test.json"
-smTemplate: "https://github.com/camunda/camunda-platform-tutorials/tree/main/solutions/ai-agent-chat-with-tools"
+smTemplate: "https://github.com/camunda/camunda-8-tutorials/tree/main/solutions/ai-agent-chat-with-tools"
 links: 
   docs: "https://docs.camunda.io/docs/next/guides/getting-started-agentic-orchestration/"
-  preview: "https://raw.githubusercontent.com/camunda/camunda-platform-tutorials/refs/heads/main/solutions/ai-agent-chat-with-tools/ai-agent-chat-with-tools.bpmn"
+  preview: "https://raw.githubusercontent.com/camunda/camunda-8-tutorials/refs/heads/main/solutions/ai-agent-chat-with-tools/ai-agent-chat-with-tools.bpmn"
   support: "https://forum.camunda.io/"
-lastModified: "2026-10-09"
+lastModified: "2026-12-18"
 ---
 
 Ask a question and follow the agent as it answers directly or uses tools to find recipes, sample users, jokes, or technology products. Review the response, approve it to finish, or send a follow-up to continue the conversation.
