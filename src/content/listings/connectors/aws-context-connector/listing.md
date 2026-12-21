@@ -13,6 +13,7 @@ runtimes:
   - "bundle"
 connectorTypes: 
   - "outbound"
+availability: "open-source"
 description: "Query and curate agent context"
 seoDescription: "The AWS Context connector links Camunda processes to an AWS Context agent context in both directions. Read operations serve process steps and AI agent tools alike, while write-back operations let specialists correct definitions and decide on curation proposals."
 templates: 
