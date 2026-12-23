@@ -13,6 +13,9 @@ runtimes:
   - "bundle"
 connectorTypes: 
   - "outbound"
+compatibleVersions:
+  - "8.11"
+availability: "open-source"
 description: "Manage incidents from your processes"
 seoDescription: "The PagerDuty connector links Camunda processes to your incident response. Create an incident from a process, branch on its status, and resolve it when the work is done. Find who is on call, request more responders, and keep stakeholders up to date with one reusable credential."
 templates: 
