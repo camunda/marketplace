@@ -17,7 +17,7 @@ compatibleVersions:
   - "8.11"
 availability: "open-source"
 description: "Manage incidents from your processes"
-seoDescription: "The PagerDuty connector links Camunda processes to your incident response. Create an incident from a process, branch on its status, and resolve it when the work is done. Find who is on call, request more responders, and keep stakeholders up to date with one reusable credential."
+seoDescription: "Create, track, and resolve PagerDuty incidents from your Camunda processes. Find who is on call, request responders, and keep stakeholders up to date."
 templates: 
   - name: "PagerDuty Outbound Connector"
     url: "https://raw.githubusercontent.com/camunda/connectors/main/connectors/pagerduty/element-templates/pagerduty-outbound-connector.json"
@@ -26,7 +26,7 @@ links:
   github: "https://github.com/camunda/connectors"
   docs: "https://docs.camunda.io/docs/next/components/connectors/out-of-the-box-connectors/pagerduty/"
   support: "https://forum.camunda.io/"
-lastModified: "2026-12-23"
+lastModified: "2026-12-24"
 ---
 
 Make incident response part of your processes. When a process needs people to step in, open an incident on the right PagerDuty service, follow its status to decide what happens next, and resolve it from the same process. Responders see the process steps logged on the incident, stakeholders hear about progress, and extra help can be called in when it is needed.
@@ -47,6 +47,8 @@ The connector is part of the Camunda connector runtime, so there is no custom co
 **Authentication**
 
 Use a PagerDuty REST API key, either a general access key or a user token. Choose a reusable PagerDuty credential, or enter the key on the task. Accounts in the US and EU service regions are supported. Creating or updating an incident, adding a note, and posting a status update also need the email address of a PagerDuty user on the account.
+
+**Retries**
 
 Retries default to three. Set an incident key on Create incident so that a retried job does not open a duplicate while the first incident is still open.
 
