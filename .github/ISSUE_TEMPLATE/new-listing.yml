@@ -298,6 +298,7 @@ body:
         - "8.8"
         - "8.9"
         - "8.10"
+        - "8.11"
     validations:
       required: false
 

@@ -57,7 +57,7 @@ const MULTI_SELECTS = {
     'Agentic AI orchestration', 'Human Task orchestration', 'Microservices orchestration',
     'RPA bot orchestration', 'Simplified case management',
   ],
-  'Compatible Camunda versions': ['8.2', '8.3', '8.4', '8.5', '8.6', '8.7', '8.8', '8.9', '8.10'],
+  'Compatible Camunda versions': ['8.2', '8.3', '8.4', '8.5', '8.6', '8.7', '8.8', '8.9', '8.10', '8.11'],
   'Connector runtimes': Object.keys(RUNTIMES),
   'Connector types': ['inbound', 'outbound'],
 };
