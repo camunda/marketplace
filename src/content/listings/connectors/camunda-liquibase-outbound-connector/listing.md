@@ -18,7 +18,7 @@ availability: "open-source"
 description: "Liquibase"
 seoDescription: "Automate SQL and YAML Liquibase migrations on PostgreSQL directly from Camunda 8 BPMN workflows with zero manual format setup."
 templates: 
-  - url: "https://github.com/charanteja469/Liquibase-Outbound-Connector/blob/main/src/main/resources/LiquibaseWorkflow.bpmn"
+  - url: "https://raw.githubusercontent.com/charanteja469/Liquibase-Outbound-Connector/main/element-templates/Liquibase%20Outbound%20Connector.json"
 links: 
   github: "https://github.com/charanteja469/Liquibase-Outbound-Connector/tree/main"
   docs: "https://github.com/charanteja469/Liquibase-Outbound-Connector/blob/main/README.md"
